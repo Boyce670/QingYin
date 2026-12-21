@@ -1,0 +1,37 @@
+README.md
+  s_93dbbf524cefa4::t_f40b296f46cc0e 58-59
+app/build.gradle.kts
+  s_93dbbf524cefa4::t_0d1614ec19bead 14-15
+app/src/main/kotlin/com/boyce/guangjian/grading/Beauty.kt
+  s_93dbbf524cefa4::t_1327cd4b4d573b 27
+app/src/main/kotlin/com/boyce/guangjian/grading/BeautyDetection.kt
+  s_93dbbf524cefa4::t_35ae0e2b6fdb8c 1-102
+app/src/main/kotlin/com/boyce/guangjian/grading/BeautyPanel.kt
+  s_93dbbf524cefa4::t_6374e02526c02f 74
+app/src/main/kotlin/com/boyce/guangjian/grading/DokaDetector.kt
+  s_93dbbf524cefa4::t_a794a26ec16d32 12,134-141,143-159,162-163,165,167-168,170,172-246,249-251,253-258,293,297-299,308-312
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoEditor.kt
+  s_93dbbf524cefa4::t_11f0635e32bf28 304-307,452-453,456-459,465-477
+app/src/main/res/values-zh/beauty.xml
+  s_93dbbf524cefa4::t_cb7a3579986cc8 9
+app/src/main/res/values/beauty.xml
+  s_93dbbf524cefa4::t_3c30e8d82b93ba 9
+app/src/test/kotlin/com/boyce/guangjian/grading/BeautyDetectionTest.kt
+  s_93dbbf524cefa4::t_707a775ba6a24a 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6c2d543efcbfdae5fc1fd6f822d249d4d5f19398",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
