@@ -6,7 +6,7 @@
     <string name="beauty_detecting">Detecting faces…</string>
     <string name="beauty_failed">Face detection failed</string>
     <string name="beauty_retry">Retry</string>
-    <string name="beauty_empty">No face detected. Try a clearer portrait.</string>
+    <string name="beauty_empty">No face found. Retry or crop closer to the person.</string>
     <string name="beauty_single">1 face</string>
     <string name="beauty_all">All %1$d faces</string>
     <string name="beauty_skin">Skin</string>

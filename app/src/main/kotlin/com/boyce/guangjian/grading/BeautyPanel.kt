@@ -71,7 +71,7 @@ internal fun BeautyPanel(
                 else -> R.string.beauty_empty
             }), Modifier.weight(1f, fill = false), color = BrandColors.muted,
                 style = MaterialTheme.typography.bodySmall)
-            if (faceCount == -2) TextButton(retry, enabled = enabled) {
+            if (faceCount != -1) TextButton(retry, enabled = enabled) {
                 Text(stringResource(R.string.beauty_retry))
             }
         }

@@ -292,8 +292,6 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
     var original by remember { mutableStateOf<Bitmap?>(null) }
     var preview by remember { mutableStateOf<Bitmap?>(null) }
     var edits by remember { mutableStateOf(Edits()) }
-    var faces by remember { mutableStateOf<List<FaceMesh>?>(null) }
-    var faceError by remember { mutableStateOf(false) }
     var presetGrade by remember { mutableStateOf<Grade?>(null) }
     // A crop belongs to this photograph, never to a reusable preset.
     var cropped by remember { mutableStateOf<CroppedPhoto?>(null) }
@@ -303,6 +301,10 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
     var savedBox by remember { mutableStateOf<CropBox?>(null) }
     val working = cropped?.bitmap ?: original
     val box = cropped?.box
+    // Scan each new working area once, even if it contains a previously edited face.
+    var faces by remember(working, box) { mutableStateOf<List<FaceMesh>?>(null) }
+    var faceError by remember(working, box) { mutableStateOf(false) }
+    var faceAttempt by remember(working, box) { mutableIntStateOf(0) }
     var info by remember { mutableStateOf(PhotoInfo()) }
     var held by remember { mutableStateOf(false) }
     var expanded by remember { mutableStateOf(false) }
@@ -447,20 +449,32 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
                         }
                     }
                     val beauty: @Composable () -> Unit = {
-                        val input = original
-                        LaunchedEffect(input, faceError) {
+                        val input = working
+                        LaunchedEffect(input, box, faceAttempt) {
                             if (input == null || faces != null || faceError) return@LaunchedEffect
                             try {
-                                faces = withContext(Dispatchers.Default) { detectBeauty(context, input) }
+                                val thorough = faceAttempt > 0
+                                faces = withContext(Dispatchers.Default) {
+                                    detectBeauty(context, input, thorough).map { it.inOriginal(box) }
+                                }
                             } catch (cancel: CancellationException) { throw cancel }
                             catch (_: OutOfMemoryError) { faceError = true }
                             catch (_: LinkageError) { faceError = true }
                             catch (_: Exception) { faceError = true }
                         }
-                        BeautyPanel(edits.portrait?.settings ?: Beauty(), enabled,
-                            faces?.size ?: if (faceError) -2 else -1, { faceError = false }) { next ->
-                            val detected = faces.orEmpty()
-                            if (enabled && detected.isNotEmpty()) {
+                        val detected = mergeFaces(edits.portrait?.faces.orEmpty(), faces.orEmpty(), box)
+                        val count = detected.count { it.visibleIn(box) }
+                        val status = when {
+                            faces != null || count > 0 -> count
+                            faceError -> -2
+                            else -> -1
+                        }
+                        BeautyPanel(edits.portrait?.settings ?: Beauty(), enabled, status, {
+                                faces = null
+                                faceError = false
+                                faceAttempt++
+                            }) { next ->
+                            if (enabled && count > 0) {
                                 edits = edits.copy(portrait = if (next == Beauty()) null else Portrait(detected, next))
                             }
                         }

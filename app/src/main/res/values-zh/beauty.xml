@@ -6,7 +6,7 @@
     <string name="beauty_detecting">正在识别人脸…</string>
     <string name="beauty_failed">人脸识别失败</string>
     <string name="beauty_retry">重试</string>
-    <string name="beauty_empty">未检测到人脸，请试试面部更清晰的照片。</string>
+    <string name="beauty_empty">未发现人脸。可重试，或裁剪到人物附近后再试。</string>
     <string name="beauty_single">已识别 1 人</string>
     <string name="beauty_all">%1$d 人同步调整</string>
     <string name="beauty_skin">肤色</string>

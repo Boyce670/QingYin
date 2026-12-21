@@ -9,6 +9,7 @@ import android.graphics.Paint
 import android.graphics.Rect
 import com.google.mediapipe.framework.image.BitmapImageBuilder
 import com.google.mediapipe.framework.image.MPImage
+import com.google.mediapipe.tasks.components.containers.NormalizedLandmark
 import com.google.mediapipe.tasks.core.BaseOptions
 import com.google.mediapipe.tasks.vision.facelandmarker.FaceLandmarker
 import com.google.mediapipe.tasks.vision.objectdetector.ObjectDetector
@@ -130,39 +131,131 @@ private fun analysisFrame(source: Bitmap, maxEdge: Int): Bitmap {
     }
 }
 
-internal suspend fun detectBeauty(context: Context, bitmap: Bitmap): List<FaceMesh> =
-    visionInference.withLock {
-        val job = currentCoroutineContext()
-        val frame = analysisFrame(bitmap, 960)
+internal suspend fun detectBeauty(
+    context: Context, bitmap: Bitmap, thorough: Boolean = false
+): List<FaceMesh> = visionInference.withLock {
+    val job = currentCoroutineContext()
+    val app = context.applicationContext
+    val frame = analysisFrame(bitmap, 1200)
+    try {
+        val image = BitmapImageBuilder(frame).build()
         try {
-            val image = BitmapImageBuilder(frame).build()
-            try {
-                facePoints(context.applicationContext, image, job, .5f).mapNotNull { points ->
-                    if (points.size < 478) return@mapNotNull null
-                    val xy = FloatArray(478 * 2)
-                    for (i in 0 until 478) {
-                        xy[2 * i] = points[i].x()
-                        xy[2 * i + 1] = points[i].y()
-                    }
-                    if (xy.all { it.isFinite() }) FaceMesh(xy) else null
-                }
-            } finally {
-                image.close()
+            val found = mutableListOf<FaceMesh>()
+            for (points in facePoints(app, image, job, .5f)) {
+                val face = points.mesh(null) ?: continue
+                if (found.none { it.overlaps(face) }) found.add(face)
             }
+            if (found.size < MAX_BEAUTY_FACES) {
+                try {
+                    supplementFaces(app, image, frame, job, found, thorough)
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    // Keep valid whole-frame results if the optional object detector fails.
+                    if (found.isEmpty()) throw error
+                } catch (error: LinkageError) {
+                    if (found.isEmpty()) throw error
+                } catch (error: OutOfMemoryError) {
+                    if (found.isEmpty()) throw error
+                }
+            }
+            job.ensureActive()
+            found
         } finally {
-            if (!frame.isRecycled) frame.recycle()
+            image.close()
         }
+    } finally {
+        if (!frame.isRecycled) frame.recycle()
     }
+}
 
-private fun facePoints(app: Context, input: MPImage, job: CoroutineContext, confidence: Float):
-    List<List<com.google.mediapipe.tasks.components.containers.NormalizedLandmark>> {
+private fun List<NormalizedLandmark>.mesh(region: CropBox?): FaceMesh? {
+    if (size < 478) return null
+    val xy = FloatArray(956)
+    for (i in 0 until 478) {
+        xy[i * 2] = this[i].x()
+        xy[i * 2 + 1] = this[i].y()
+    }
+    return FaceMesh.fromPoints(xy, region)
+}
+
+// Already inside visionInference. Reuse the composition model without re-entering the mutex.
+private fun supplementFaces(
+    app: Context, image: MPImage, frame: Bitmap, job: CoroutineContext,
+    found: MutableList<FaceMesh>, thorough: Boolean
+) {
+    val w = frame.width
+    val h = frame.height
+    val people = objectBoxes(app, image, w, h, job, peopleOnly = true)
+        .filter { it.height * h >= 160 }
+        .unmatchedPeople(found)
+        .sortedByDescending { it.width * it.height }
+        .take(MAX_BEAUTY_FACES)
+    if (people.isEmpty()) return
+
+    // Local windows favor recall at detection but require stronger landmark presence.
+    job.ensureActive()
+    val detector = faceModel(app, .32f, .68f)
+    try {
+        for (person in people) {
+            if (found.size >= MAX_BEAUTY_FACES) break
+            for (window in person.headWindows(w, h, thorough)) {
+                job.ensureActive()
+                // Never hand the shared frame to an MPImage owned by this window.
+                if (window.size == w && window.size == h) continue
+                val local = Bitmap.createBitmap(frame, window.x, window.y, window.size, window.size)
+                val candidates = try {
+                    val input = BitmapImageBuilder(local).build()
+                    try {
+                        detector.detect(input).faceLandmarks().mapNotNull { it.mesh(window.region(w, h)) }
+                    } finally {
+                        input.close()
+                    }
+                } finally {
+                    if (local !== frame && !local.isRecycled) local.recycle()
+                }
+                job.ensureActive()
+                val best = candidates.filter { face ->
+                    val b = face.bounds
+                    person.matchesHead(b) && b.width * w >= 20 && b.height * h >= 24 &&
+                        found.none { face.overlaps(it) } &&
+                        (window.size >= person.height * h * .5f || frame.hasFaceDetail(b))
+                }.maxByOrNull { it.bounds.width * it.bounds.height } ?: continue
+                found.add(best)
+                break
+            }
+        }
+    } finally {
+        detector.close()
+    }
+}
+
+// At high magnification the model can fit a face to a flat patch. Check local contrast,
+// independent of average brightness or skin color, ignoring isolated highlights.
+private fun Bitmap.hasFaceDetail(box: CropBox): Boolean {
+    val levels = IntArray(100) { index ->
+        val x = (box.left + box.width * (index % 10 + .5f) / 10) * width
+        val y = (box.top + box.height * (index / 10 + .5f) / 10) * height
+        val rgb = getPixel(x.toInt().coerceIn(0, width - 1), y.toInt().coerceIn(0, height - 1))
+        (54 * (rgb shr 16 and 255) + 183 * (rgb shr 8 and 255) + 19 * (rgb and 255)) shr 8
+    }
+    levels.sort()
+    return levels[89] - levels[10] >= 36
+}
+
+private fun faceModel(app: Context, detection: Float, presence: Float): FaceLandmarker {
     val options = FaceLandmarker.FaceLandmarkerOptions.builder()
         .setBaseOptions(BaseOptions.builder().setModelAssetPath("face_landmarker.task").build())
-        .setNumFaces(3)
-        .setMinFaceDetectionConfidence(confidence)
-        .setMinFacePresenceConfidence(confidence)
+        .setNumFaces(MAX_BEAUTY_FACES)
+        .setMinFaceDetectionConfidence(detection)
+        .setMinFacePresenceConfidence(presence)
         .build()
-    val detector = FaceLandmarker.createFromOptions(app, options)
+    return FaceLandmarker.createFromOptions(app, options)
+}
+
+private fun facePoints(app: Context, input: MPImage, job: CoroutineContext, confidence: Float):
+    List<List<NormalizedLandmark>> {
+    val detector = faceModel(app, confidence, confidence)
     try {
         job.ensureActive()
         val result = detector.detect(input)
@@ -197,11 +290,13 @@ private fun faceBoxes(app: Context, input: MPImage, job: CoroutineContext): List
 
 private fun objectBoxes(
     app: Context, input: MPImage, width: Int, height: Int, job: CoroutineContext,
+    peopleOnly: Boolean = false,
 ): List<CropBox> {
     val options = ObjectDetector.ObjectDetectorOptions.builder()
         .setBaseOptions(BaseOptions.builder().setModelAssetPath("efficientdet_lite0.tflite").build())
-        .setScoreThreshold(0.35f)
-        .setMaxResults(4)
+        .setScoreThreshold(if (peopleOnly) .5f else .35f)
+        .setMaxResults(if (peopleOnly) 8 else 4)
+        .apply { if (peopleOnly) setCategoryAllowlist(listOf("person")) }
         .build()
     val detector = ObjectDetector.createFromOptions(app, options)
     try {
@@ -210,6 +305,11 @@ private fun objectBoxes(
         job.ensureActive()
         return result.detections().mapNotNull { detection ->
             val r = detection.boundingBox() ?: return@mapNotNull null
+            if (peopleOnly) {
+                // Preserve the estimated height for subjects extending past the bottom edge.
+                return@mapNotNull CropBox(r.left / width, r.top / height, r.right / width, r.bottom / height)
+                    .takeIf { it.width.isFinite() && it.height.isFinite() && it.width > 0 && it.height > 0 }
+            }
             val box = normalizedBox(r.left / width - .018f, r.top / height - .018f,
                 r.right / width + .018f, r.bottom / height + .018f)
                 ?: return@mapNotNull null

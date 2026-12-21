@@ -20,20 +20,11 @@ internal data class Beauty(
 // A portrait belongs to the open photo only. Never serialize landmarks or apply them to another person.
 internal data class Portrait(val faces: List<FaceMesh>, val settings: Beauty)
 
-internal class FaceMesh(private val xy: FloatArray) {
-    fun inCrop(crop: CropBox?, width: Int, height: Int): FloatArray {
-        val bounds = crop ?: CropBox(0f, 0f, 1f, 1f)
-        return FloatArray(xy.size) { i ->
-            if (i % 2 == 0) (xy[i] - bounds.left) * width / bounds.width
-            else (xy[i] - bounds.top) * height / bounds.height
-        }
-    }
-}
-
 internal suspend fun Bitmap.retouch(portrait: Portrait, crop: CropBox?) {
     val job = currentCoroutineContext()
     for (face in portrait.faces) {
         job.ensureActive()
+        if (!face.visibleIn(crop)) continue
         val p = face.inCrop(crop, width, height)
         val span = hypot(p[468] - p[908], p[469] - p[909])
         val pad = span * .32f
