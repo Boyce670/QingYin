@@ -1,0 +1,771 @@
+.gitignore
+  s_93dbbf524cefa4::t_2391c56be44840 1-20
+LICENSE
+  s_93dbbf524cefa4::t_947595fd2bac50 1-674
+LICENSE-APACHE
+  s_93dbbf524cefa4::t_179440c6cfd1cd 1-201
+NOTICE
+  s_93dbbf524cefa4::t_d5552485fa27bc 1-57
+README.md
+  s_93dbbf524cefa4::t_4a14b79ca9a2ec 1-123
+THIRD-PARTY-NOTICES.md
+  s_93dbbf524cefa4::t_51338b7b71b69f 1-16
+UPSTREAM-NOTICES.md
+  s_93dbbf524cefa4::t_0de33a65a21bf9 1-174
+app/build.gradle.kts
+  s_93dbbf524cefa4::t_40b5aef2b0cf43 1-59
+app/proguard-rules.pro
+  s_93dbbf524cefa4::t_f426a9f23a1246 1-25
+app/src/main/AndroidManifest.xml
+  s_93dbbf524cefa4::t_c2951fe47d08cf 1-26
+app/src/main/assets/DokaCam-LICENSE.txt
+  s_93dbbf524cefa4::t_a722fed58298d2 1-21
+app/src/main/assets/OFL-IBMPlexSans.txt
+  s_93dbbf524cefa4::t_de68fa8cd4c21c 1-93
+app/src/main/assets/OFL-MaShanZheng.txt
+  s_93dbbf524cefa4::t_f24370c4fd8363 1-93
+app/src/main/assets/allura-OFL.txt
+  s_93dbbf524cefa4::t_a179fe6a017a0e 1-93
+app/src/main/assets/anton-OFL.txt
+  s_93dbbf524cefa4::t_3732943e7c9a0e 1-93
+app/src/main/assets/bebas_neue-OFL.txt
+  s_93dbbf524cefa4::t_028f43547db728 1-93
+app/src/main/assets/brands/SOURCES.md
+  s_93dbbf524cefa4::t_7f586b38000291 1-29
+app/src/main/assets/caveat-OFL.txt
+  s_93dbbf524cefa4::t_3e27a1398dfc5d 1-93
+app/src/main/assets/cinzel-OFL.txt
+  s_93dbbf524cefa4::t_0c369b451d5ab9 1-93
+app/src/main/assets/great_vibes-OFL.txt
+  s_93dbbf524cefa4::t_3095669d106d4c 1-93
+app/src/main/assets/josefin_sans-OFL.txt
+  s_93dbbf524cefa4::t_036ba1cf3d4e25 1-93
+app/src/main/assets/liu_jian_mao_cao-OFL.txt
+  s_93dbbf524cefa4::t_a53bc9a7588c6d 1-93
+app/src/main/assets/longcang-OFL.txt
+  s_93dbbf524cefa4::t_9ebe0ac8c8f62d 1-93
+app/src/main/assets/lora-OFL.txt
+  s_93dbbf524cefa4::t_143d24e0ebec59 1-93
+app/src/main/assets/lxgwwenkai-OFL.txt
+  s_93dbbf524cefa4::t_678c8022cdb1c8 1-119
+app/src/main/assets/montserrat-OFL.txt
+  s_93dbbf524cefa4::t_89c00f1063e7e6 1-93
+app/src/main/assets/notices/GPL-3.0.txt
+  s_93dbbf524cefa4::t_670ce51d2d9bfd 1-674
+app/src/main/assets/notices/LICENSE-APACHE
+  s_93dbbf524cefa4::t_a01c4d8aa96ac8 1-201
+app/src/main/assets/notices/NOTICE
+  s_93dbbf524cefa4::t_b236072b3c3a80 1-57
+app/src/main/assets/notices/THIRD-PARTY-NOTICES.md
+  s_93dbbf524cefa4::t_54441e18b3d1fe 1-16
+app/src/main/assets/notices/UPSTREAM-NOTICES.md
+  s_93dbbf524cefa4::t_f7f2456725fccf 1-174
+app/src/main/assets/notices/font-copyright.txt
+  s_93dbbf524cefa4::t_6057ae172c5f95 1-23
+app/src/main/assets/notices/models.txt
+  s_93dbbf524cefa4::t_2cd048fe43b187 1-14
+app/src/main/assets/notices/spektra.md
+  s_93dbbf524cefa4::t_6a7f282ca2347c 1-184
+app/src/main/assets/notoserifsc-OFL.txt
+  s_93dbbf524cefa4::t_a8b7ed49f254b5 1-119
+app/src/main/assets/pacifico-OFL.txt
+  s_93dbbf524cefa4::t_cbfa92a3ea2c1d 1-93
+app/src/main/assets/photo_watermark-LICENSE.txt
+  s_93dbbf524cefa4::t_5bff7ca6c13e52 1-21
+app/src/main/assets/playfair_display-OFL.txt
+  s_93dbbf524cefa4::t_402892415d392f 1-93
+app/src/main/assets/sacramento-OFL.txt
+  s_93dbbf524cefa4::t_6a9d23150dc09c 1-93
+app/src/main/assets/smileysans-OFL.txt
+  s_93dbbf524cefa4::t_317605d3f0d2e1 1-93
+app/src/main/assets/space_mono-OFL.txt
+  s_93dbbf524cefa4::t_1fee39c8f0a3a4 1-93
+app/src/main/assets/zcoolkuaile-OFL.txt
+  s_93dbbf524cefa4::t_0b079b0dbb17ae 1-93
+app/src/main/assets/zhi_mang_xing-OFL.txt
+  s_93dbbf524cefa4::t_df09b3731a0283 1-93
+app/src/main/java/com/boyce/guangjian/grading/BlurBackdrop.java
+  s_93dbbf524cefa4::t_90da22b7c6230f 1-94
+app/src/main/java/com/boyce/guangjian/grading/PhotoPalette.java
+  s_93dbbf524cefa4::t_90aeb005cea12f 1-89
+app/src/main/kotlin/com/boyce/guangjian/MainActivity.kt
+  s_93dbbf524cefa4::t_94c1b4b91274ef 1-53
+app/src/main/kotlin/com/boyce/guangjian/Theme.kt
+  s_93dbbf524cefa4::t_cc5143eaabc6b2 1-108
+app/src/main/kotlin/com/boyce/guangjian/grading/AlbumStore.kt
+  s_93dbbf524cefa4::t_996897ca7ef268 1-107
+app/src/main/kotlin/com/boyce/guangjian/grading/Beauty.kt
+  s_93dbbf524cefa4::t_3b1690d8aa428f 1-71
+app/src/main/kotlin/com/boyce/guangjian/grading/BeautyPanel.kt
+  s_93dbbf524cefa4::t_ea666dce7eeed5 1-146
+app/src/main/kotlin/com/boyce/guangjian/grading/BeautyPixels.kt
+  s_93dbbf524cefa4::t_6de02d562befb7 1-311
+app/src/main/kotlin/com/boyce/guangjian/grading/BrandInk.kt
+  s_93dbbf524cefa4::t_344c266cad8ee4 1-58
+app/src/main/kotlin/com/boyce/guangjian/grading/BrandMatcher.kt
+  s_93dbbf524cefa4::t_b0b589928ac931 1-21
+app/src/main/kotlin/com/boyce/guangjian/grading/BuiltInPresets.kt
+  s_93dbbf524cefa4::t_e61f91dc366bfb 1-104
+app/src/main/kotlin/com/boyce/guangjian/grading/CropEditor.kt
+  s_93dbbf524cefa4::t_0fc9aba109eaa7 1-302
+app/src/main/kotlin/com/boyce/guangjian/grading/CropFormat.kt
+  s_93dbbf524cefa4::t_a78f5339c1450f 1-33
+app/src/main/kotlin/com/boyce/guangjian/grading/DokaDetector.kt
+  s_93dbbf524cefa4::t_232dabf616c416 1-292
+app/src/main/kotlin/com/boyce/guangjian/grading/EditorWidgets.kt
+  s_93dbbf524cefa4::t_2a9a490bb6b382 1-58
+app/src/main/kotlin/com/boyce/guangjian/grading/LetteringControls.kt
+  s_93dbbf524cefa4::t_55abdf55bf2647 1-135
+app/src/main/kotlin/com/boyce/guangjian/grading/LocalAlbum.kt
+  s_93dbbf524cefa4::t_5035760ce5d455 1-331
+app/src/main/kotlin/com/boyce/guangjian/grading/LogoChooser.kt
+  s_93dbbf524cefa4::t_5b8346951c7a7f 1-181
+app/src/main/kotlin/com/boyce/guangjian/grading/ManualCrop.kt
+  s_93dbbf524cefa4::t_4169ef1f4a6895 1-114
+app/src/main/kotlin/com/boyce/guangjian/grading/MarkStyles.kt
+  s_93dbbf524cefa4::t_f7078f2b9319fb 1-101
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoEditor.kt
+  s_93dbbf524cefa4::t_8c8ad66206f634 1-636
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoFiles.kt
+  s_93dbbf524cefa4::t_db80dab393c9ed 1-120
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoFrame.kt
+  s_93dbbf524cefa4::t_4b80811cefbf0b 1-500
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoGrade.kt
+  s_93dbbf524cefa4::t_10f42c78d0bdf7 1-110
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoHome.kt
+  s_93dbbf524cefa4::t_f4299d00f25817 1-117
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoViewer.kt
+  s_93dbbf524cefa4::t_c32d4b807625ad 1-159
+app/src/main/kotlin/com/boyce/guangjian/grading/PresetControls.kt
+  s_93dbbf524cefa4::t_89d8d43d1f5913 1-191
+app/src/main/kotlin/com/boyce/guangjian/grading/PreviewGuide.kt
+  s_93dbbf524cefa4::t_3cf3bee862e0a5 1-59
+app/src/main/kotlin/com/boyce/guangjian/grading/PreviewTransform.kt
+  s_93dbbf524cefa4::t_40938045fcc06d 1-41
+app/src/main/kotlin/com/boyce/guangjian/grading/SmartCrop.kt
+  s_93dbbf524cefa4::t_83b01b3220de61 1-223
+app/src/main/kotlin/com/boyce/guangjian/grading/SmartCropUi.kt
+  s_93dbbf524cefa4::t_98f2726c12b7a2 1-181
+app/src/main/kotlin/com/boyce/guangjian/grading/SolidPalette.kt
+  s_93dbbf524cefa4::t_70a078ce8145a3 1-148
+app/src/main/kotlin/com/boyce/guangjian/grading/SpectralLooks.kt
+  s_93dbbf524cefa4::t_11cff0fb63c097 1-69
+app/src/main/kotlin/com/boyce/guangjian/grading/WatermarkPanel.kt
+  s_93dbbf524cefa4::t_676b03de7bb869 1-179
+app/src/main/res/drawable/light_print.xml
+  s_93dbbf524cefa4::t_39302b851ae751 1-45
+app/src/main/res/drawable/print_mono.xml
+  s_93dbbf524cefa4::t_bba853c439e166 1-8
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+  s_93dbbf524cefa4::t_1e35826c5e3400 1-5
+app/src/main/res/values-zh/album.xml
+  s_93dbbf524cefa4::t_9efe6decd9cbac 1-23
+app/src/main/res/values-zh/app.xml
+  s_93dbbf524cefa4::t_4df590cc46580d 1-12
+app/src/main/res/values-zh/beauty.xml
+  s_93dbbf524cefa4::t_4e9ad537089ef0 1-38
+app/src/main/res/values-zh/grading.xml
+  s_93dbbf524cefa4::t_392d0d48d691b1 1-77
+app/src/main/res/values-zh/mark_styles.xml
+  s_93dbbf524cefa4::t_b47b95e15745b6 1-36
+app/src/main/res/values-zh/preset_styles.xml
+  s_93dbbf524cefa4::t_551522923fc59d 1-8
+app/src/main/res/values-zh/saved_marks.xml
+  s_93dbbf524cefa4::t_0e971e2959af28 1-20
+app/src/main/res/values-zh/smart_crop.xml
+  s_93dbbf524cefa4::t_24139db774dbb8 1-19
+app/src/main/res/values-zh/solid.xml
+  s_93dbbf524cefa4::t_d0892f0822114d 1-7
+app/src/main/res/values-zh/viewer.xml
+  s_93dbbf524cefa4::t_5e03bc8c0f7fb6 1-15
+app/src/main/res/values-zh/watermark.xml
+  s_93dbbf524cefa4::t_eb16a457c49512 1-60
+app/src/main/res/values/album.xml
+  s_93dbbf524cefa4::t_c5d082d070639d 1-23
+app/src/main/res/values/app.xml
+  s_93dbbf524cefa4::t_104ab197ec47cd 1-20
+app/src/main/res/values/beauty.xml
+  s_93dbbf524cefa4::t_09080f73164b33 1-38
+app/src/main/res/values/grading.xml
+  s_93dbbf524cefa4::t_866965b9f1bbd6 1-77
+app/src/main/res/values/mark_styles.xml
+  s_93dbbf524cefa4::t_7072aff14d4e8f 1-36
+app/src/main/res/values/preset_styles.xml
+  s_93dbbf524cefa4::t_450bd47eac7751 1-8
+app/src/main/res/values/saved_marks.xml
+  s_93dbbf524cefa4::t_fcb2cb9aa8c306 1-20
+app/src/main/res/values/smart_crop.xml
+  s_93dbbf524cefa4::t_9c367f2c8260f5 1-19
+app/src/main/res/values/solid.xml
+  s_93dbbf524cefa4::t_3f5705783127cc 1-7
+app/src/main/res/values/viewer.xml
+  s_93dbbf524cefa4::t_706416b8af28af 1-15
+app/src/main/res/values/watermark.xml
+  s_93dbbf524cefa4::t_eb9f3b3b1fded8 1-60
+app/src/test/kotlin/com/boyce/guangjian/grading/AlbumStoreTest.kt
+  s_93dbbf524cefa4::t_c18884bfb28fa6 1-57
+app/src/test/kotlin/com/boyce/guangjian/grading/BeautyPixelsTest.kt
+  s_93dbbf524cefa4::t_36413fe9a28906 1-130
+app/src/test/kotlin/com/boyce/guangjian/grading/BrandAssetsTest.kt
+  s_93dbbf524cefa4::t_f6837bc2088d61 1-43
+app/src/test/kotlin/com/boyce/guangjian/grading/CropFormatTest.kt
+  s_93dbbf524cefa4::t_907751ca187aca 1-32
+app/src/test/kotlin/com/boyce/guangjian/grading/FilmReplacementTest.kt
+  s_93dbbf524cefa4::t_271a1f8009a267 1-33
+app/src/test/kotlin/com/boyce/guangjian/grading/GradingAdditionTest.kt
+  s_93dbbf524cefa4::t_1c2a38d3ac43ae 1-94
+app/src/test/kotlin/com/boyce/guangjian/grading/ManualCropTest.kt
+  s_93dbbf524cefa4::t_13ab46d80c36bc 1-119
+app/src/test/kotlin/com/boyce/guangjian/grading/MarkStylesTest.kt
+  s_93dbbf524cefa4::t_00748a59c65d9b 1-49
+app/src/test/kotlin/com/boyce/guangjian/grading/PhotoGradeTest.kt
+  s_93dbbf524cefa4::t_4d1ecde0286466 1-88
+app/src/test/kotlin/com/boyce/guangjian/grading/PhotoMetadataTest.kt
+  s_93dbbf524cefa4::t_102a1db1b0f210 1-53
+app/src/test/kotlin/com/boyce/guangjian/grading/PreviewTransformTest.kt
+  s_93dbbf524cefa4::t_8d7dd5cfdde1eb 1-72
+app/src/test/kotlin/com/boyce/guangjian/grading/SmartCropTest.kt
+  s_93dbbf524cefa4::t_22450497cffa0b 1-129
+build.gradle.kts
+  s_93dbbf524cefa4::t_5d76a4132e63c0 1-5
+gradle.properties
+  s_93dbbf524cefa4::t_c69fce6774316d 1-3
+gradle/wrapper/gradle-wrapper.properties
+  s_93dbbf524cefa4::t_17fec50d5ec438 1-10
+gradlew
+  s_93dbbf524cefa4::t_2215b1d8c9eb43 1-248
+gradlew.bat
+  s_93dbbf524cefa4::t_d1939a2049515c 1-112
+settings.gradle.kts
+  s_93dbbf524cefa4::t_d6e0da3c82bd20 1-12
+spektra/LICENSE
+  s_93dbbf524cefa4::t_c69f032071b1a3 1-674
+spektra/NOTICE.md
+  s_93dbbf524cefa4::t_e113caa6c0fd3e 1-184
+spektra/build.gradle.kts
+  s_93dbbf524cefa4::t_00917733a8823b 1-25
+spektra/rules.pro
+  s_93dbbf524cefa4::t_6b3884aa596ec2 1
+spektra/src/main/AndroidManifest.xml
+  s_93dbbf524cefa4::t_6c89ab1b3448d4 1-3
+spektra/src/main/assets/spektra/catalog.json
+  s_93dbbf524cefa4::t_51a298c11e0611 1-367
+spektra/src/main/assets/spektra/filters/neutral_print_filters.json
+  s_93dbbf524cefa4::t_d27aa0352e038c 1-898
+spektra/src/main/assets/spektra/icc/README.md
+  s_93dbbf524cefa4::t_bc57c9567558ab 1-42
+spektra/src/main/assets/spektra/icc/ellelstone/LICENSE-CC-BY-SA-3.0
+  s_93dbbf524cefa4::t_08a6c9fe947677 1-26
+spektra/src/main/assets/spektra/icc/saucecontrol/LICENSE-MIT
+  s_93dbbf524cefa4::t_41edb0957a0222 1-26
+spektra/src/main/assets/spektra/presets.json
+  s_93dbbf524cefa4::t_2e68791b94b5f0 1-361
+spektra/src/main/assets/spektra/profiles/cinestill_800t.json
+  s_93dbbf524cefa4::t_ad118f76510ba7 1-7099
+spektra/src/main/assets/spektra/profiles/fujifilm_c200.json
+  s_93dbbf524cefa4::t_54fec8a8a84664 1-7097
+spektra/src/main/assets/spektra/profiles/fujifilm_crystal_archive_typeii.json
+  s_93dbbf524cefa4::t_63c1b36777f50d 1-7040
+spektra/src/main/assets/spektra/profiles/fujifilm_neopan_acros_100_ii.json
+  s_93dbbf524cefa4::t_f68f37cf7d6143 1
+spektra/src/main/assets/spektra/profiles/fujifilm_pro_400h.json
+  s_93dbbf524cefa4::t_db949648a2b178 1-7097
+spektra/src/main/assets/spektra/profiles/fujifilm_provia_100f.json
+  s_93dbbf524cefa4::t_7438fa95c2114e 1-7097
+spektra/src/main/assets/spektra/profiles/fujifilm_velvia_100.json
+  s_93dbbf524cefa4::t_f680c3778e4c00 1-7097
+spektra/src/main/assets/spektra/profiles/fujifilm_xtra_400.json
+  s_93dbbf524cefa4::t_2b360b08d83bcf 1-7097
+spektra/src/main/assets/spektra/profiles/ilford_hp5_plus_400.json
+  s_93dbbf524cefa4::t_1216a38f56e832 1
+spektra/src/main/assets/spektra/profiles/ilford_multigrade_iv_rc.json
+  s_93dbbf524cefa4::t_1de6acad7670dd 1
+spektra/src/main/assets/spektra/profiles/kodak_2383.json
+  s_93dbbf524cefa4::t_17f76e57294579 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_2393.json
+  s_93dbbf524cefa4::t_a7836d189fbac0 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_ektachrome_100.json
+  s_93dbbf524cefa4::t_60d075088ddef2 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_ektacolor_edge.json
+  s_93dbbf524cefa4::t_430acf16e2ed72 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_ektar_100.json
+  s_93dbbf524cefa4::t_59c5deb7d5189a 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_endura_premier.json
+  s_93dbbf524cefa4::t_b19f0460f2a0f6 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_gold_200.json
+  s_93dbbf524cefa4::t_a29ce74707f1d8 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_kodachrome_64.json
+  s_93dbbf524cefa4::t_013529905e31a1 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_160.json
+  s_93dbbf524cefa4::t_78c290a61410dc 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_400.json
+  s_93dbbf524cefa4::t_4380f5cff33d34 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_800.json
+  s_93dbbf524cefa4::t_11f0cfd01b16f9 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_800_push1.json
+  s_93dbbf524cefa4::t_3ce234a93b6484 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_800_push2.json
+  s_93dbbf524cefa4::t_d4b94cbde73327 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_portra_endura.json
+  s_93dbbf524cefa4::t_bda353bf370d88 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_supra_endura.json
+  s_93dbbf524cefa4::t_63ca1916402451 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_tmax_100.json
+  s_93dbbf524cefa4::t_43e80fcf8bf86b 1
+spektra/src/main/assets/spektra/profiles/kodak_tri_x_400.json
+  s_93dbbf524cefa4::t_30eb255f5a8e72 1
+spektra/src/main/assets/spektra/profiles/kodak_ultra_endura.json
+  s_93dbbf524cefa4::t_9f28f2f0c6e7de 1-7040
+spektra/src/main/assets/spektra/profiles/kodak_ultramax_400.json
+  s_93dbbf524cefa4::t_1276aa23bb7ae5 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_verita_200d.json
+  s_93dbbf524cefa4::t_3f5441d975492e 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_vision3_200t.json
+  s_93dbbf524cefa4::t_6f1b364ddd0a2e 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_vision3_250d.json
+  s_93dbbf524cefa4::t_c4d8d1af135b79 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_vision3_500t.json
+  s_93dbbf524cefa4::t_9873c6b59f9a0a 1-7097
+spektra/src/main/assets/spektra/profiles/kodak_vision3_50d.json
+  s_93dbbf524cefa4::t_ed4c85f80772ec 1-7097
+spektra/src/main/cpp/CMakeLists.txt
+  s_93dbbf524cefa4::t_0f47939276693b 1-231
+spektra/src/main/cpp/gpu/cctf_encode.comp
+  s_93dbbf524cefa4::t_d91b48ee300381 1-13
+spektra/src/main/cpp/gpu/cctf_encode_spv.h
+  s_93dbbf524cefa4::t_0b1ec8a36a81c5 1-8
+spektra/src/main/cpp/gpu/cctf_encode_spv.inc
+  s_93dbbf524cefa4::t_3364afeff8a1c7 1-77
+spektra/src/main/cpp/gpu/contrast_mask.comp
+  s_93dbbf524cefa4::t_b9c38215c1e128 1-92
+spektra/src/main/cpp/gpu/contrast_mask_spv.h
+  s_93dbbf524cefa4::t_01d80e2eac6b6b 1-10
+spektra/src/main/cpp/gpu/contrast_mask_spv.inc
+  s_93dbbf524cefa4::t_c71eb9d376f8ef 1-643
+spektra/src/main/cpp/gpu/fft_convolve.comp
+  s_93dbbf524cefa4::t_3c07df952fa43e 1-570
+spektra/src/main/cpp/gpu/fft_convolve_spv.h
+  s_93dbbf524cefa4::t_e9c772a808e71f 1-10
+spektra/src/main/cpp/gpu/fft_convolve_spv.inc
+  s_93dbbf524cefa4::t_73cfb0d5ea3c19 1-2601
+spektra/src/main/cpp/gpu/filming.comp
+  s_93dbbf524cefa4::t_57c69ee82caba1 1-166
+spektra/src/main/cpp/gpu/filming_spv.h
+  s_93dbbf524cefa4::t_7e34045339db5c 1-10
+spektra/src/main/cpp/gpu/filming_spv.inc
+  s_93dbbf524cefa4::t_0723f585f0c262 1-1378
+spektra/src/main/cpp/gpu/filming_stage.comp
+  s_93dbbf524cefa4::t_5038ea5b58b56a 1-401
+spektra/src/main/cpp/gpu/filming_stage_spv.h
+  s_93dbbf524cefa4::t_433081eea947c0 1-10
+spektra/src/main/cpp/gpu/filming_stage_spv.inc
+  s_93dbbf524cefa4::t_a79aee4b11d76a 1-1995
+spektra/src/main/cpp/gpu/glare.comp
+  s_93dbbf524cefa4::t_cc7769e18c81ff 1-123
+spektra/src/main/cpp/gpu/glare_spv.h
+  s_93dbbf524cefa4::t_dfa277a9c585f9 1-10
+spektra/src/main/cpp/gpu/glare_spv.inc
+  s_93dbbf524cefa4::t_8c45609a997b88 1-485
+spektra/src/main/cpp/gpu/grain.comp
+  s_93dbbf524cefa4::t_56253a3c62e45f 1-209
+spektra/src/main/cpp/gpu/grain_spv.h
+  s_93dbbf524cefa4::t_aaf63f81b8c46b 1-10
+spektra/src/main/cpp/gpu/grain_spv.inc
+  s_93dbbf524cefa4::t_71d02415a8c53e 1-862
+spektra/src/main/cpp/gpu/halation_scatter.comp
+  s_93dbbf524cefa4::t_00e4243b3cc54e 1-507
+spektra/src/main/cpp/gpu/halation_scatter_spv.h
+  s_93dbbf524cefa4::t_72a34d100b6e67 1-10
+spektra/src/main/cpp/gpu/halation_scatter_spv.inc
+  s_93dbbf524cefa4::t_9efb45a35b94c2 1-2479
+spektra/src/main/cpp/gpu/pointwise_spirv.sha256
+  s_93dbbf524cefa4::t_84da8cc722ff98 1-39
+spektra/src/main/cpp/gpu/printing.comp
+  s_93dbbf524cefa4::t_754cab40774e36 1-93
+spektra/src/main/cpp/gpu/printing_spv.h
+  s_93dbbf524cefa4::t_bbdfd3ef0e6b1e 1-10
+spektra/src/main/cpp/gpu/printing_spv.inc
+  s_93dbbf524cefa4::t_53cdd435107130 1-713
+spektra/src/main/cpp/gpu/regenerate_pointwise_spirv.ps1
+  s_93dbbf524cefa4::t_14659722104650 1-65
+spektra/src/main/cpp/gpu/scan_spectral.comp
+  s_93dbbf524cefa4::t_55ca4f9f24dd66 1-41
+spektra/src/main/cpp/gpu/scan_spectral_chain.comp
+  s_93dbbf524cefa4::t_aab1bc8b99f7ae 1-52
+spektra/src/main/cpp/gpu/scan_spectral_chain_spv.h
+  s_93dbbf524cefa4::t_88c93e82cd4bb1 1-10
+spektra/src/main/cpp/gpu/scan_spectral_chain_spv.inc
+  s_93dbbf524cefa4::t_46fc86a5d40047 1-483
+spektra/src/main/cpp/gpu/scan_spectral_lin.comp
+  s_93dbbf524cefa4::t_4a98b4f2194ccb 1-42
+spektra/src/main/cpp/gpu/scan_spectral_lin_spv.h
+  s_93dbbf524cefa4::t_81683243002c9a 1-10
+spektra/src/main/cpp/gpu/scan_spectral_lin_spv.inc
+  s_93dbbf524cefa4::t_673d8b8e94506b 1-311
+spektra/src/main/cpp/gpu/scan_spectral_spv.h
+  s_93dbbf524cefa4::t_833fb1817290b4 1-8
+spektra/src/main/cpp/gpu/scan_spectral_spv.inc
+  s_93dbbf524cefa4::t_9a0301abd0b5d6 1-254
+spektra/src/main/cpp/gpu/tests/pointwise_chain_oracle.h
+  s_93dbbf524cefa4::t_4d7d83a2ecfade 1-258
+spektra/src/main/cpp/gpu/tests/test_contrast_mask_gpu.cpp
+  s_93dbbf524cefa4::t_0b9ed43d906ff7 1-152
+spektra/src/main/cpp/gpu/tests/test_fft_convolve_gpu.cpp
+  s_93dbbf524cefa4::t_95f14cc2e2cf33 1-672
+spektra/src/main/cpp/gpu/tests/test_filming_stage_gpu.cpp
+  s_93dbbf524cefa4::t_a7b2130ef13405 1-668
+spektra/src/main/cpp/gpu/tests/test_grain_gpu.cpp
+  s_93dbbf524cefa4::t_f85be9f678a83b 1-435
+spektra/src/main/cpp/gpu/tests/test_halation_gpu.cpp
+  s_93dbbf524cefa4::t_2a078fa94acb0b 1-949
+spektra/src/main/cpp/gpu/tests/test_pointwise_chain.cpp
+  s_93dbbf524cefa4::t_383d6dd7a9d1a2 1-332
+spektra/src/main/cpp/gpu/vulkan_compute.cpp
+  s_93dbbf524cefa4::t_83943e6241ed5d 1-5269
+spektra/src/main/cpp/gpu/vulkan_compute.h
+  s_93dbbf524cefa4::t_13dfb56dc4ed77 1-781
+spektra/src/main/cpp/io/npy_lut.cpp
+  s_93dbbf524cefa4::t_a314899f31dbf0 1-398
+spektra/src/main/cpp/io/npy_lut.h
+  s_93dbbf524cefa4::t_f6e242f0b1f18f 1-84
+spektra/src/main/cpp/jni_safety.h
+  s_93dbbf524cefa4::t_199dcfb913b6e0 1-251
+spektra/src/main/cpp/kernels/exp10.h
+  s_93dbbf524cefa4::t_2f295c8a808eb9 1-109
+spektra/src/main/cpp/kernels/exponential_filter.cpp
+  s_93dbbf524cefa4::t_73d90ba00baca3 1-339
+spektra/src/main/cpp/kernels/exponential_filter.h
+  s_93dbbf524cefa4::t_8bf5f5fec19fb3 1-71
+spektra/src/main/cpp/kernels/fft.cpp
+  s_93dbbf524cefa4::t_f3c1aff4e0eaf2 1-225
+spektra/src/main/cpp/kernels/fft.h
+  s_93dbbf524cefa4::t_3e594fb274584e 1-144
+spektra/src/main/cpp/kernels/fft_convolve.cpp
+  s_93dbbf524cefa4::t_109d5c6caf69bc 1-321
+spektra/src/main/cpp/kernels/fft_convolve.h
+  s_93dbbf524cefa4::t_8c0dcd3ec339ce 1-130
+spektra/src/main/cpp/kernels/float_buffer.h
+  s_93dbbf524cefa4::t_79da5480f1d26d 1-52
+spektra/src/main/cpp/kernels/gaussian.cpp
+  s_93dbbf524cefa4::t_d13f7817894614 1-297
+spektra/src/main/cpp/kernels/gaussian.h
+  s_93dbbf524cefa4::t_0dd423b9a42c88 1-53
+spektra/src/main/cpp/kernels/gaussian_hwy.cpp
+  s_93dbbf524cefa4::t_b1befca31ef5c9 1-112
+spektra/src/main/cpp/kernels/gaussian_hwy.h
+  s_93dbbf524cefa4::t_d5efa7e21a2a4b 1-73
+spektra/src/main/cpp/kernels/half.cpp
+  s_93dbbf524cefa4::t_2ff5337a096887 1-107
+spektra/src/main/cpp/kernels/half.h
+  s_93dbbf524cefa4::t_1aa4ae2873577f 1-38
+spektra/src/main/cpp/kernels/interp.cpp
+  s_93dbbf524cefa4::t_8cf70dd48e2583 1-166
+spektra/src/main/cpp/kernels/interp.h
+  s_93dbbf524cefa4::t_4c96ed4c22dc05 1-53
+spektra/src/main/cpp/kernels/lut3d.cpp
+  s_93dbbf524cefa4::t_16049bc062246b 1-409
+spektra/src/main/cpp/kernels/lut3d.h
+  s_93dbbf524cefa4::t_811416e34ecb2c 1-112
+spektra/src/main/cpp/kernels/lut3d_cache.cpp
+  s_93dbbf524cefa4::t_1aa861b2cd8de8 1-94
+spektra/src/main/cpp/kernels/lut3d_cache.h
+  s_93dbbf524cefa4::t_c6e3b70a0ec8cd 1-165
+spektra/src/main/cpp/kernels/pack_display.cpp
+  s_93dbbf524cefa4::t_ccd7ba4bf63f39 1-52
+spektra/src/main/cpp/kernels/pack_display.h
+  s_93dbbf524cefa4::t_f50b53a561705f 1-42
+spektra/src/main/cpp/kernels/parallel.cpp
+  s_93dbbf524cefa4::t_dc30d40e4995ef 1-554
+spektra/src/main/cpp/kernels/parallel.h
+  s_93dbbf524cefa4::t_380643ff49a203 1-734
+spektra/src/main/cpp/kernels/spectral_upsampling.cpp
+  s_93dbbf524cefa4::t_67ee427850e566 1-241
+spektra/src/main/cpp/kernels/spectral_upsampling.h
+  s_93dbbf524cefa4::t_493866f6622fdd 1-102
+spektra/src/main/cpp/kernels/stats.cpp
+  s_93dbbf524cefa4::t_d6ec51619ce370 1-155
+spektra/src/main/cpp/kernels/stats.h
+  s_93dbbf524cefa4::t_49d9d3fe753e3b 1-213
+spektra/src/main/cpp/kernels/tonecurve.cpp
+  s_93dbbf524cefa4::t_f4a489f88da0de 1-108
+spektra/src/main/cpp/kernels/tonecurve.h
+  s_93dbbf524cefa4::t_50bba6e2f2631c 1-59
+spektra/src/main/cpp/kernels/uniform_axis.h
+  s_93dbbf524cefa4::t_07d9905721452b 1-102
+spektra/src/main/cpp/model/color_filters.cpp
+  s_93dbbf524cefa4::t_8432514a360d2a 1-122
+spektra/src/main/cpp/model/color_filters.h
+  s_93dbbf524cefa4::t_bef358c0fab8d2 1-45
+spektra/src/main/cpp/model/color_output.cpp
+  s_93dbbf524cefa4::t_91b8e67826800e 1-339
+spektra/src/main/cpp/model/color_output.h
+  s_93dbbf524cefa4::t_88aa0c11abfa99 1-118
+spektra/src/main/cpp/model/contrast_mask.cpp
+  s_93dbbf524cefa4::t_6af717fcc50149 1-282
+spektra/src/main/cpp/model/contrast_mask.h
+  s_93dbbf524cefa4::t_07603dcf27c4be 1-133
+spektra/src/main/cpp/model/conversions.cpp
+  s_93dbbf524cefa4::t_eaa578c952b7d2 1-87
+spektra/src/main/cpp/model/conversions.h
+  s_93dbbf524cefa4::t_6e57064fc33e26 1-61
+spektra/src/main/cpp/model/couplers.cpp
+  s_93dbbf524cefa4::t_f6be3005fcc686 1-528
+spektra/src/main/cpp/model/couplers.h
+  s_93dbbf524cefa4::t_5eb640435f2bfb 1-114
+spektra/src/main/cpp/model/date_stamp.cpp
+  s_93dbbf524cefa4::t_d646faa3d3162d 1-189
+spektra/src/main/cpp/model/date_stamp.h
+  s_93dbbf524cefa4::t_cc6cf3176d8fc0 1-81
+spektra/src/main/cpp/model/density_curves.cpp
+  s_93dbbf524cefa4::t_865d70f19a5272 1-129
+spektra/src/main/cpp/model/density_curves.h
+  s_93dbbf524cefa4::t_bdb10151f8f4a9 1-77
+spektra/src/main/cpp/model/diffusion.cpp
+  s_93dbbf524cefa4::t_f65473e149c0e9 1-1818
+spektra/src/main/cpp/model/diffusion.h
+  s_93dbbf524cefa4::t_5de3c5fc94890f 1-315
+spektra/src/main/cpp/model/emulsion.cpp
+  s_93dbbf524cefa4::t_aa3e547905d198 1-46
+spektra/src/main/cpp/model/emulsion.h
+  s_93dbbf524cefa4::t_49ba02ce7318fa 1-41
+spektra/src/main/cpp/model/gamut_compression.cpp
+  s_93dbbf524cefa4::t_3b5ef3483a2efd 1-1083
+spektra/src/main/cpp/model/gamut_compression.h
+  s_93dbbf524cefa4::t_a7e3f8bbc9d07a 1-199
+spektra/src/main/cpp/model/glare.cpp
+  s_93dbbf524cefa4::t_2e274926127040 1-103
+spektra/src/main/cpp/model/glare.h
+  s_93dbbf524cefa4::t_baa23a1e9c41bc 1-52
+spektra/src/main/cpp/model/grain.cpp
+  s_93dbbf524cefa4::t_8dedf78217b218 1-514
+spektra/src/main/cpp/model/grain.h
+  s_93dbbf524cefa4::t_2d05fee39b9bc5 1-189
+spektra/src/main/cpp/model/morph_curves.cpp
+  s_93dbbf524cefa4::t_4fea8b52ea3636 1-223
+spektra/src/main/cpp/model/morph_curves.h
+  s_93dbbf524cefa4::t_e0ff06874553b5 1-70
+spektra/src/main/cpp/model/scene_latitude.cpp
+  s_93dbbf524cefa4::t_aadf47bd5976dc 1-95
+spektra/src/main/cpp/model/scene_latitude.h
+  s_93dbbf524cefa4::t_b7fb2ef3adf68b 1-73
+spektra/src/main/cpp/model/spectral.cpp
+  s_93dbbf524cefa4::t_e944cce152c04a 1-126
+spektra/src/main/cpp/model/spectral.h
+  s_93dbbf524cefa4::t_587d103e49cd92 1-60
+spektra/src/main/cpp/profiles/json_min.h
+  s_93dbbf524cefa4::t_888f491b88c258 1-420
+spektra/src/main/cpp/profiles/profile.cpp
+  s_93dbbf524cefa4::t_0c9ab67835e5b0 1-395
+spektra/src/main/cpp/profiles/profile.h
+  s_93dbbf524cefa4::t_312ac52bff8f5f 1-103
+spektra/src/main/cpp/runtime/color_reference.cpp
+  s_93dbbf524cefa4::t_45eca14810f84c 1-229
+spektra/src/main/cpp/runtime/color_reference.h
+  s_93dbbf524cefa4::t_bd05c02889549a 1-126
+spektra/src/main/cpp/runtime/memory_budget.h
+  s_93dbbf524cefa4::t_d543070e8506ea 1-419
+spektra/src/main/cpp/runtime/params.cpp
+  s_93dbbf524cefa4::t_e4642f1f3668d4 1-227
+spektra/src/main/cpp/runtime/params.h
+  s_93dbbf524cefa4::t_30ebdee5caec94 1-336
+spektra/src/main/cpp/runtime/params_manifest.h
+  s_93dbbf524cefa4::t_523e805a70fe03 1-292
+spektra/src/main/cpp/runtime/print_digest.cpp
+  s_93dbbf524cefa4::t_5808733c882b80 1-246
+spektra/src/main/cpp/runtime/print_digest.h
+  s_93dbbf524cefa4::t_05fda2eb61d593 1-101
+spektra/src/main/cpp/runtime/stage_timer.h
+  s_93dbbf524cefa4::t_04c9bfed98317c 1-1003
+spektra/src/main/cpp/runtime/stages/autoexposure.cpp
+  s_93dbbf524cefa4::t_8c15052b4478cf 1-408
+spektra/src/main/cpp/runtime/stages/autoexposure.h
+  s_93dbbf524cefa4::t_1ffc3a642f84ec 1-120
+spektra/src/main/cpp/runtime/stages/crop_resize.cpp
+  s_93dbbf524cefa4::t_82f164d51746a9 1-406
+spektra/src/main/cpp/runtime/stages/crop_resize.h
+  s_93dbbf524cefa4::t_6514818d9da727 1-104
+spektra/src/main/cpp/runtime/stages/filming.cpp
+  s_93dbbf524cefa4::t_340946c834cb16 1-1068
+spektra/src/main/cpp/runtime/stages/filming.h
+  s_93dbbf524cefa4::t_2572a320d1aa5c 1-146
+spektra/src/main/cpp/runtime/stages/printing.cpp
+  s_93dbbf524cefa4::t_0616a0d26f0eef 1-842
+spektra/src/main/cpp/runtime/stages/printing.h
+  s_93dbbf524cefa4::t_39902c8a4f5ef5 1-80
+spektra/src/main/cpp/runtime/stages/scanning.cpp
+  s_93dbbf524cefa4::t_568a7f0e723d67 1-993
+spektra/src/main/cpp/runtime/stages/scanning.h
+  s_93dbbf524cefa4::t_e310c2ab61c64a 1-196
+spektra/src/main/cpp/runtime/tc_lut_cache.cpp
+  s_93dbbf524cefa4::t_89f491703cb3c7 1-422
+spektra/src/main/cpp/runtime/tc_lut_cache.h
+  s_93dbbf524cefa4::t_2a3212c3cd26a8 1-121
+spektra/src/main/cpp/spektra.cpp
+  s_93dbbf524cefa4::t_dd8e4977551e84 1-5084
+spektra/src/main/cpp/spektra.h
+  s_93dbbf524cefa4::t_6672426dc28f35 1-748
+spektra/src/main/cpp/spektra_jni.cpp
+  s_93dbbf524cefa4::t_0588d9dafec90e 1-2110
+spektra/src/main/cpp/tests/CMakeLists.txt
+  s_93dbbf524cefa4::t_7eee6995b28538 1-149
+spektra/src/main/cpp/tests/bench_diffusion_mixture.cpp
+  s_93dbbf524cefa4::t_15fb947479cdcc 1-294
+spektra/src/main/cpp/tests/bench_grain_density.cpp
+  s_93dbbf524cefa4::t_c2d93e71bef473 1-114
+spektra/src/main/cpp/tests/bench_stages.cpp
+  s_93dbbf524cefa4::t_d5aead569229d4 1-335
+spektra/src/main/cpp/tests/fuzz_json_profile.cpp
+  s_93dbbf524cefa4::t_7271ba4914a4c4 1-39
+spektra/src/main/cpp/tests/gen_grain_ref.py
+  s_93dbbf524cefa4::t_eebc04dd10ce31 1-139
+spektra/src/main/cpp/tests/gen_grain_sublayer_ref.py
+  s_93dbbf524cefa4::t_981cac33690586 1-185
+spektra/src/main/cpp/tests/gen_output_spaces_ref.py
+  s_93dbbf524cefa4::t_1a24f21bb60a54 1-104
+spektra/src/main/cpp/tests/grain_ref_stats.json
+  s_93dbbf524cefa4::t_758511916e6329 1-49
+spektra/src/main/cpp/tests/grain_sublayer_ref_stats.json
+  s_93dbbf524cefa4::t_8c0919eefe4845 1-96
+spektra/src/main/cpp/tests/render_grain_pair.cpp
+  s_93dbbf524cefa4::t_6c05319ab2f8f4 1-142
+spektra/src/main/cpp/tests/test_autoexposure.cpp
+  s_93dbbf524cefa4::t_3e32cc02c3edce 1-266
+spektra/src/main/cpp/tests/test_bake_lut.cpp
+  s_93dbbf524cefa4::t_9968344c02ff2f 1-455
+spektra/src/main/cpp/tests/test_band_render.cpp
+  s_93dbbf524cefa4::t_f15d7346757a04 1-767
+spektra/src/main/cpp/tests/test_band_seam_sweep.cpp
+  s_93dbbf524cefa4::t_4e2b8140b2df67 1-290
+spektra/src/main/cpp/tests/test_binomial_shortcircuit.cpp
+  s_93dbbf524cefa4::t_6990aa85a0f9c8 1-238
+spektra/src/main/cpp/tests/test_bw_print_e2e.cpp
+  s_93dbbf524cefa4::t_aaa358650fd9b2 1-211
+spektra/src/main/cpp/tests/test_camera_uvir_e2e.cpp
+  s_93dbbf524cefa4::t_0a3d7933300134 1-215
+spektra/src/main/cpp/tests/test_cancellation_api.cpp
+  s_93dbbf524cefa4::t_019fbf58ace91b 1-193
+spektra/src/main/cpp/tests/test_contrast_mask_e2e.cpp
+  s_93dbbf524cefa4::t_c987b4a0fd3574 1-382
+spektra/src/main/cpp/tests/test_crop_resize.cpp
+  s_93dbbf524cefa4::t_876e7306d0bde8 1-194
+spektra/src/main/cpp/tests/test_date_stamp_e2e.cpp
+  s_93dbbf524cefa4::t_42455337b85d97 1-426
+spektra/src/main/cpp/tests/test_diffusion.cpp
+  s_93dbbf524cefa4::t_68ed359a1dc673 1-146
+spektra/src/main/cpp/tests/test_diffusion_e2e.cpp
+  s_93dbbf524cefa4::t_a93080b81f5fb5 1-220
+spektra/src/main/cpp/tests/test_downscale.cpp
+  s_93dbbf524cefa4::t_ecc6906204d97a 1-168
+spektra/src/main/cpp/tests/test_enlarger_lut_e2e.cpp
+  s_93dbbf524cefa4::t_4611fdbcb55a2e 1-178
+spektra/src/main/cpp/tests/test_fft_convolve.cpp
+  s_93dbbf524cefa4::t_faab410cb5e928 1-260
+spektra/src/main/cpp/tests/test_filming.cpp
+  s_93dbbf524cefa4::t_d00987112a96c6 1-186
+spektra/src/main/cpp/tests/test_gamut_in_xy.cpp
+  s_93dbbf524cefa4::t_3f37988315994b 1-169
+spektra/src/main/cpp/tests/test_gamut_out_aces.cpp
+  s_93dbbf524cefa4::t_c514b56742fbe8 1-116
+spektra/src/main/cpp/tests/test_gamut_out_cam16ucs.cpp
+  s_93dbbf524cefa4::t_b3c641bb7e7194 1-137
+spektra/src/main/cpp/tests/test_gamut_out_jzazbz.cpp
+  s_93dbbf524cefa4::t_3cbd79187c5fc7 1-137
+spektra/src/main/cpp/tests/test_gamut_out_oklch.cpp
+  s_93dbbf524cefa4::t_2884460a82951f 1-143
+spektra/src/main/cpp/tests/test_gamut_out_oklrab.cpp
+  s_93dbbf524cefa4::t_2e5adce50082a4 1-146
+spektra/src/main/cpp/tests/test_gaussian_hwy.cpp
+  s_93dbbf524cefa4::t_0efcdeca0d17ec 1-207
+spektra/src/main/cpp/tests/test_glare_sampler.cpp
+  s_93dbbf524cefa4::t_2f40d3e7ce59a2 1-195
+spektra/src/main/cpp/tests/test_gpu_host.cpp
+  s_93dbbf524cefa4::t_57f0df9d078ffb 1-1159
+spektra/src/main/cpp/tests/test_grain.cpp
+  s_93dbbf524cefa4::t_d7079f496d22fe 1-436
+spektra/src/main/cpp/tests/test_grain_sublayer.cpp
+  s_93dbbf524cefa4::t_29a05d4fc2e663 1-332
+spektra/src/main/cpp/tests/test_half.cpp
+  s_93dbbf524cefa4::t_28d8d497bc9396 1-113
+spektra/src/main/cpp/tests/test_hanatos_surface_e2e.cpp
+  s_93dbbf524cefa4::t_19757dcf7b5233 1-278
+spektra/src/main/cpp/tests/test_highlight_boost_e2e.cpp
+  s_93dbbf524cefa4::t_2bca7c1f55efe4 1-246
+spektra/src/main/cpp/tests/test_jni_safety.cpp
+  s_93dbbf524cefa4::t_78987a895b033f 1-341
+spektra/src/main/cpp/tests/test_json_profile.cpp
+  s_93dbbf524cefa4::t_54e479da6f9fa6 1-703
+spektra/src/main/cpp/tests/test_lensblur.cpp
+  s_93dbbf524cefa4::t_f1604b6d180a0a 1-225
+spektra/src/main/cpp/tests/test_lut_accel.cpp
+  s_93dbbf524cefa4::t_cdc914a2aaf45c 1-165
+spektra/src/main/cpp/tests/test_lut_cache_e2e.cpp
+  s_93dbbf524cefa4::t_dfc7d77808cb52 1-355
+spektra/src/main/cpp/tests/test_normal_generator.cpp
+  s_93dbbf524cefa4::t_40bace1ca2a057 1-153
+spektra/src/main/cpp/tests/test_np_interp.cpp
+  s_93dbbf524cefa4::t_1e3a9dde81c31d 1-88
+spektra/src/main/cpp/tests/test_npy_lut.cpp
+  s_93dbbf524cefa4::t_84e7cf9c369edb 1-270
+spektra/src/main/cpp/tests/test_output_spaces.cpp
+  s_93dbbf524cefa4::t_b6814b7ce97b20 1-205
+spektra/src/main/cpp/tests/test_pack_display.cpp
+  s_93dbbf524cefa4::t_3ae37f222ed95f 1-132
+spektra/src/main/cpp/tests/test_parallel.cpp
+  s_93dbbf524cefa4::t_40c920c4a36c60 1-624
+spektra/src/main/cpp/tests/test_parallel_exceptions.cpp
+  s_93dbbf524cefa4::t_19c8eab17b38a6 1-151
+spektra/src/main/cpp/tests/test_params_passthrough.cpp
+  s_93dbbf524cefa4::t_2e89f2b6309358 1-295
+spektra/src/main/cpp/tests/test_preflash_e2e.cpp
+  s_93dbbf524cefa4::t_3a8eaec0f912d3 1-242
+spektra/src/main/cpp/tests/test_print_curves_morph.cpp
+  s_93dbbf524cefa4::t_b59588c193bb8f 1-128
+spektra/src/main/cpp/tests/test_print_evcomp_e2e.cpp
+  s_93dbbf524cefa4::t_383e8be11e6800 1-277
+spektra/src/main/cpp/tests/test_print_spatial_e2e.cpp
+  s_93dbbf524cefa4::t_dde3ec84674f8f 1-253
+spektra/src/main/cpp/tests/test_provia_couplers_e2e.cpp
+  s_93dbbf524cefa4::t_69035c6918d405 1-178
+spektra/src/main/cpp/tests/test_scanner_bwcorr_e2e.cpp
+  s_93dbbf524cefa4::t_16934dd2bec49f 1-460
+spektra/src/main/cpp/tests/test_scanner_lut_e2e.cpp
+  s_93dbbf524cefa4::t_647d288e12e06c 1-242
+spektra/src/main/cpp/tests/test_scene_latitude_e2e.cpp
+  s_93dbbf524cefa4::t_25408be8898acf 1-387
+spektra/src/main/cpp/tests/test_simulate_e2e.cpp
+  s_93dbbf524cefa4::t_c60af7f926c133 1-1033
+spektra/src/main/cpp/tests/test_small_preview_aa.cpp
+  s_93dbbf524cefa4::t_830d65ad4b0751 1-139
+spektra/src/main/cpp/tests/test_spatial.cpp
+  s_93dbbf524cefa4::t_4861e43011e60a 1-196
+spektra/src/main/cpp/tests/test_spatial_decouple_e2e.cpp
+  s_93dbbf524cefa4::t_65fb04ea22f574 1-266
+spektra/src/main/cpp/tests/test_spectral_blur_e2e.cpp
+  s_93dbbf524cefa4::t_f699b9876b65e0 1-284
+spektra/src/main/cpp/tests/test_stage_timings.cpp
+  s_93dbbf524cefa4::t_4210f1b62468ca 1-88
+spektra/src/main/cpp/tests/test_tc_lut_cache.cpp
+  s_93dbbf524cefa4::t_94c8c79dd962ca 1-494
+spektra/src/main/cpp/tests/test_tonecurve.cpp
+  s_93dbbf524cefa4::t_0845931253994a 1-135
+spektra/src/main/kotlin/com/spectrafilm/engine/SpektraEngine.kt
+  s_93dbbf524cefa4::t_6a65ca37dc48eb 1-930
+spektra/src/main/kotlin/com/spectrafilm/engine/SpektraParams.kt
+  s_93dbbf524cefa4::t_40ae0550e8bee0 1-368
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "341f027c8f99004c4036bd2fb909db42f829989c",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
