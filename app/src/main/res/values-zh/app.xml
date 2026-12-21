@@ -1,0 +1,12 @@
+<resources>
+    <string name="home_title">轻印</string>
+    <string name="home_subtitle">智能构图　胶片调色　画框水印</string>
+    <string name="brand_templates">模板</string>
+    <string name="brand_custom">自定义</string>
+    <string name="brand_camera">相机</string>
+    <string name="brand_phone">手机</string>
+    <string name="brand_custom_hint">从相册选择自己的 Logo</string>
+    <string name="brand_template_hint">21 款相机与手机品牌标志</string>
+    <string name="theme_light">亮色模式</string>
+    <string name="theme_dark">暗色模式</string>
+</resources>

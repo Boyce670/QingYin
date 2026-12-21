@@ -1,0 +1,19 @@
+<resources>
+    <string name="crop_smart">Auto crop</string>
+    <string name="crop_start">Analyzing photo</string>
+    <string name="crop_faces">Detecting faces</string>
+    <string name="crop_subjects">Finding subjects</string>
+    <string name="crop_balance">Comparing compositions</string>
+    <string name="crop_frame">Reframing</string>
+    <string name="crop_keep">Keeping the full photo</string>
+    <string name="crop_error">Could not crop. Your photo is unchanged.</string>
+    <string name="crop_degraded">Some models are unavailable. Used visual detail to crop.</string>
+    <string name="crop_title">Crop</string>
+    <string name="crop_free">Free</string>
+    <string name="crop_original">Original</string>
+    <string name="crop_hint">Drag the edges to resize or drag inside to move</string>
+    <string name="crop_reset">Full photo</string>
+    <string name="crop_area">Crop area</string>
+    <string name="crop_size">%1$d × %2$d px</string>
+    <string name="crop_apply">Apply</string>
+</resources>

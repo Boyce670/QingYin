@@ -1,0 +1,15 @@
+<resources>
+    <string name="viewer_guide">Preview gestures</string>
+    <string name="viewer_open">View full screen</string>
+    <string name="viewer_exit">Return to editing</string>
+    <string name="viewer_tap">Tap for full screen</string>
+    <string name="viewer_tap_hint">Tap again to return to the same editing panel.</string>
+    <string name="viewer_hold">Hold to compare</string>
+    <string name="viewer_hold_hint">See the original in either view. Release to see your edits.</string>
+    <string name="viewer_zoom">Inspect the details</string>
+    <string name="viewer_zoom_hint">In full screen, double-tap to zoom or reset. Pinch to resize and drag to pan.</string>
+    <string name="viewer_try">Try full screen</string>
+    <string name="viewer_skip">Continue editing</string>
+    <string name="viewer_help">Gestures and credits</string>
+    <string name="viewer_reset">Reset zoom</string>
+</resources>

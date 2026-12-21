@@ -1,0 +1,14 @@
+QingYin 1.0.0 — On-device ML resources from Google MediaPipe
+Both files are unmodified. The MediaPipe Tasks Vision runtime is Apache-2.0.
+Model documentation, upstream downloads and SHA-256 checksums follow.
+Model terms are governed by their respective upstream distributors.
+
+Face Landmarker, float16, v1
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+
+EfficientDet-Lite0, float32, v1
+https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector
+https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float32/1/efficientdet_lite0.tflite
+40338edf5ec70d43e318b0a716a84d4564cd1802759a7a07170c7e43796dbf58

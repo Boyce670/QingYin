@@ -1,0 +1,36 @@
+<resources>
+    <string name="wm_light">Light</string>
+    <string name="wm_dark">Dark</string>
+    <string name="wm_minimal">Minimal</string>
+    <string name="wm_standard">Standard</string>
+    <string name="wm_full">Full</string>
+    <string name="wm_picks">Picks</string>
+    <string name="wm_simple">Minimal</string>
+    <string name="wm_pro">Pro</string>
+    <string name="wm_art">Art</string>
+    <string name="wm_film">Retro</string>
+    <string name="wm_mist">Soft mist</string>
+    <string name="wm_paper">Paper</string>
+    <string name="wm_record">Camera</string>
+    <string name="wm_edge">Borderless</string>
+    <string name="wm_white">Linen</string>
+    <string name="wm_gold">Black gold</string>
+    <string name="wm_archive">Archive</string>
+    <string name="wm_script">Script</string>
+    <string name="wm_journey">Journey</string>
+    <string name="wm_diary">Film diary</string>
+    <string name="wm_instant">Instant</string>
+    <string name="wm_movie">Cinema</string>
+    <string name="wm_tonal">Adaptive</string>
+    <string name="wm_style">Styles</string>
+    <string name="wm_content">Content</string>
+    <string name="wm_layout">Layout</string>
+    <string name="wm_more">More</string>
+    <string name="wm_pair">Pair frame</string>
+    <string name="wm_density">Details</string>
+    <string name="wm_tone">Ink</string>
+    <string name="wm_match">Auto logo</string>
+    <string name="wm_no_brand">Unknown brand. Choose a logo manually.</string>
+    <string name="wm_no_info">No matching EXIF. Add text under Content.</string>
+    <string name="wm_clear">Clear watermark</string>
+</resources>

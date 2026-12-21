@@ -1,0 +1,15 @@
+<resources>
+    <string name="viewer_guide">大图预览手势</string>
+    <string name="viewer_open">查看大图</string>
+    <string name="viewer_exit">返回编辑</string>
+    <string name="viewer_tap">轻点照片看大图</string>
+    <string name="viewer_tap_hint">再点一下回到刚才的编辑面板。</string>
+    <string name="viewer_hold">长按对比原图</string>
+    <string name="viewer_hold_hint">松手恢复，编辑和大图都能用。</string>
+    <string name="viewer_zoom">放大查看细节</string>
+    <string name="viewer_zoom_hint">双击放大或还原，双指缩放，单指拖动。</string>
+    <string name="viewer_try">试试大图</string>
+    <string name="viewer_skip">继续编辑</string>
+    <string name="viewer_help">手势与授权</string>
+    <string name="viewer_reset">还原大小</string>
+</resources>

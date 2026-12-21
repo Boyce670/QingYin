@@ -1,0 +1,20 @@
+<resources>
+    <string name="saved_marks_title">My watermarks</string>
+    <string name="saved_marks_save">Save current watermark</string>
+    <string name="saved_marks_name">Watermark name</string>
+    <string name="saved_marks_conflict">A watermark with this name already exists. Replace it?</string>
+    <string name="saved_marks_saved">Watermark saved</string>
+    <string name="saved_marks_delete">Delete watermark?</string>
+    <string name="saved_marks_delete_name">Delete “%1$s”</string>
+    <string name="saved_marks_remove">“%1$s” will be permanently deleted.</string>
+    <string name="saved_marks_empty">No saved watermarks yet.</string>
+    <string name="saved_marks_pair">Apply the watermark and its saved frame. Keep the current color settings.</string>
+    <string name="saved_marks_keep">Apply only the watermark. Keep the current frame and color settings.</string>
+    <string name="saved_marks_privacy">Saves the watermark and frame without color settings or GPS coordinates.</string>
+    <string name="saved_marks_location">This watermark shows GPS coordinates when available.</string>
+    <string name="saved_marks_list_error">Could not list saved watermarks.</string>
+    <string name="saved_marks_retry">Retry</string>
+    <string name="saved_marks_load_error">Could not open this watermark.</string>
+    <string name="saved_marks_save_error">Could not save the watermark. Check available storage and try again.</string>
+    <string name="saved_marks_delete_error">Could not delete the watermark.</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="album_title">Choose a photo</string>
+    <string name="album_more">More ways to choose a photo</string>
+    <string name="album_use_system">Use system picker</string>
+    <string name="album_denied_title">Choose a single photo</string>
+    <string name="album_retry">Try granting access again</string>
+    <string name="album_denied">Gallery access is off. Use the system picker to choose a photo, or open Files from the top-right menu.</string>
+    <string name="album_system">System picker</string>
+    <string name="album_file">Files</string>
+    <string name="album_access">Open originals on this device</string>
+    <string name="album_info">Browse folders and read camera settings and locations embedded in your photos. Editing stays on this device. The app does not request your current location.</string>
+    <string name="album_grant">Allow photo access</string>
+    <string name="album_settings">App settings</string>
+    <string name="album_all">All photos</string>
+    <string name="album_other">Other</string>
+    <string name="album_partial">Selected photos only</string>
+    <string name="album_manage">Manage access</string>
+    <string name="album_refresh">Refresh</string>
+    <string name="album_empty">No photos to display</string>
+    <string name="album_error">Could not read the gallery</string>
+    <string name="album_missing">Thumbnail unavailable</string>
+    <string name="album_back">Back</string>
+</resources>

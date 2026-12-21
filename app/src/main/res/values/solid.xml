@@ -1,0 +1,7 @@
+<resources>
+    <string name="solid_custom">Custom</string>
+    <string name="solid_swatch">Color %1$s</string>
+    <string name="solid_title">Custom color</string>
+    <string name="solid_hex">Hex color</string>
+    <string name="solid_invalid">Enter six hex digits, e.g. #34383B.</string>
+</resources>

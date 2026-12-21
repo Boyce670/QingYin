@@ -1,0 +1,19 @@
+<resources>
+    <string name="crop_smart">智能构图</string>
+    <string name="crop_start">正在分析画面</string>
+    <string name="crop_faces">正在识别人脸</string>
+    <string name="crop_subjects">正在定位主体</string>
+    <string name="crop_balance">正在比较构图</string>
+    <string name="crop_frame">正在调整画幅</string>
+    <string name="crop_keep">画面已完整，保留原图</string>
+    <string name="crop_error">构图失败，原图已保留</string>
+    <string name="crop_degraded">部分模型不可用，已结合画面特征裁剪</string>
+    <string name="crop_title">裁剪</string>
+    <string name="crop_free">自由</string>
+    <string name="crop_original">原比例</string>
+    <string name="crop_hint">拖动边角缩放，拖动框内移动</string>
+    <string name="crop_reset">还原全图</string>
+    <string name="crop_area">裁剪区域</string>
+    <string name="crop_size">%1$d × %2$d 像素</string>
+    <string name="crop_apply">应用</string>
+</resources>

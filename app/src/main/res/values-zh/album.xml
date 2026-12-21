@@ -1,0 +1,23 @@
+<resources>
+    <string name="album_title">选择照片</string>
+    <string name="album_more">更多选图方式</string>
+    <string name="album_use_system">从系统相册选择</string>
+    <string name="album_denied_title">仍可单独选择照片</string>
+    <string name="album_retry">重新授权</string>
+    <string name="album_denied">未获得相册访问权限。你可以从系统相册单独选图，或点右上角的「⋯」打开文件原图。</string>
+    <string name="album_system">系统相册</string>
+    <string name="album_file">文件原图</string>
+    <string name="album_access">从本机读取原图</string>
+    <string name="album_info">授权后可按文件夹浏览照片，读取原图中的相机参数和拍摄地点。照片仅在本机处理，不获取手机当前位置。</string>
+    <string name="album_grant">授权访问照片</string>
+    <string name="album_settings">打开应用设置</string>
+    <string name="album_all">全部照片</string>
+    <string name="album_other">其他</string>
+    <string name="album_partial">仅显示已授权的照片</string>
+    <string name="album_manage">更改授权</string>
+    <string name="album_refresh">刷新</string>
+    <string name="album_empty">没有可显示的照片</string>
+    <string name="album_error">无法读取本机相册</string>
+    <string name="album_missing">无法加载缩略图</string>
+    <string name="album_back">返回</string>
+</resources>

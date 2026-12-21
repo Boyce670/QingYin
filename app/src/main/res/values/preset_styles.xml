@@ -1,0 +1,8 @@
+<resources>
+    <string name="preset_style_portrait">Soft Portrait</string>
+    <string name="preset_style_landscape">Land and Sea</string>
+    <string name="preset_style_monochrome">Silver Mono</string>
+    <string name="preset_style_night">Neon Nights</string>
+    <string name="preset_style_vintage">Amber Memories</string>
+    <string name="preset_style_film">Summer Film</string>
+</resources>

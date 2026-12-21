@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">轻印</string>
+    <string name="home_title">轻印</string>
+    <string name="home_subtitle">Auto crop  ·  Film  ·  Frames</string>
+    <string name="brand_templates">Templates</string>
+    <string name="brand_custom">Custom</string>
+    <string name="brand_camera">Cameras</string>
+    <string name="brand_phone">Phones</string>
+    <string name="brand_custom_hint">Choose an image from your gallery</string>
+    <string name="brand_template_hint">21 camera and phone brands</string>
+    <!-- Background of the adaptive launcher icon. -->
+    <color name="night">#F1F6FC</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#101620</item>
+        <item name="android:colorAccent">#B1CEF5</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+</resources>

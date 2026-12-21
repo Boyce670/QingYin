@@ -1,0 +1,36 @@
+<resources>
+    <string name="wm_light">浅字</string>
+    <string name="wm_dark">深字</string>
+    <string name="wm_minimal">极简</string>
+    <string name="wm_standard">标准</string>
+    <string name="wm_full">完整</string>
+    <string name="wm_picks">推荐</string>
+    <string name="wm_simple">简约</string>
+    <string name="wm_pro">专业</string>
+    <string name="wm_art">文艺</string>
+    <string name="wm_film">复古</string>
+    <string name="wm_mist">雾面轻印</string>
+    <string name="wm_paper">暖白画册</string>
+    <string name="wm_record">相机铭牌</string>
+    <string name="wm_edge">无界</string>
+    <string name="wm_white">留白</string>
+    <string name="wm_gold">黑金</string>
+    <string name="wm_archive">光学档案</string>
+    <string name="wm_script">手写信笺</string>
+    <string name="wm_journey">旅途</string>
+    <string name="wm_diary">胶片日记</string>
+    <string name="wm_instant">拍立得</string>
+    <string name="wm_movie">电影剧照</string>
+    <string name="wm_tonal">随色框</string>
+    <string name="wm_style">样式</string>
+    <string name="wm_content">内容</string>
+    <string name="wm_layout">排版</string>
+    <string name="wm_more">高级</string>
+    <string name="wm_pair">搭配推荐画框</string>
+    <string name="wm_density">信息量</string>
+    <string name="wm_tone">字色</string>
+    <string name="wm_match">自动匹配品牌</string>
+    <string name="wm_no_brand">未识别到相机品牌，可手动选择图标。</string>
+    <string name="wm_no_info">没有匹配的拍摄信息，可在「内容」中添加文字。</string>
+    <string name="wm_clear">清除水印</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="solid_custom">自定义</string>
+    <string name="solid_swatch">颜色 %1$s</string>
+    <string name="solid_title">自定义颜色</string>
+    <string name="solid_hex">十六进制色值</string>
+    <string name="solid_invalid">请输入六位十六进制色值，例如 #34383B。</string>
+</resources>

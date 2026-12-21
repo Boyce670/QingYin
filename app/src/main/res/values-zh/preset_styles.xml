@@ -1,0 +1,8 @@
+<resources>
+    <string name="preset_style_portrait">柔光人像</string>
+    <string name="preset_style_landscape">山海拾色</string>
+    <string name="preset_style_monochrome">银盐黑白</string>
+    <string name="preset_style_night">霓虹夜色</string>
+    <string name="preset_style_vintage">琥珀旧照</string>
+    <string name="preset_style_film">青夏胶卷</string>
+</resources>
