@@ -1,0 +1,19 @@
+docs/samples.md
+  s_93dbbf524cefa4::t_4a40b91f5fdab9 33,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "36587cf8eacdc267a4e8043881848473fbc48bb4",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
