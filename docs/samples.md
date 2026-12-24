@@ -2,7 +2,7 @@
 
 # 样片与渲染参数 · Sample photos and settings
 
-三张基础照片来自 [raw.pixls.us](https://raw.pixls.us/#repo) 的 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 样本。这里只展示轻印处理后的缩小图，不分发原始 RAW。可在样本库按编号查找原片。
+胶片对照和水印示例的三张基础照片来自 [raw.pixls.us](https://raw.pixls.us/#repo) 的 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 样本。这里只展示轻印处理后的缩小图，不分发原始 RAW。可在样本库按编号查找原片。
 
 The three photographs below are CC0 samples from raw.pixls.us. The documentation includes reduced renders, not the source RAW files. Use the catalog IDs to find the originals.
 
@@ -28,6 +28,14 @@ QingYin v1.2.0 rendered the examples on an Android emulator using its LibRaw, Sp
 | [旅途 · Journey](images/frame-journey.jpg) | 1325 | Pro 400H · 80% | Journey |
 | [电影剧照 · Cinema](images/frame-cinema.jpg) | 3381 | Vision3 500T · 75% | Cinema |
 
-封面背景取自 3381 的 Vision3 500T 渲染图，另加了排版、渐变和截图。界面图来自同一版本的中文和英文界面，裁去了系统栏；相机选择页不代表真机连接验证。
+## 封面 · Cover
 
-The cover uses a crop of sample 3381 with Vision3 500T at 100%, plus a gradient, typography and screenshots. Screenshots show the Chinese and English interfaces with system bars removed. The camera selection screen does not demonstrate a physical camera connection.
+封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。界面截图裁去了系统栏。相机选择页不代表真机连接验证。
+
+The phone shows the light editor with Gold 200 at 65% on the jetty photo. The two background prints are separate photographs, not a before-and-after comparison. Screenshots omit system bars. The camera selection screen does not demonstrate a physical camera connection.
+
+| 封面素材 · Photo | 来源 · Source | 授权 · License |
+| --- | --- | --- |
+| 海边栈桥 · Jetty | [Pixel.la Free Stock Photos, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jetty-landing-stage-sea-ocean-1_%2823957075449%29.jpg) | CC0 1.0 |
+| 海岸 · Wallabi Beach | [JaredMcKenzie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wallabi_Beach_1.jpg) | CC0 1.0 |
+| 白花 · White blossoms | [raw.pixls.us #1392](https://raw.pixls.us/#repo) · Panasonic DC-FZ82, cropped JPEG preview | CC0 1.0 |

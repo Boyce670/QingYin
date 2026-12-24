@@ -2,7 +2,7 @@
   <a href="README.md">简体中文</a> · <strong>English</strong>
 </p>
 
-<img src="docs/images/hero-en.jpg" width="100%" alt="QingYin for Android: film controls in light mode and the EXIF watermark editor in dark mode.">
+<img src="docs/images/hero-en.jpg" width="100%" alt="QingYin: Camera to phone. RAW to JPG. Offline photo editor for Android, showing Gold 200 on a seaside photo.">
 
 <p align="center">
   <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><img src="docs/images/install-en.png" width="222" alt="Download QingYin 1.2.0 APK for Android"></a>

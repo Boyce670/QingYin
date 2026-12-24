@@ -2,7 +2,7 @@
   <strong>简体中文</strong> · <a href="README.en.md">English</a>
 </p>
 
-<img src="docs/images/hero-zh.jpg" width="100%" alt="轻印 QingYin，Android 离线照片编辑器。浅色胶片调色和深色相机水印界面。">
+<img src="docs/images/hero-zh.jpg" width="100%" alt="轻印 QingYin：从相机到手机，轻松出片。无线传图、RAW 调色、批量保存。">
 
 <p align="center">
   <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.2.0 Android APK"></a>
