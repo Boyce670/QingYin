@@ -1,150 +1,75 @@
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/home_glass.webp" width="128" alt="轻印的玻璃光圈标志">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
 </p>
 
-<h1 align="center">轻印 · QingYin</h1>
-
-<p align="center">从相机无线导出，在 Android 手机上离线编辑 RAW 和 JPG，批量保存成片。</p>
+<img src="docs/images/hero-zh.jpg" width="100%" alt="轻印 QingYin，Android 离线照片编辑器。浅色胶片调色和深色相机水印界面。">
 
 <p align="center">
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><strong>下载 1.2.0 APK</strong></a>
-  ·
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-source.zip">下载对应源码 ZIP</a>
-  ·
-  <a href="https://github.com/Boyce670/QingYin/releases/tag/v1.2.0">更新说明与校验值</a>
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.2.0 Android APK"></a>
 </p>
 
-轻印适用于 **Android 10 及以上的 ARM64 设备**。10 款胶片全部由手机本地的 **Spektrafilm 原生引擎**直接渲染。智能构图、人像美颜和照片导出也在设备上完成。编辑后保存为新照片，原图保持不变。
+<p align="center">
+  Android 10 及以上 · ARM64 · 64.6 MB<br>
+  <a href="https://github.com/Boyce670/QingYin/releases/latest">最新版本与校验值</a> ·
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-source.zip">1.2.0 源码 ZIP</a> ·
+  <a href="docs/guide.zh-CN.md">使用指南</a> ·
+  <a href="docs/guide.zh-CN.md#从源码构建">从源码构建</a>
+</p>
 
-## 安装与第一次出片
+**轻印 QingYin** 是一款 Android 离线修图应用。可以从相机无线传图，也可以直接打开手机里的 RAW 或 JPG。选好胶片和画框后，轻印会为每张照片读取自己的相机型号、焦距和曝光参数，再把整组照片保存为 JPG 副本。
 
-下载上方 APK，在手机上打开并按系统提示安装。1.2.0 沿用 1.0.1 的签名，已安装同签名版本的用户可以直接覆盖安装。应用包名为 `com.boyce.guangjian`。
+## 同一张 RAW，三种胶片
 
-1. **选一张照片。** 点首页「选择照片」。只想试一张时，点「从系统相册选择」，无需开放整个相册。也可以从右上角「⋯」选择「文件原图」。
-2. **确定画幅。** 在「裁剪」里选一个比例，拖动框内移动选区，拖动边角调整大小，点「应用」。拿不准怎么裁时，可以先试「智能构图」。
-3. **选一种风格。** 想快速看成片，打开「方案」，点「柔光人像」或「山海拾色」。想自己配色，直接从「胶片」开始，拖动「胶片强度」，再到「调整」微调曝光和色温。
-4. **检查细节。** 长按照片对比原图，松手恢复。轻点照片进入大图，双击放大或还原，也可以双指缩放、单指拖动。再点一次回到刚才的面板。
-5. **保存副本。** 检查画框、水印和拍摄信息后点「保存副本」。成片在系统相册的 `Pictures/QingYin` 目录中。
+下面四张图来自同一份 Sony ILCE-7S 的 ARW。左上是解码后的基准图，其余三张只切换胶片，强度均为 100%。看屋顶的暖色、树影的层次和天空的色调，就能比较差异。
 
-## 从相机导出
+| 无胶片 · 基准图 | Gold 200 · 暖色 |
+| :---: | :---: |
+| ![未套用胶片的城镇风景](docs/images/film-original.jpg) | ![Gold 200 下的暖色屋顶与树影](docs/images/film-gold-200.jpg) |
+| **Vision3 500T · 冷调** | **Tri-X 400 · 黑白** |
+| ![Vision3 500T 下的蓝调街景](docs/images/film-vision3-500t.jpg) | ![Tri-X 400 下的黑白街景](docs/images/film-trix-400.jpg) |
 
-首页「从相机导出」→ 选择品牌 → 搜索并点选相机 → 预览或勾选 → 导出到手机。无需先授予本机相册读取权限。
+10 款胶片由 **Spektrafilm** 在手机上实时渲染。长按照片查看原图，松手回到调色效果。想检查暗部细节，点照片进入全屏，再双指放大。[查看胶片选择与调整建议](docs/guide.zh-CN.md#胶片与调色)
 
-- **Nikon**：在相机上开启连接智能设备的 Wi-Fi 热点，搜索以 NIKON 开头的网络，按需输入机身显示的密码。也可在系统 Wi-Fi 设置连接后选「使用当前连接」。面向使用 192.168.1.1 的 PTP/IP 机型，不是所有尼康机型均可用。
-- **Insta360**：目前仅适配 Luna Ultra。打开蓝牙和 Wi-Fi，搜索并选择相机，首次须在机身批准配对，再按系统提示加入相机热点。已配对设备也可手动连接相机 Wi-Fi。关闭占用连接的其他相机应用。
-- **Panasonic LUMIX**：开启「遥控拍摄与查看」的直接连接，机身进入回放后确认连接。对应 192.168.54.1 的 cam.cgi / DLNA 机型。部分机身只提供 JPG，不会强制切换相机的工作模式。
-- **Sony**：「发送到智能手机」→ 按机身提示选图，连接 DIRECT- 热点。适用于传统 XPushList / DLNA 模式（192.168.122.1），不含 Creators’ App 专用连接。标注 JPG · L 的是相机提供的大尺寸 JPEG，不能当作 ARW；不把小缩略图充当原片。
-- **Fujifilm**：「无线通信」→ 手机浏览照片，确认机身授权。对应 192.168.0.1 的无线相册协议。要保留原始尺寸，请关闭机身图像缩小选项。不支持必须通过蓝牙或 XApp 专用握手才能进入相册的机型。
-- 同一存储目录内同名 JPG 和 RAW 合并为一张，列表按页读取。缩略图等比铺满方格，点按查看完整照片，勾选右上角可跨页多选。预览清晰度受相机返回的缩略图限制。「优先导出格式」记住上次选择；当所选格式缺失时，确认页会列出可用的另一种原片，可全部导出或仅导出匹配项。若仍在读取列表，可取消并等待配对文件载入。
-- JPG 原片保存到 `Pictures/QingYin`，RAW（NEF / NRW / DNG / RW2 / ARW / RAF 等）保存到 `Download/QingYin`。传输不改动原始字节和 EXIF，不删除机身文件。请留在导出页面直至完成；中止时已完成的文件保留。单文件上限 512 MiB。可用格式取决于相机开放的资源，不会从预览图合成 RAW。
-- 导出完成后点「批量修改」，直接在原有编辑器中调整本次成功导出的照片。点顶部缩略图切换预览，统一套用胶片、调色、画框、水印和美颜参数；每张照片独立读取拍摄信息和定位人脸，裁剪只作用于当前照片。保存时按顺序生成 JPG 副本，不覆盖原文件。若设备不能解码部分 RAW，会提前提示并跳过，可继续编辑其余照片。
-- 搜索相机 Wi-Fi 和旧版 Android 蓝牙扫描需要定位权限与定位开关；新系统还会按需请求附近设备权限。应用不读取手机 GPS。仅连接所选相机的本地网络，不保存相机 Wi-Fi 密码。松下、索尼及 Luna 的文件通过热点内的 HTTP 服务传输；请只使用自己的可信相机热点。
-- 本版在模拟相机上测试。机身固件、系统热点选择器及蓝牙配对仍需真机验证。相机模块改编自 NikonConnect-Android、OpenInstaCine / OpenCine、G9 Remote、OpenAlpha、ImagingEdge-Next 和 libfuji，详见[第三方声明](THIRD-PARTY-NOTICES.md)。
+## 让照片带上自己的拍摄信息
 
-## RAW 照片与 JPG 副本
+| 相机铭牌 | 旅途 | 电影剧照 |
+| :---: | :---: | :---: |
+| [![黑框上的 Sony 机型、快门和 ISO](docs/images/frame-camera.jpg)](docs/images/frame-camera.jpg) | [![林间小径与随色画框、题字及拍摄日期](docs/images/frame-journey.jpg)](docs/images/frame-journey.jpg) | [![海上落日与宽银幕画框](docs/images/frame-cinema.jpg)](docs/images/frame-cinema.jpg) |
 
-从相机导出后点「批量修改」，或从「选择照片 → ⋯ → 文件原图」打开 RAW。系统相册不显示 RAW 时，可在文件管理器中选 `Download/QingYin`。原始文件始终保留。
+点图可看大图。打开「水印 → 样式」即可套用，想保留已有画框，先关闭「搭配推荐画框」。还可以自定义 Logo、字体、字色和描边，保存为方案，连同自选 Logo 一起打包成 ZIP 分享。[水印与方案教程](docs/guide.zh-CN.md#画框与水印)
 
-- 使用内置 [LibRaw](app/src/main/cpp/LIBRAW.md) 逐张解码传感器数据，应用机身白平衡、旋转与 sRGB 映射，再进入原有的 8 位 SDR 编辑流程。相册缩略图可来自相机或系统，编辑及保存不使用内嵌 JPEG 替代 RAW。
-- 可直接保存 JPG，或套用胶片、调色、画框、水印后保存。批量处理只对本次导出成功的照片生效；每张单独读取拍摄信息与人脸，裁剪独立。JPG 副本保存在 `Pictures/QingYin`（质量 96）。没有调整时，只为 RAW 创建 JPG，不重复保存已有的 JPG。
-- 支持范围以机型和压缩方式为准。源图全尺寸保存上限 6400 万像素；内存不足、需要额外 DNG SDK / JPEG XL 解码器等情况可能无法处理。本版用公开的 ARW、RW2、RAF、NEF、NRW、DNG 各一份样片在 Android 模拟器中验证，DNG 来自理光 GR，并非 Luna 实拍文件。
+## 从选片到保存
 
-## 胶片与调色
+<img src="docs/images/brand-zh.jpg" width="31%" alt="从相机导出：选择品牌"> <img src="docs/images/gold-zh.jpg" width="31%" alt="胶片：调整 Gold 200 的强度"> <img src="docs/images/mark-zh.jpg" width="31%" alt="水印：选择相机铭牌样式">
 
-| 想尝试的画面 | 可以先试的胶片 | 调整建议 |
+**修一张手机照片**：点「选择照片」。相册里找不到 RAW 时，从右上角「⋯ → 文件原图」打开。用「智能构图」自动取景，也可以手动拖动裁剪框。人像可使用一键美颜，或单独调整磨皮、肤色和五官。
+
+**处理一组相机照片**：点「从相机导出」，连接相机后多选照片。同目录、同名的 JPG 和 RAW 只显示一次。选择优先格式，缺少时可以改用相机提供的另一种文件。导出完成后点「批量修改」，统一调色和水印，逐张裁剪，最后点「保存 JPG」。不套效果也可以直接将 RAW 批量转为 JPG。
+
+- **文件位置**：JPG 和编辑副本在 `Pictures/QingYin`，RAW 原片在 `Download/QingYin`。不覆盖原片，不删除相机文件。
+- **本机处理**：编辑无需联网，照片和人脸数据不上传。搜索和连接相机需要附近设备或定位权限，详见[连接与权限说明](docs/guide.zh-CN.md#权限与连接限制)。
+- **RAW 解码**：内置 LibRaw，支持 NEF、NRW、DNG、RW2、ARW、RAF。编辑采用 8 位 sRGB SDR，JPG 质量 96。原图全尺寸保存上限为 6400 万像素，兼容性取决于机型、压缩方式和内存。
+
+## 我的相机能连接吗？
+
+| 品牌 | 机身入口 | 适用范围 |
 | --- | --- | --- |
-| 窗边人像、日常合照 | Portra 400、Portra 800、Pro 400H | 先看脸部亮度，再调色温。肤色偏浓时降低胶片强度。 |
-| 晴天街景、旅行风光 | Gold 200、Fuji C200、Ektar 100 | 天空太亮时先降低高光，再提一点阴影，观察暗处的细节。 |
-| 日光下的电影感、夜晚街灯 | Vision3 250D、Vision3 500T | 日光下先试 250D，灯光下先试 500T。对比白墙或衣服的颜色来调色温。 |
-| 黑白街拍、光影人像 | Tri-X 400、HP5 Plus | 先调曝光确定主体亮度，再用对比度拉开明暗层次。 |
+| Nikon 尼康 | 连接至智能设备 | Wi-Fi 热点，PTP/IP |
+| Insta360 影石 | 机身确认蓝牙配对，再连接 Wi-Fi | 仅 Luna Ultra |
+| Panasonic 松下 | 遥控拍摄与查看 → 直接连接 | LUMIX 回放模式，部分机型仅提供 JPG |
+| Sony 索尼 | 发送到智能手机 | 传统 Wi-Fi 传输，不含 Creators’ App 专用模式 |
+| Fujifilm 富士 | 无线通信 → 手机浏览照片 | 不含必须通过 XApp 或蓝牙交接的机型 |
 
-「调整」提供曝光、高光、阴影、色温、对比度和饱和度。点滑杆右侧的还原按钮可以单独重置一项。只想手动调色时，选「无胶片」。
+**相机能传什么文件，和手机能解码什么文件，是两件事。** 无线传输已用模拟相机验证，尚未逐款实机测试。若相机只提供 JPG，仍可用读卡器将 RAW 复制到手机再打开。[各品牌连接步骤](docs/guide.zh-CN.md#从相机导出)
 
-**套用方案后再换胶片**，胶片强度会回到新胶片的默认值。其余调整中，沿用方案的参数会归零，手动改过的参数会保留。裁剪、美颜、画框和水印也会保留。
+遇到连接问题，欢迎[提交 Issue](https://github.com/Boyce670/QingYin/issues/new)。请写明机型、固件、手机、Android 版本和失败步骤，勿附热点密码、序列号或私人照片。
 
-## 构图与人像
+## 开源与致谢
 
-### 调整智能构图的结果
+[GPLv3](LICENSE) · [第三方组件及许可](THIRD-PARTY-NOTICES.md) · [上游署名](NOTICE) · [样片来源与渲染参数](docs/samples.md)
 
-「智能构图」会分析完整照片，选择画幅和取景范围并直接应用。想给人物头顶多留一点空间，可以重新打开「裁剪」，拖动选区微调。顶部会显示选区的像素尺寸。
+轻印的编辑器基于 [OpenInstaCine](https://github.com/erik-sutton95/OpenInstaCine)，保留其 [Apache 2.0 许可](LICENSE-APACHE)。轻印与各相机厂商无隶属关系。
 
-裁剪画布只响应单指拖动，暂停轻点、长按和双指缩放。退出后恢复浏览手势。
-
-横向滑动画幅列表，可以选择自由、原比例、方形、常用横竖比例和 21∶9 等画幅。点「还原全图」再点「应用」可撤销裁剪，其他编辑会保留。直接关闭裁剪页会放弃本次尚未应用的修改。
-
-### 给合照做自然的修饰
-
-打开「美颜」，等识别完成后点「一键美颜」，再放大检查眼睛、嘴唇和脸部轮廓。再次点「一键美颜」会替换当前美颜参数。
-
-- **肤色**可调提亮、冷暖和磨皮。想多保留皮肤纹理，可以先把磨皮往左拉。
-- **眼睛、鼻子、嘴唇**都能调整大小和上下位置，眼睛还可以调整间距。「脸型」可以收窄或加宽面部。
-- 滑杆右侧按钮只还原当前一项。「全部还原」清除美颜，保留调色等其他编辑。
-
-若全图识别漏掉人物，轻印会借用智能构图的人物检测模型，放大头肩区域再次识别。这个过程只在本机进行，不会改变画幅。未检测到人脸时，点「重试」可尝试更小的识别区域，也可以先手动裁剪到人物附近。
-
-一张照片最多同时调整 3 张识别到的人脸，合照中的人物共用一套参数。侧脸、遮挡或人脸过小可能影响识别。
-
-## 画框与水印
-
-### 做一张带相机信息的照片
-
-1. 打开「水印 → 样式」，选择「相机铭牌」。如果已在「画框」里调好边距和颜色，先关闭「搭配推荐画框」再选样式。
-2. 先选「信息量」的极简、标准或完整，再到「内容」勾选相机型号、焦距、光圈、快门或 ISO。切换信息量会重新设置这些字段。
-3. 开启「自动匹配品牌」，轻印会读取照片中的厂商和型号。若未能匹配，点「导入 Logo → 模板」从 21 款相机与手机标志中选取，也可以点「自定义」导入自己的图标。
-4. 在「排版」里调整对齐、字色、文字和图标大小。需要换字体或加描边时，打开「高级」。最后放大检查浅色背景上的小字是否清楚。
-
-轻印提供 12 套水印样式、12 种画框和 22 款中英文字体。想做旅行纪念卡，可以试试「旅途」搭配「随色框」，再到「内容」里写上地名。切换样式会替换水印文字、Logo 和排版，建议先选样式再写字。
-
-### 把喜欢的效果用到下一张照片
-
-| 想保留的内容 | 操作 | 换照片后 |
-| --- | --- | --- |
-| 水印和画框 | 「水印 → 样式 → 我的水印 → 保存当前水印」 | 保留当前调色。「搭配推荐画框」开启时套用保存的画框，关闭时保留当前画框。 |
-| 胶片、调色、画框和水印 | 「方案 → 保存当前方案」 | 套用整套风格，保留当前照片的裁剪和美颜。 |
-| 在另一台设备上复用方案 | 在「我的方案」中点导出图标，在另一台设备上选「方案 → 导入 ZIP」 | 导入并保存后即可套用。 |
-
-内置方案包括柔光人像、山海拾色、银盐黑白、霓虹夜色、琥珀旧照和青夏胶卷。自定义文字和手动选择的 Logo 会随方案保存，自动品牌和拍摄参数会从新照片重新读取。分享 ZIP 前，记得检查里面的署名和图标。
-
-## 照片权限与导出
-
-**只选一张照片需要授权吗？** 使用「系统相册」或「文件原图」单选即可。想按文件夹浏览本机照片，可以点「授权访问照片」。Android 14 及以上支持只开放部分照片，后续可点「更改授权」。
-
-**为什么水印缺少日期或相机型号？** 系统选图时可能隐藏部分 EXIF 信息。可以从「文件原图」打开相机原片，或通过已授权的内置相册重试。若原文件已移除这些信息，可以在「内容」中补写文字。
-
-**分享后会暴露拍摄地点吗？** 「地点坐标」默认关闭，读取的是照片已有的 GPS 信息。轻印不获取手机当前位置。导出时不复制原始 EXIF，但开启坐标后，经纬度会直接印在画面里。公开分享前请检查成片。
-
-**照片和人脸数据会上传吗？** 轻印使用网络权限与本地相机通信，不向服务器上传照片或人脸数据。人脸关键点和美颜设置仅用于当前编辑，不写入方案 ZIP。通过系统相册打开云端照片时，系统可能会下载原图。授权页中的外部链接由浏览器打开。
-
-**导出尺寸和格式有什么限制？** 保存时从原始文件处理，预览缩放不影响输出。画框加在照片外侧。输出为 sRGB SDR。相机批量处理及 RAW 编辑统一保存为 JPG；从本地单独编辑的透明图片仍保留为 PNG。原图超过 6400 万像素时，请先缩小原图再导入。
-
-## 从源码构建
-
-解压源码包，使用 JDK 21 和项目自带的 Gradle Wrapper。在 Android SDK Manager 中安装以下组件。
-
-| 组件 | 版本 |
-| --- | --- |
-| Android SDK Platform | 36 和 37 |
-| Android NDK（Side by side） | `28.2.13676358` |
-| CMake | `3.22.1` |
-
-在项目根目录运行以下命令。首次构建需要联网下载尚未缓存的 Gradle 依赖。
-
-```sh
-./gradlew :app:testDebugUnitTest :app:assembleCompact --max-workers=4
-```
-
-Windows 下将 `./gradlew` 换成 `.\gradlew.bat`。生成的安装包位于 `app/build/outputs/apk/compact/app-compact.apk`。开发调试可运行 `./gradlew :app:assembleDebug`。
-
-本地 `compact` 构建启用代码和资源压缩，使用构建机器的调试密钥签名。自行构建的 APK 只有在签名一致时才能覆盖已安装的版本。
-
-## 许可与致谢
-
-轻印与 Spektrafilm 原生引擎组成的完整程序按 [GNU GPLv3](LICENSE) 分发。照片编辑器基于 [OpenInstaCine](https://github.com/erik-sutton95/OpenInstaCine) 的 Android 照片编辑部分开发，相关上游代码保留 [Apache License 2.0](LICENSE-APACHE) 许可及[原始署名](NOTICE)。
-
-以下署名按 [Spektrafilm 署名要求](spektra/NOTICE.md) 保留。
-
-> **Spektrafilm for Android** by **Akshay Sharma** — [https://github.com/thetechgeekko/Spektrafilm-android](https://github.com/thetechgeekko/Spektrafilm-android)
+> **Spektrafilm for Android** by **Akshay Sharma** — <https://github.com/thetechgeekko/Spektrafilm-android>
 >
-> Film modeling powered by **spektrafilm** (Andrea Volpato) — [https://github.com/andreavolpato/spektrafilm](https://github.com/andreavolpato/spektrafilm)
-
-智能构图参考 [DokaCam](https://github.com/Wen-jh/DokaCam)，画框与取色参考 [photo_watermark](https://github.com/go-farther-and-farther/photo_watermark)。更多组件、模型、字体与品牌标志的来源见[第三方声明](THIRD-PARTY-NOTICES.md)及[上游声明](UPSTREAM-NOTICES.md)。品牌名称与标志归各自权利人所有。
+> Film modeling powered by **spektrafilm** (Andrea Volpato) — <https://github.com/andreavolpato/spektrafilm>

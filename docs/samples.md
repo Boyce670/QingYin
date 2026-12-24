@@ -1,0 +1,33 @@
+[简体中文](../README.md) · [English](../README.en.md)
+
+# 样片与渲染参数 · Sample photos and settings
+
+三张基础照片来自 [raw.pixls.us](https://raw.pixls.us/#repo) 的 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 样本。这里只展示轻印处理后的缩小图，不分发原始 RAW。可在样本库按编号查找原片。
+
+The three photographs below are CC0 samples from raw.pixls.us. The documentation includes reduced renders, not the source RAW files. Use the catalog IDs to find the originals.
+
+| ID | 机型 · Camera | 格式 · Format | 场景 · Subject |
+| --- | --- | --- | --- |
+| 1581 | Sony ILCE-7S | ARW | 城镇 · Townscape |
+| 1325 | Nikon D90 | NEF | 林间小径 · Woodland path |
+| 3381 | Nikon COOLPIX P1000 | NRW | 海上落日 · Sunset |
+
+## 制作过程 · How to reproduce
+
+图像在 Android 模拟器里由 [轻印 v1.2.0](https://github.com/Boyce670/QingYin/tree/v1.2.0) 的 LibRaw 解码器、Spektrafilm 胶片引擎和画框水印模块渲染。对照组均使用同一张解码图，未额外调整曝光、色温、对比度、饱和度、高光或阴影。画框样例使用样式自带的推荐画框。网页配图只做了缩放和压缩。
+
+QingYin v1.2.0 rendered the examples on an Android emulator using its LibRaw, Spektrafilm and watermark code. The comparison starts with one decoded image. All six manual adjustments remain at zero. The watermark examples use their paired frames. The output files were resized and compressed for the web.
+
+| 图示 · Example | ID | 胶片 · Film mix | 样式 · Mark |
+| --- | --- | --- | --- |
+| [基准图 · Reference](images/film-original.jpg) | 1581 | Off | — |
+| [暖色 · Warm](images/film-gold-200.jpg) | 1581 | Gold 200 · 100% | — |
+| [冷调 · Cool](images/film-vision3-500t.jpg) | 1581 | Vision3 500T · 100% | — |
+| [黑白 · Monochrome](images/film-trix-400.jpg) | 1581 | Tri-X 400 · 100% | — |
+| [相机铭牌 · Camera](images/frame-camera.jpg) | 1581 | Gold 200 · 80% | Camera |
+| [旅途 · Journey](images/frame-journey.jpg) | 1325 | Pro 400H · 80% | Journey |
+| [电影剧照 · Cinema](images/frame-cinema.jpg) | 3381 | Vision3 500T · 75% | Cinema |
+
+封面背景取自 3381 的 Vision3 500T 渲染图，另加了排版、渐变和截图。界面图来自同一版本的中文和英文界面，裁去了系统栏；相机选择页不代表真机连接验证。
+
+The cover uses a crop of sample 3381 with Vision3 500T at 100%, plus a gradient, typography and screenshots. Screenshots show the Chinese and English interfaces with system bars removed. The camera selection screen does not demonstrate a physical camera connection.
