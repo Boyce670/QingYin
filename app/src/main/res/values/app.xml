@@ -1,7 +1,6 @@
 <resources>
-    <string name="app_name">轻印</string>
-    <string name="home_title">轻印</string>
-    <string name="home_subtitle">Auto crop  ·  Film  ·  Frames</string>
+    <string name="app_name">QingYin</string>
+    <string name="home_subtitle">Auto crop  ·  Film  ·  Watermarks</string>
     <string name="brand_templates">Templates</string>
     <string name="brand_custom">Custom</string>
     <string name="brand_camera">Cameras</string>
@@ -12,8 +11,17 @@
     <color name="night">#F1F6FC</color>
     <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:windowBackground">#101620</item>
+        <item name="android:windowSplashScreenBackground">#101620</item>
         <item name="android:colorAccent">#B1CEF5</item>
         <item name="android:windowLightStatusBar">false</item>
+        <!-- The home logo itself fills the opening frame. Avoid a second, centered launcher icon. -->
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+    <style name="LightLaunch" parent="AppTheme">
+        <item name="android:windowBackground">#F5F8FC</item>
+        <item name="android:windowSplashScreenBackground">#F5F8FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
     <string name="theme_light">Light theme</string>
     <string name="theme_dark">Dark theme</string>

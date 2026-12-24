@@ -283,7 +283,7 @@ private class CaptionLayout(
         if (title.isBlank()) return emptyList()
         val measured = paint.measureText(title)
         if (measured <= headingWidth * 1.12f) return listOf(title)
-        val locale = java.util.Locale.CHINA
+        val locale = paint.textLocale
         val words = java.text.BreakIterator.getLineInstance(locale).apply { setText(title) }
         val chars = java.text.BreakIterator.getCharacterInstance(locale).apply { setText(title) }
         val rows = kotlin.math.ceil(measured / headingWidth).toInt().coerceIn(2, 3)

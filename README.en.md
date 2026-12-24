@@ -5,18 +5,20 @@
 <img src="docs/images/hero-en.jpg" width="100%" alt="QingYin: Camera to phone. RAW to JPG. Offline photo editor for Android, showing Gold 200 on a seaside photo.">
 
 <p align="center">
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><img src="docs/images/install-en.png" width="222" alt="Download QingYin 1.2.0 APK for Android"></a>
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk"><img src="docs/images/install-en.png" width="222" alt="Download QingYin 1.2.1 APK for Android"></a>
 </p>
 
 <p align="center">
-  Android 10+ · ARM64 · 64.6 MB<br>
+  Android 10+ · ARM64 · 64.6 MiB<br>
   <a href="https://github.com/Boyce670/QingYin/releases/latest">Latest release and checksums</a> ·
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-source.zip">1.2.0 source ZIP</a> ·
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-source.zip">1.2.1 source ZIP</a> ·
   <a href="docs/guide.en.md">User guide</a> ·
   <a href="docs/guide.en.md#build-from-source">Build from source</a>
 </p>
 
 **QingYin (轻印)** is an offline Android photo editor. Transfer photos over Wi-Fi from a supported camera or open a RAW or JPEG on your phone. Apply a film look and a frame to a whole shoot, then save JPEG copies with each photo’s own camera model, focal length and exposure settings.
+
+**New in 1.2.1:** QingYin follows your Android language preferences for English and Simplified Chinese. Saved captions and preset names stay unchanged. On launch, the controls fade in as the logo settles into place. [Watch the launch animation (MP4)](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-preview.mp4)
 
 ## One RAW file, three film stocks
 
@@ -36,11 +38,11 @@ These four views come from one Sony ILCE-7S ARW file. The top left shows the dec
 | :---: | :---: | :---: |
 | [![Black frame with Sony model, shutter speed and ISO](docs/images/frame-camera.jpg)](docs/images/frame-camera.jpg) | [![Nature trail with a tinted border, caption and capture date](docs/images/frame-journey.jpg)](docs/images/frame-journey.jpg) | [![Sunset over water in a widescreen frame](docs/images/frame-cinema.jpg)](docs/images/frame-cinema.jpg) |
 
-Open any example for a closer look. Choose **Mark → Styles** to get started. Turn off **Pair frame** to keep your current border. Customize the logo, font, color and outline, then share the preset as a ZIP with your custom logo included. [Watermarks and presets](docs/guide.en.md#add-a-watermark-and-reuse-settings)
+Open any example for a closer look. Choose **Watermark → Styles** to get started. Turn off **Pair frame** to keep your current border. Customize the logo, font, color and outline, then share the preset as a ZIP with your custom logo included. [Watermarks and presets](docs/guide.en.md#add-a-watermark-and-reuse-settings)
 
 ## Edit one photo or a whole shoot
 
-<img src="docs/images/brand-en.jpg" width="31%" alt="Choose a camera brand"> <img src="docs/images/gold-en.jpg" width="31%" alt="Adjust the Gold 200 film mix"> <img src="docs/images/mark-en.jpg" width="31%" alt="Apply a camera watermark">
+<a href="docs/images/workflow-en.png"><img src="docs/images/workflow-en.png" width="100%" alt="Choose a camera brand, preview Gold 200 at 65%, and try the Paper watermark on a mountain sunset illustration."></a>
 
 **From your phone:** Tap **Choose a photo**. If a RAW file is missing from the gallery, use **⋯ → Files**. Try **Auto crop** or drag the crop handles yourself. For portraits, use **Auto beauty** or adjust skin smoothing, tone and facial features individually.
 

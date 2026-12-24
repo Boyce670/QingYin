@@ -63,7 +63,7 @@ internal fun LetteringControls(mark: Signature, frame: Frame, enabled: Boolean,
                             .border(1.dp, if (selected) BrandColors.accent else Color.Transparent, shape)
                             .selectable(selected, enabled, Role.RadioButton) { change(mark.copy(lettering = font)) }
                             .padding(vertical = 6.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(if (latin) "Light" else "光影", fontSize = 23.sp, lineHeight = 34.sp,
+                            Text(stringResource(if (latin) R.string.mark_sample_latin else R.string.mark_sample_cjk), fontSize = 23.sp, lineHeight = 34.sp,
                                 fontFamily = remember(font) { FontFamily(Font(font.font)) }, maxLines = 1)
                             Text(stringResource(font.title), color = if (selected) BrandColors.accent else BrandColors.muted,
                                 style = MaterialTheme.typography.labelSmall, maxLines = 1)

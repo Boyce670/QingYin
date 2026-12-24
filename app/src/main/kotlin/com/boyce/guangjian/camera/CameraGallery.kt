@@ -22,6 +22,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntSize
@@ -90,7 +91,8 @@ internal fun CameraGallery(album: CameraAlbum, edit: (List<BatchPhoto>) -> Unit,
     Column(Modifier.fillMaxSize().padding(horizontal = 14.dp)) {
         if (current == null) {
             Row(Modifier.fillMaxWidth().padding(bottom = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text(stringResource(if (album.more) R.string.cam_indexing else R.string.cam_total, photos.size),
+                Text(pluralStringResource(if (album.more) R.plurals.cam_indexing else R.plurals.cam_total,
+                    photos.size, photos.size),
                     Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium, color = BrandColors.muted)
                 if (album.loading) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
                 else Text(stringResource(R.string.cam_tap), style = MaterialTheme.typography.bodySmall, color = BrandColors.muted)
@@ -173,10 +175,10 @@ internal fun CameraGallery(album: CameraAlbum, edit: (List<BatchPhoto>) -> Unit,
 
     confirm?.let { plan ->
         AlertDialog(onDismissRequest = { confirm = null },
-            title = { Text(stringResource(R.string.cam_mix_title, plan.all.size)) },
+            title = { Text(pluralStringResource(R.plurals.cam_mix_title, plan.all.size, plan.all.size)) },
             text = {
                 Column {
-                    Text(stringResource(R.string.cam_mix, plan.alternate.size, plan.preferred.name, plan.fallback.name))
+                    Text(pluralStringResource(R.plurals.cam_mix, plan.alternate.size, plan.alternate.size, plan.preferred.name, plan.fallback.name))
                     if (album.more) Text(stringResource(R.string.cam_still), color = BrandColors.peach)
                     Spacer(Modifier.height(10.dp))
                     LazyColumn(Modifier.heightIn(max = 174.dp)) {
@@ -218,9 +220,9 @@ internal fun CameraGallery(album: CameraAlbum, edit: (List<BatchPhoto>) -> Unit,
     album.result?.let { result ->
         val done = { album.result = null; leaving = false }
         AlertDialog(onDismissRequest = done,
-            title = { Text(stringResource(R.string.cam_done, result.saved)) },
+            title = { Text(pluralStringResource(R.plurals.cam_done, result.saved, result.saved)) },
             text = { Column {
-                if (result.failed != 0) Text(stringResource(R.string.cam_failed, result.failed), color = BrandColors.peach)
+                if (result.failed != 0) Text(pluralStringResource(R.plurals.cam_failed, result.failed, result.failed), color = BrandColors.peach)
                 if (result.jpeg > 0) Text(stringResource(R.string.cam_jpg_path, result.jpeg))
                 if (result.raw > 0) Text(stringResource(R.string.cam_raw_path, result.raw))
             } },

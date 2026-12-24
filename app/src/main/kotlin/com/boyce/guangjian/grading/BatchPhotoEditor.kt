@@ -16,6 +16,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.boyce.guangjian.BrandColors
@@ -163,7 +164,7 @@ internal fun BatchPhotoEditor(input: List<BatchPhoto>, close: () -> Unit) {
             confirmButton = { TextButton(close) { Text(stringResource(android.R.string.cancel)) } })
     } else if (!acknowledged && photos.size < input.size) {
         AlertDialog(onDismissRequest = close, title = { Text(stringResource(R.string.batch_edit)) },
-            text = { Text(stringResource(R.string.batch_raw, input.size - photos.size)) },
+            text = { Text(pluralStringResource(R.plurals.batch_raw, input.size - photos.size, input.size - photos.size)) },
             confirmButton = {
                 if (photos.isNotEmpty()) Button({ acknowledged = true }) {
                     Text(stringResource(R.string.batch_continue, photos.size))
@@ -229,14 +230,14 @@ internal fun BatchDialogs(batch: EditorBatch) {
     }
     batch.report?.let { report ->
         val done = { batch.report = null }
-        AlertDialog(onDismissRequest = done, title = { Text(stringResource(R.string.batch_done, report.saved)) },
+        AlertDialog(onDismissRequest = done, title = { Text(pluralStringResource(R.plurals.batch_done, report.saved, report.saved)) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     if (report.saved > 0) Text(stringResource(R.string.batch_folder))
-                    if (report.noFace > 0) Text(stringResource(R.string.batch_faces, report.noFace))
+                    if (report.noFace > 0) Text(pluralStringResource(R.plurals.batch_faces, report.noFace, report.noFace))
                     if (report.failed.isNotEmpty()) Text(stringResource(R.string.batch_failed, report.failed.size,
                         report.failed.take(3).joinToString(", ")), color = BrandColors.peach)
-                    if (report.left > 0) Text(stringResource(R.string.batch_left, report.left))
+                    if (report.left > 0) Text(pluralStringResource(R.plurals.batch_left, report.left, report.left))
                 }
             }, confirmButton = { TextButton(done) { Text(stringResource(android.R.string.ok)) } })
     }

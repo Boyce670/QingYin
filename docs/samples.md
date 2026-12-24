@@ -28,11 +28,17 @@ QingYin v1.2.0 rendered the examples on an Android emulator using its LibRaw, Sp
 | [旅途 · Journey](images/frame-journey.jpg) | 1325 | Pro 400H · 80% | Journey |
 | [电影剧照 · Cinema](images/frame-cinema.jpg) | 3381 | Vision3 500T · 75% | Cinema |
 
+## 界面展示 · App screenshots
+
+[中文](images/workflow-zh.png)和[英文](images/workflow-en.png)三联图截自轻印 1.2.1 的浅色模式。左图为品牌选择页，不代表真机连接测试。中图和右图使用同一张山湖落日测试插画，分别展示 Gold 200（65%）和「暖白画册」水印，未叠加两种效果。
+
+The [Chinese](images/workflow-zh.png) and [English](images/workflow-en.png) screenshots show QingYin 1.2.1 in light mode. The camera picker does not indicate a tested connection. The other two screens show separate previews of Gold 200 at 65% and the Paper watermark on the same sunset illustration.
+
 ## 封面 · Cover
 
-封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。封面保留了 Android 顶部状态栏，裁去了底部导航栏。相机选择页不代表真机连接验证。
+封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。封面保留了 Android 顶部状态栏，裁去了底部导航栏。
 
-The phone shows the light editor with Gold 200 at 65% on the jetty photo. The two background prints are separate photographs, not a before-and-after comparison. The cover retains the Android status bar and crops out the bottom navigation bar. The camera selection screen does not demonstrate a physical camera connection.
+The phone shows the light editor with Gold 200 at 65% on the jetty photo. The two background prints are separate photographs, not a before-and-after comparison. The cover retains the Android status bar and crops out the bottom navigation bar.
 
 | 封面素材 · Photo | 来源 · Source | 授权 · License |
 | --- | --- | --- |

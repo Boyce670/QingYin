@@ -1,4 +1,5 @@
 <resources>
+    <string name="saved_marks_short">已保存</string>
     <string name="saved_marks_title">我的水印</string>
     <string name="saved_marks_save">保存当前水印</string>
     <string name="saved_marks_name">水印名称</string>

@@ -1,18 +1,30 @@
 <resources>
     <string name="batch_edit">Batch edit</string>
     <string name="batch_check">Checking RAW support</string>
-    <string name="batch_raw">Skipped %1$d RAW files this phone cannot decode. The originals are still in Download/QingYin.</string>
+    <plurals name="batch_raw">
+        <item quantity="one">Skipped %1$d unsupported RAW file. The original is still in Download/QingYin.</item>
+        <item quantity="other">Skipped %1$d unsupported RAW files. The originals are still in Download/QingYin.</item>
+    </plurals>
     <string name="batch_continue">Edit remaining (%1$d)</string>
     <string name="batch_position">Batch · %1$d/%2$d</string>
-    <string name="batch_scope">Shared look · Local crops</string>
+    <string name="batch_scope">Shared look · Crop each photo</string>
     <string name="batch_save">Save JPG (%1$d)</string>
-    <string name="batch_progress">Saving copies %1$d / %2$d</string>
+    <string name="batch_progress">Saving %1$d of %2$d</string>
     <string name="batch_stop">Stop after this photo</string>
     <string name="batch_stopping">Stopping…</string>
-    <string name="batch_done">Copies saved: %1$d</string>
+    <plurals name="batch_done">
+        <item quantity="one">Saved %1$d copy</item>
+        <item quantity="other">Saved %1$d copies</item>
+    </plurals>
     <string name="batch_folder">JPG copies saved to Pictures/QingYin. Originals are unchanged.</string>
-    <string name="batch_faces">No face in %1$d photos. Beauty skipped; RAW files are still saved as JPG.</string>
-    <string name="batch_failed">Failed: %1$d (%2$s). Check files and storage, then tap Save to retry.</string>
-    <string name="batch_left">%1$d pending. Tap Save to resume.</string>
+    <plurals name="batch_faces">
+        <item quantity="one">No face detected in %1$d photo. Beauty was skipped. RAW files are still saved as JPG.</item>
+        <item quantity="other">No faces detected in %1$d photos. Beauty was skipped. RAW files are still saved as JPG.</item>
+    </plurals>
+    <string name="batch_failed">Could not save: %1$d (%2$s). Check storage and the originals, then tap Save JPG to retry.</string>
+    <plurals name="batch_left">
+        <item quantity="one">%1$d photo left. Tap Save JPG to resume.</item>
+        <item quantity="other">%1$d photos left. Tap Save JPG to resume.</item>
+    </plurals>
     <string name="batch_jpg">Save JPG</string>
 </resources>

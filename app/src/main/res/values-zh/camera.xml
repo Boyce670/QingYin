@@ -30,8 +30,12 @@
     <string name="cam_album">相机相册</string>
     <string name="cam_all">全选已加载</string>
     <string name="cam_clear">取消全选</string>
-    <string name="cam_indexing">正在读取 · %1$d 张</string>
-    <string name="cam_total">共 %1$d 张</string>
+    <plurals name="cam_indexing">
+        <item quantity="other">正在读取 · %1$d 张</item>
+    </plurals>
+    <plurals name="cam_total">
+        <item quantity="other">共 %1$d 张</item>
+    </plurals>
     <string name="cam_tap">点按预览 · 勾选导出</string>
     <string name="cam_list_failed">读取相册中断</string>
     <string name="cam_reconnect">重新连接</string>
@@ -42,8 +46,12 @@
     <string name="cam_prefer">优先导出格式</string>
     <string name="cam_one">导出这张</string>
     <string name="cam_count">导出（%1$d）</string>
-    <string name="cam_mix_title">导出 %1$d 张照片</string>
-    <string name="cam_mix">以下 %1$d 张暂未找到 %2$s 原片，可改用相机提供的 %3$s 文件，轻印不转换格式。</string>
+    <plurals name="cam_mix_title">
+        <item quantity="other">导出 %1$d 张照片</item>
+    </plurals>
+    <plurals name="cam_mix">
+        <item quantity="other">以下 %1$d 张暂未找到 %2$s 原片，可改用相机提供的 %3$s 文件，轻印不转换格式。</item>
+    </plurals>
     <string name="cam_still">相册尚未读完，可以取消并等待读取完成。</string>
     <string name="cam_use">导出 %1$s</string>
     <string name="cam_import_all">全部导出</string>
@@ -53,8 +61,12 @@
     <string name="cam_disconnect">停止并断开</string>
     <string name="cam_continue">继续导出</string>
     <string name="cam_importing">正在导出 %1$d / %2$d</string>
-    <string name="cam_done">已导出 %1$d 张到手机</string>
-    <string name="cam_failed">%1$d 张未完成，已保留勾选。请检查存储空间和相机连接。</string>
+    <plurals name="cam_done">
+        <item quantity="other">已导出 %1$d 张到手机</item>
+    </plurals>
+    <plurals name="cam_failed">
+        <item quantity="other">%1$d 张未完成，已保留勾选。请检查存储空间和相机连接。</item>
+    </plurals>
     <string name="cam_choose">选择 %1$s</string>
     <string name="cam_no_preview">相机未提供预览，仍可导出原片</string>
     <string name="cam_jpg_path">JPG × %1$d　Pictures/QingYin</string>

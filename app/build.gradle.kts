@@ -11,8 +11,8 @@ android {
         applicationId = "com.boyce.guangjian"
         minSdk = 29
         targetSdk = 36
-        versionCode = 13
-        versionName = "1.2.0"
+        versionCode = 14
+        versionName = "1.2.1"
         ndk { abiFilters += "arm64-v8a" }
         externalNativeBuild.cmake.arguments += "-DANDROID_STL=c++_shared"
     }

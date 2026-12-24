@@ -114,7 +114,7 @@ internal fun LogoChooser(
     selected: (Bitmap, Brand) -> Unit
 ) {
     val context = LocalContext.current
-    val chinese = context.resources.configuration.locales[0].language == "zh"
+    val chinese = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language == "zh"
     var templates by rememberSaveable { mutableStateOf(false) }
     var phone by rememberSaveable(activeId) { mutableStateOf(phones.any { it.id == activeId }) }
     var loading by remember { mutableStateOf(false) }

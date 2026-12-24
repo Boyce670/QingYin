@@ -1,7 +1,12 @@
 package com.boyce.guangjian
 
+import android.animation.ValueAnimator
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
@@ -18,6 +23,8 @@ import com.boyce.guangjian.grading.BatchPhotoEditor
 import com.boyce.guangjian.grading.PhotoHome
 import com.boyce.guangjian.grading.LocalAlbum
 import com.boyce.guangjian.camera.CameraImport
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.withTimeoutOrNull
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -26,8 +33,33 @@ class MainActivity : ComponentActivity() {
         val transparent = android.graphics.Color.TRANSPARENT
         val initialBars = SystemBarStyle.auto(transparent, transparent) { prefs.getBoolean("dark", true) }
         enableEdgeToEdge(statusBarStyle = initialBars, navigationBarStyle = initialBars)
+        val animateLaunch = savedInstanceState == null && ValueAnimator.areAnimatorsEnabled()
+        // Android 12+ normally fades its starting window on top of our first frames.
+        val splashGone = if (Build.VERSION.SDK_INT >= 31 && animateLaunch) {
+            CompletableDeferred<Unit>().also { ready ->
+                splashScreen.setOnExitAnimationListener { view ->
+                    view.remove()
+                    ready.complete(Unit)
+                }
+            }
+        } else null
         setContent {
             var dark by remember { mutableStateOf(prefs.getBoolean("dark", true)) }
+            // Keep the system starting window in sync with the last selected theme.
+            LaunchedEffect(dark) {
+                if (Build.VERSION.SDK_INT >= 31) {
+                    splashScreen.setSplashScreenTheme(if (dark) R.style.AppTheme else R.style.LightLaunch)
+                }
+            }
+            // Owned by the activity, not the home route: returning from an album is not a launch.
+            val arrival = remember { Animatable(if (animateLaunch) 0f else 1f) }
+            LaunchedEffect(arrival) {
+                if (!animateLaunch) return@LaunchedEffect
+                withFrameNanos { }
+                // Some warm launches have no splash window and never deliver a callback.
+                if (splashGone != null) withTimeoutOrNull(350) { splashGone.await() }
+                arrival.animateTo(1f, tween(durationMillis = 750, easing = LinearEasing))
+            }
             MaterialTheme(colorScheme = if (dark) nightPalette else dayPalette, shapes = brandShapes) {
                 SystemBarIcons(window)
                 var photo by rememberSaveable { mutableStateOf<Uri?>(null) }
@@ -46,6 +78,7 @@ class MainActivity : ComponentActivity() {
                         editing = photo != null, select = { photo = it }, back = { local = false },
                         systemPhotos = systemPhotos, openFiles = openFiles
                     ) else PhotoHome(
+                        arrival = arrival.asState(),
                         dark = dark,
                         toggleTheme = {
                             dark = !dark

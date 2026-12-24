@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_title">轻印</string>
+    <string name="app_name">轻印</string>
     <string name="home_subtitle">智能构图　胶片调色　画框水印</string>
     <string name="brand_templates">模板</string>
     <string name="brand_custom">自定义</string>

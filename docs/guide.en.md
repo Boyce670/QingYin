@@ -2,7 +2,9 @@
 
 # QingYin user and build guide
 
-Open the APK on **Android 10 or later (ARM64)** and follow the prompts. QingYin saves edits as new copies. All editing happens offline, and QingYin never uploads photos or face data.
+Open the [QingYin 1.2.1 APK](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk) on **Android 10 or later (ARM64)** and follow the prompts. QingYin saves edits as new copies. All editing happens offline, and QingYin never uploads photos or face data.
+
+QingYin follows your Android language preferences. The interface is available in English and Simplified Chinese, with English as the fallback. Switching languages does not change your saved captions or preset names.
 
 ## Edit your first photo
 
@@ -57,11 +59,11 @@ Resize sources above 64 megapixels before editing. Preview zoom never changes ou
 
 ## Add a watermark and reuse settings
 
-Under **Mark** → **Styles**, disable **Pair frame** to keep your frame. Choose **Camera** before entering a caption, since switching styles replaces text, logo and layout. Changing **Details** resets individual fields, so customize **Content** afterward. Try **Auto logo** or choose a logo from **Templates** or **Custom**. Use **Layout** for alignment and **More** for fonts and outlines.
+Under **Watermark** → **Styles**, disable **Pair frame** to keep your frame. Choose **Camera** before entering a caption, since switching styles replaces text, logo and layout. Changing **Details** resets individual fields, so customize **Content** afterward. Try **Auto logo** or choose a logo from **Templates** or **Custom**. Use **Layout** for alignment and **More** for fonts and outlines.
 
 If camera details are missing, reopen the original through **Files**. Edited copies omit source EXIF. **GPS** is off by default. Enabling it prints embedded coordinates directly on the image.
 
-- **Mark** → **My watermarks** → **Save current watermark** preserves the watermark and frame. Applying it keeps your colors and restores the frame only when **Pair frame** is on.
+- **Watermark** → **My watermarks** → **Save current watermark** preserves the watermark and frame. Applying it keeps your colors and restores the frame only when **Pair frame** is on.
 - **Presets** → **Save preset** also stores film and adjustments. Applying a preset preserves the current crop and beauty settings. Tap the **Export ZIP** icon under **My presets**. Check captions and logos before sharing. ZIPs exclude photos, EXIF values and face data. On another device, choose **Presets** → **Import ZIP** → **Save**.
 
 ## Build from source

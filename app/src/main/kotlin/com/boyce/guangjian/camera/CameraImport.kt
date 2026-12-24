@@ -248,13 +248,16 @@ private fun CameraConnect(brand: CameraBrand, edit: (List<BatchPhoto>) -> Unit, 
             Hint(if (wifiOnly) R.string.cam_location else if (Build.VERSION.SDK_INT < 31) R.string.cam_legacy else R.string.cam_nearby)
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             Hint(if (wifiOnly) R.string.cam_manual else R.string.cam_manual_luna)
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 OutlinedButton({
                     try { context.startActivity(Intent(Settings.ACTION_WIFI_SETTINGS)) }
                     catch (_: android.content.ActivityNotFoundException) { session.error = R.string.cam_connect_failed }
-                },
-                    Modifier.weight(1f)) { Text(stringResource(R.string.cam_settings)) }
-                FilledTonalButton({ session.connect() }, Modifier.weight(1f)) {
+                }, Modifier.weight(1f), contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp)) {
+                    Text(stringResource(R.string.cam_settings))
+                }
+                FilledTonalButton({ session.connect() }, Modifier.weight(1f),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp)) {
                     Text(stringResource(R.string.cam_current))
                 }
             }

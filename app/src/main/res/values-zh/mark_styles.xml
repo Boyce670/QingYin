@@ -33,4 +33,9 @@
     <string name="wm_no_brand">未识别到相机品牌，可手动选择图标。</string>
     <string name="wm_no_info">没有匹配的拍摄信息，可在「内容」中添加文字。</string>
     <string name="wm_clear">清除水印</string>
+    <string name="wm_caption_paper">拾光</string>
+    <string name="wm_caption_journey">在路上</string>
+    <string name="wm_caption_script">In the light</string>
+    <string name="wm_caption_instant">Little things</string>
+    <string name="wm_caption_movie">A Quiet Moment</string>
 </resources>

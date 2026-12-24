@@ -22,6 +22,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
@@ -45,17 +46,22 @@ internal fun WatermarkPanel(
     val mark = edits.mark
     val context = LocalContext.current
     fun update(next: Signature) = change(edits.copy(mark = next))
-    Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-        for (item in Tab.entries) {
-            TextButton({ tab = item }, Modifier.weight(1f).height(40.dp), contentPadding = PaddingValues(0.dp),
-                colors = ButtonDefaults.textButtonColors(contentColor = if (item == tab) BrandColors.text else BrandColors.muted,
-                    containerColor = if (item == tab) BrandColors.tile else Color.Transparent)) {
-                Text(stringResource(item.label), maxLines = 1, style = MaterialTheme.typography.labelMedium)
+    BoxWithConstraints(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+        val available = maxWidth
+        Row(Modifier.horizontalScroll(rememberScrollState()).widthIn(min = available),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
+            for (item in Tab.entries) {
+                TextButton({ tab = item }, Modifier.heightIn(min = 40.dp), contentPadding = PaddingValues(horizontal = 6.dp),
+                    colors = ButtonDefaults.textButtonColors(contentColor = if (item == tab) BrandColors.text else BrandColors.muted,
+                        containerColor = if (item == tab) BrandColors.tile else Color.Transparent)) {
+                    Text(stringResource(item.label), maxLines = 1, style = MaterialTheme.typography.labelMedium)
+                }
             }
-        }
-        TextButton({ saved = true }, enabled = enabled, contentPadding = PaddingValues(horizontal = 6.dp)) {
-            Icon(Icons.Default.BookmarkBorder, null, Modifier.size(16.dp), tint = BrandColors.lilac)
-            Text(stringResource(R.string.saved_marks_title), style = MaterialTheme.typography.labelMedium, color = BrandColors.lilac)
+            TextButton({ saved = true }, enabled = enabled, contentPadding = PaddingValues(horizontal = 6.dp)) {
+                Icon(Icons.Default.BookmarkBorder, null, Modifier.size(16.dp), tint = BrandColors.lilac)
+                val title = if (available < 370.dp) R.string.saved_marks_short else R.string.saved_marks_title
+                Text(stringResource(title), maxLines = 1, style = MaterialTheme.typography.labelMedium, color = BrandColors.lilac)
+            }
         }
     }
     when (tab) {
@@ -90,7 +96,7 @@ internal fun WatermarkPanel(
             }
             Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 for (item in options) key(item) {
-                    val target = edits.useStyle(item, paired)
+                    val target = edits.useStyle(item, paired, LocalResources.current::getString)
                     val active = mark.style == item
                     StyleCard(item, target, toned, info, active, enabled, Modifier.weight(1f)) {
                         change(target)

@@ -5,18 +5,20 @@
 <img src="docs/images/hero-zh.jpg" width="100%" alt="轻印 QingYin：从相机到手机，轻松出片。无线传图、RAW 调色、批量保存。">
 
 <p align="center">
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.2.0 Android APK"></a>
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.2.1 Android APK"></a>
 </p>
 
 <p align="center">
-  Android 10 及以上 · ARM64 · 64.6 MB<br>
+  Android 10 及以上 · ARM64 · 64.6 MiB<br>
   <a href="https://github.com/Boyce670/QingYin/releases/latest">最新版本与校验值</a> ·
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.0/QingYin-1.2.0-source.zip">1.2.0 源码 ZIP</a> ·
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-source.zip">1.2.1 源码 ZIP</a> ·
   <a href="docs/guide.zh-CN.md">使用指南</a> ·
   <a href="docs/guide.zh-CN.md#从源码构建">从源码构建</a>
 </p>
 
 **轻印 QingYin** 是一款 Android 离线修图应用。可以从相机无线传图，也可以直接打开手机里的 RAW 或 JPG。选好胶片和画框后，轻印会为每张照片读取自己的相机型号、焦距和曝光参数，再把整组照片保存为 JPG 副本。
+
+**1.2.1 新增**：界面跟随系统切换简体中文和英语，已保存的水印文字和方案名称保持原样。启动时，标题和按钮随 Logo 缩小同步淡入。 [查看启动录屏（MP4）](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-preview.mp4)
 
 ## 同一张 RAW，三种胶片
 
@@ -40,7 +42,7 @@
 
 ## 从选片到保存
 
-<img src="docs/images/brand-zh.jpg" width="31%" alt="从相机导出：选择品牌"> <img src="docs/images/gold-zh.jpg" width="31%" alt="胶片：调整 Gold 200 的强度"> <img src="docs/images/mark-zh.jpg" width="31%" alt="水印：选择相机铭牌样式">
+<a href="docs/images/workflow-zh.png"><img src="docs/images/workflow-zh.png" width="100%" alt="选择相机品牌，在山湖落日图上预览 Gold 200 胶片（65%）和「暖白画册」水印"></a>
 
 **修一张手机照片**：点「选择照片」。相册里找不到 RAW 时，从右上角「⋯ → 文件原图」打开。用「智能构图」自动取景，也可以手动拖动裁剪框。人像可使用一键美颜，或单独调整磨皮、肤色和五官。
 

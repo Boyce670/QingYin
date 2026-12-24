@@ -57,4 +57,6 @@
     <string name="preset_builtin">内置方案 · 调色、画框和水印</string>
     <string name="preset_mine">我的方案</string>
     <string name="preset_logo">已包含独立 Logo 图片</string>
+    <string name="mark_sample_cjk">光影</string>
+    <string name="mark_sample_latin">Light</string>
 </resources>

@@ -30,7 +30,12 @@
     <string name="wm_density">Details</string>
     <string name="wm_tone">Ink</string>
     <string name="wm_match">Auto logo</string>
-    <string name="wm_no_brand">Unknown brand. Choose a logo manually.</string>
-    <string name="wm_no_info">No matching EXIF. Add text under Content.</string>
+    <string name="wm_no_brand">Camera brand not recognized. Choose a logo manually.</string>
+    <string name="wm_no_info">No matching photo data. Add a caption under Content.</string>
     <string name="wm_clear">Clear watermark</string>
+    <string name="wm_caption_paper">Fleeting Light</string>
+    <string name="wm_caption_journey">On the Road</string>
+    <string name="wm_caption_script">In the light</string>
+    <string name="wm_caption_instant">Little things</string>
+    <string name="wm_caption_movie">A Quiet Moment</string>
 </resources>

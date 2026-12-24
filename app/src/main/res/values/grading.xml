@@ -10,12 +10,12 @@
     <string name="grade_warmth">Warmth</string>
     <string name="grade_contrast">Contrast</string>
     <string name="grade_saturation">Saturation</string>
-    <string name="grade_info">Film credits</string>
+    <string name="grade_info">Credits and licenses</string>
     <string name="grade_ok">OK</string>
     <string name="grade_saved">Saved to Pictures/QingYin · %1$s</string>
-    <string name="grade_memory">Image too large. Choose a smaller photo.</string>
-    <string name="grade_loadfail">Cannot open this photo. Choose a readable still image.</string>
-    <string name="grade_previewfail">Could not render. Try another film or reset.</string>
+    <string name="grade_memory">This photo is too large. Try a smaller image.</string>
+    <string name="grade_loadfail">Could not open this photo. Try another image.</string>
+    <string name="grade_previewfail">Could not render the preview. Try another film or reset your edits.</string>
     <string name="grade_savefail">Cannot save. Check the source photo and free space.</string>
     <string name="grade_discard">Discard unsaved edits?</string>
     <string name="grade_leave">Discard</string>
@@ -43,7 +43,7 @@
     <string name="grade_mix_hint">Select a film to preview it</string>
     <string name="grade_color_hint">Choose a control to adjust it</string>
     <string name="grade_blur">Blur</string>
-    <string name="grade_signature">Mark</string>
+    <string name="grade_signature">Watermark</string>
     <string name="grade_logo">Choose logo</string>
     <string name="grade_logo_change">Change logo</string>
     <string name="grade_logo_remove">Remove logo</string>
@@ -62,16 +62,16 @@
     <string name="grade_noexif">No exposure data in this file</string>
     <string name="grade_model">Camera model</string>
     <string name="grade_signature_empty">Add a logo or caption to any frame</string>
-    <string name="grade_edit_mark">Edit mark</string>
+    <string name="grade_edit_mark">Edit watermark</string>
     <string name="grade_done">Done</string>
     <string name="grade_cancel">Cancel</string>
     <string name="grade_preview">Preview</string>
-    <string name="grade_remove">Clear mark</string>
+    <string name="grade_remove">Clear watermark</string>
     <string name="grade_solid">Solid</string>
     <string name="grade_palette">Palette</string>
     <string name="grade_gallery">Gallery</string>
     <string name="grade_cinema">Cinema</string>
     <string name="grade_calendar">Calendar</string>
-    <string name="grade_tint">Match logo to text</string>
+    <string name="grade_tint">Match logo color to text</string>
     <string name="grade_no_date">No capture date in this photo</string>
 </resources>

@@ -121,28 +121,35 @@ private fun Controls(edits: Edits, source: Bitmap?, films: SpectralLooks, info: 
     }
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp))
         .background(BrandColors.surface).padding(horizontal = 12.dp, vertical = 9.dp)) {
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
-            for (p in Panel.entries) {
-                val active = p == panel
-                val (icon, tint) = when (p) {
-                    Panel.FILM -> Icons.Default.CameraRoll to BrandColors.accent
-                    Panel.ADJUST -> Icons.Default.Tune to BrandColors.mint
-                    Panel.BEAUTY -> Icons.Default.FaceRetouchingNatural to BrandColors.peach
-                    Panel.CROP -> Icons.Default.Crop to BrandColors.mint
-                    Panel.FRAME -> Icons.Default.CropFree to BrandColors.peach
-                    Panel.MARK -> Icons.Default.EditNote to BrandColors.lilac
-                    Panel.PRESETS -> Icons.Default.Dashboard to BrandColors.accent
-                }
-                Column(Modifier.weight(1f).height(51.dp).clip(RoundedCornerShape(15.dp))
-                    .background(if (active) tint.copy(alpha = .16f) else Color.Transparent)
-                    .selectable(active, enabled = enabled, role = Role.Tab) {
-                        if (p == Panel.CROP) openCrop() else panel = p
-                    },
-                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                    Icon(icon, null, Modifier.size(20.dp), tint = tint)
-                    Text(stringResource(p.title) + if (p == Panel.CROP && hasCrop) " •" else "",
-                        style = MaterialTheme.typography.labelMedium, maxLines = 1,
-                        color = if (active) tint else BrandColors.muted)
+        // Let longer translated labels use their natural width. Only scroll when needed.
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val available = maxWidth
+            val compact = available < 350.dp
+            val label = if (compact) MaterialTheme.typography.labelSmall else MaterialTheme.typography.labelMedium
+            Row(Modifier.horizontalScroll(rememberScrollState()).widthIn(min = available),
+                horizontalArrangement = Arrangement.SpaceBetween) {
+                for (p in Panel.entries) {
+                    val active = p == panel
+                    val (icon, tint) = when (p) {
+                        Panel.FILM -> Icons.Default.CameraRoll to BrandColors.accent
+                        Panel.ADJUST -> Icons.Default.Tune to BrandColors.mint
+                        Panel.BEAUTY -> Icons.Default.FaceRetouchingNatural to BrandColors.peach
+                        Panel.CROP -> Icons.Default.Crop to BrandColors.mint
+                        Panel.FRAME -> Icons.Default.CropFree to BrandColors.peach
+                        Panel.MARK -> Icons.Default.EditNote to BrandColors.lilac
+                        Panel.PRESETS -> Icons.Default.Dashboard to BrandColors.accent
+                    }
+                    Column(Modifier.widthIn(min = if (compact) 36.dp else 42.dp).heightIn(min = 51.dp).clip(RoundedCornerShape(15.dp))
+                        .background(if (active) tint.copy(alpha = .16f) else Color.Transparent)
+                        .selectable(active, enabled = enabled, role = Role.Tab) {
+                            if (p == Panel.CROP) openCrop() else panel = p
+                        }.padding(horizontal = if (compact) 2.dp else 4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                        Icon(icon, null, Modifier.size(20.dp), tint = tint)
+                        Text(stringResource(p.title) + if (p == Panel.CROP && hasCrop) " •" else "",
+                            style = label, maxLines = 1,
+                            color = if (active) tint else BrandColors.muted)
+                    }
                 }
             }
         }

@@ -33,7 +33,7 @@
     <string name="stamp_time">Time</string>
     <string name="stamp_location">GPS</string>
     <string name="stamp_title">Photo data</string>
-    <string name="stamp_missing">Unavailable, skipped %1$s</string>
+    <string name="stamp_missing">%1$s is missing from this photo and was not added.</string>
     <string name="stamp_gps">Coordinates will be visible on the exported image</string>
     <string name="presets">Presets</string>
     <string name="preset_save">Save preset</string>
@@ -46,15 +46,17 @@
     <string name="preset_ok">Save</string>
     <string name="preset_replace">Replace</string>
     <string name="preset_conflict">Saving replaces the existing preset with this name</string>
-    <string name="preset_error">Could not complete operation. Check file and access.</string>
-    <string name="preset_bad">Choose a valid preset ZIP file</string>
+    <string name="preset_error">Could not finish. Check the file and storage permissions.</string>
+    <string name="preset_bad">Choose a valid preset ZIP file.</string>
     <string name="preset_empty">Save your edits, frame and watermark for reuse</string>
     <string name="preset_saved">Preset saved</string>
     <string name="preset_exported">Preset ZIP exported</string>
-    <string name="preset_privacy">ZIP includes your caption and selected logo. Excludes the original photo and EXIF values.</string>
+    <string name="preset_privacy">The ZIP includes your caption and logo, but not your photo or its EXIF data.</string>
     <string name="preset_location">This preset displays GPS coordinates</string>
     <string name="pick_file">Open original from Files</string>
     <string name="preset_builtin">Built-in looks · Color, frame and watermark</string>
     <string name="preset_mine">My presets</string>
     <string name="preset_logo">Logo image included</string>
+    <string name="mark_sample_cjk">Light</string>
+    <string name="mark_sample_latin">Light</string>
 </resources>
