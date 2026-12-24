@@ -1,0 +1,23 @@
+README.en.md
+  s_93dbbf524cefa4::t_d07b4aea520e1c 5
+README.md
+  s_93dbbf524cefa4::t_6b8012f80d4f1c 5
+docs/samples.md
+  s_93dbbf524cefa4::t_b1be1d44185fc2 5,31,33-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "817c0dc40a36d0d52c77c8cf0667a43ae81c0d52",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
