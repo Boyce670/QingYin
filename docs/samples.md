@@ -30,9 +30,9 @@ QingYin v1.2.0 rendered the examples on an Android emulator using its LibRaw, Sp
 
 ## 封面 · Cover
 
-封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。界面截图裁去了系统栏。相机选择页不代表真机连接验证。
+封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。封面保留了 Android 顶部状态栏，裁去了底部导航栏。相机选择页不代表真机连接验证。
 
-The phone shows the light editor with Gold 200 at 65% on the jetty photo. The two background prints are separate photographs, not a before-and-after comparison. Screenshots omit system bars. The camera selection screen does not demonstrate a physical camera connection.
+The phone shows the light editor with Gold 200 at 65% on the jetty photo. The two background prints are separate photographs, not a before-and-after comparison. The cover retains the Android status bar and crops out the bottom navigation bar. The camera selection screen does not demonstrate a physical camera connection.
 
 | 封面素材 · Photo | 来源 · Source | 授权 · License |
 | --- | --- | --- |
