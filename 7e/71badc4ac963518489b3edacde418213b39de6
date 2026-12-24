@@ -1,0 +1,335 @@
+NOTICE
+  s_93dbbf524cefa4::t_84a3be541caeb6 58-82
+README.md
+  s_93dbbf524cefa4::t_4873b95393f792 7,10,12-14,21,29-51,116,118,122,138
+THIRD-PARTY-NOTICES.md
+  s_93dbbf524cefa4::t_e6334ee0991f12 12-24
+app/build.gradle.kts
+  s_93dbbf524cefa4::t_115e01b3db0b5b 14-15,17-21
+app/proguard-rules.pro
+  s_93dbbf524cefa4::t_0477c091f09abf 26-28
+app/src/main/AndroidManifest.xml
+  s_93dbbf524cefa4::t_3661293a97d466 7-21
+app/src/main/assets/NikonConnect-LICENSE.txt
+  s_93dbbf524cefa4::t_9e7e87aa1c3f95 1-21
+app/src/main/assets/notices/G9-Remote-MIT.txt
+  s_93dbbf524cefa4::t_0654ccc63aa45c 1-21
+app/src/main/assets/notices/ImagingEdge-Next-MIT.txt
+  s_93dbbf524cefa4::t_da61e51e3983b0 1-21
+app/src/main/assets/notices/LibRaw-COPYRIGHT.txt
+  s_93dbbf524cefa4::t_7fb950ddf4a714 1-27
+app/src/main/assets/notices/LibRaw-LGPL-2.1.txt
+  s_93dbbf524cefa4::t_4731be2ae8b239 1-458
+app/src/main/assets/notices/NOTICE
+  s_93dbbf524cefa4::t_0a06b68455a974 58-82
+app/src/main/assets/notices/OpenAlpha-MIT.txt
+  s_93dbbf524cefa4::t_3d5d27c8547fae 1-20
+app/src/main/assets/notices/THIRD-PARTY-NOTICES.md
+  s_93dbbf524cefa4::t_80fc199bea2bbc 12-24
+app/src/main/assets/notices/libfuji-MIT.txt
+  s_93dbbf524cefa4::t_3bcc5ef095435e 1-21
+app/src/main/cpp/CMakeLists.txt
+  s_93dbbf524cefa4::t_8f8852361935db 1-22
+app/src/main/cpp/LIBRAW.md
+  s_93dbbf524cefa4::t_35409558a38fdd 1-27
+app/src/main/cpp/RawImage.cpp
+  s_93dbbf524cefa4::t_aa440dc6412b04 1-201
+app/src/main/cpp/RawImage.h
+  s_93dbbf524cefa4::t_51182144118e82 1-25
+app/src/main/cpp/RawJni.cpp
+  s_93dbbf524cefa4::t_a47bceb7bf5966 1-87
+app/src/main/cpp/vendor/libraw/COPYRIGHT
+  s_93dbbf524cefa4::t_e88db6b24546e4 1-27
+app/src/main/cpp/vendor/libraw/LICENSE.CDDL
+  s_93dbbf524cefa4::t_bbb71b207e1337 1-340
+app/src/main/cpp/vendor/libraw/LICENSE.LGPL
+  s_93dbbf524cefa4::t_8de2ffcc460aa9 1-458
+app/src/main/cpp/vendor/libraw/internal/dcraw_defs.h
+  s_93dbbf524cefa4::t_46b0afdad05991 1-66
+app/src/main/cpp/vendor/libraw/internal/dcraw_fileio_defs.h
+  s_93dbbf524cefa4::t_7a96c479522738 1-25
+app/src/main/cpp/vendor/libraw/internal/defines.h
+  s_93dbbf524cefa4::t_23125c7148dd95 1-187
+app/src/main/cpp/vendor/libraw/internal/dmp_include.h
+  s_93dbbf524cefa4::t_b20c23c59cd608 1-27
+app/src/main/cpp/vendor/libraw/internal/libraw_cameraids.h
+  s_93dbbf524cefa4::t_ec0af3140fba93 1-346
+app/src/main/cpp/vendor/libraw/internal/libraw_checked_buffer.h
+  s_93dbbf524cefa4::t_a43f649861ef20 1-31
+app/src/main/cpp/vendor/libraw/internal/libraw_cxx_defs.h
+  s_93dbbf524cefa4::t_286fc64562a2cc 1-119
+app/src/main/cpp/vendor/libraw/internal/libraw_internal_funcs.h
+  s_93dbbf524cefa4::t_0b12d1c842ed29 1-412
+app/src/main/cpp/vendor/libraw/internal/losslessjpeg.h
+  s_93dbbf524cefa4::t_9b99b786a7fb92 1-288
+app/src/main/cpp/vendor/libraw/internal/var_defines.h
+  s_93dbbf524cefa4::t_35d3632b0b99aa 1-216
+app/src/main/cpp/vendor/libraw/internal/x3f_tools.h
+  s_93dbbf524cefa4::t_8685208bb7ef38 1-539
+app/src/main/cpp/vendor/libraw/libraw/libraw.h
+  s_93dbbf524cefa4::t_c4057a3255321b 1-541
+app/src/main/cpp/vendor/libraw/libraw/libraw_alloc.h
+  s_93dbbf524cefa4::t_8b1e4749f17756 1-153
+app/src/main/cpp/vendor/libraw/libraw/libraw_const.h
+  s_93dbbf524cefa4::t_2e21f727f02220 1-871
+app/src/main/cpp/vendor/libraw/libraw/libraw_datastream.h
+  s_93dbbf524cefa4::t_bf96cb92c00b83 1-414
+app/src/main/cpp/vendor/libraw/libraw/libraw_internal.h
+  s_93dbbf524cefa4::t_0b2de746003a03 1-361
+app/src/main/cpp/vendor/libraw/libraw/libraw_types.h
+  s_93dbbf524cefa4::t_3f81c19f57da98 1-1220
+app/src/main/cpp/vendor/libraw/libraw/libraw_version.h
+  s_93dbbf524cefa4::t_b8f8a3c1126577 1-63
+app/src/main/cpp/vendor/libraw/src/decoders/canon_600.cpp
+  s_93dbbf524cefa4::t_554c6ef5ac92f1 1-225
+app/src/main/cpp/vendor/libraw/src/decoders/crx.cpp
+  s_93dbbf524cefa4::t_c1f4b2b739d3e1 1-2785
+app/src/main/cpp/vendor/libraw/src/decoders/decoders_dcraw.cpp
+  s_93dbbf524cefa4::t_47126d955dea41 1-1583
+app/src/main/cpp/vendor/libraw/src/decoders/decoders_libraw.cpp
+  s_93dbbf524cefa4::t_2019d2eb223f7d 1-1063
+app/src/main/cpp/vendor/libraw/src/decoders/decoders_libraw_dcrdefs.cpp
+  s_93dbbf524cefa4::t_8f80ce77132282 1-416
+app/src/main/cpp/vendor/libraw/src/decoders/dng.cpp
+  s_93dbbf524cefa4::t_9a1a408b07c71c 1-294
+app/src/main/cpp/vendor/libraw/src/decoders/fp_dng.cpp
+  s_93dbbf524cefa4::t_d412d6121bb453 1-739
+app/src/main/cpp/vendor/libraw/src/decoders/fuji_compressed.cpp
+  s_93dbbf524cefa4::t_e1ff00fb6456c1 1-1230
+app/src/main/cpp/vendor/libraw/src/decoders/generic.cpp
+  s_93dbbf524cefa4::t_b604a534ebd861 1-101
+app/src/main/cpp/vendor/libraw/src/decoders/kodak_decoders.cpp
+  s_93dbbf524cefa4::t_44afd33efcc04d 1-526
+app/src/main/cpp/vendor/libraw/src/decoders/load_mfbacks.cpp
+  s_93dbbf524cefa4::t_5bdf3645e3f419 1-949
+app/src/main/cpp/vendor/libraw/src/decoders/olympus14.cpp
+  s_93dbbf524cefa4::t_1e4b84ec0723d9 1-319
+app/src/main/cpp/vendor/libraw/src/decoders/pana8.cpp
+  s_93dbbf524cefa4::t_94449d25033c00 1-531
+app/src/main/cpp/vendor/libraw/src/decoders/smal.cpp
+  s_93dbbf524cefa4::t_b112a9ed9f5c3d 1-181
+app/src/main/cpp/vendor/libraw/src/decoders/sonycc.cpp
+  s_93dbbf524cefa4::t_d5f7666dedc39b 1-333
+app/src/main/cpp/vendor/libraw/src/decoders/unpack.cpp
+  s_93dbbf524cefa4::t_d48a591c504470 1-529
+app/src/main/cpp/vendor/libraw/src/decompressors/losslessjpeg.cpp
+  s_93dbbf524cefa4::t_8d382b05bc5a6d 1-399
+app/src/main/cpp/vendor/libraw/src/demosaic/aahd_demosaic.cpp
+  s_93dbbf524cefa4::t_9a7cf427747ff1 1-781
+app/src/main/cpp/vendor/libraw/src/demosaic/ahd_demosaic.cpp
+  s_93dbbf524cefa4::t_e83899af0b1ff1 1-355
+app/src/main/cpp/vendor/libraw/src/demosaic/dcb_demosaic.cpp
+  s_93dbbf524cefa4::t_d1f119b8721a4c 1-911
+app/src/main/cpp/vendor/libraw/src/demosaic/dht_demosaic.cpp
+  s_93dbbf524cefa4::t_6e4df1e12b51ee 1-1033
+app/src/main/cpp/vendor/libraw/src/demosaic/misc_demosaic.cpp
+  s_93dbbf524cefa4::t_bb84ea59120ce1 1-441
+app/src/main/cpp/vendor/libraw/src/demosaic/xtrans_demosaic.cpp
+  s_93dbbf524cefa4::t_aac5537b81debf 1-442
+app/src/main/cpp/vendor/libraw/src/libraw_datastream.cpp
+  s_93dbbf524cefa4::t_2ae273771cbee0 1-991
+app/src/main/cpp/vendor/libraw/src/metadata/adobepano.cpp
+  s_93dbbf524cefa4::t_e0395644229e89 1-154
+app/src/main/cpp/vendor/libraw/src/metadata/canon.cpp
+  s_93dbbf524cefa4::t_a719bdd5fe89d4 1-1404
+app/src/main/cpp/vendor/libraw/src/metadata/ciff.cpp
+  s_93dbbf524cefa4::t_1671d636ab2381 1-415
+app/src/main/cpp/vendor/libraw/src/metadata/cr3_parser.cpp
+  s_93dbbf524cefa4::t_cfb8820f18a84a 1-953
+app/src/main/cpp/vendor/libraw/src/metadata/epson.cpp
+  s_93dbbf524cefa4::t_f57d966dc996d4 1-104
+app/src/main/cpp/vendor/libraw/src/metadata/exif_gps.cpp
+  s_93dbbf524cefa4::t_cd91f2fea10360 1-435
+app/src/main/cpp/vendor/libraw/src/metadata/fuji.cpp
+  s_93dbbf524cefa4::t_f01f66a5754562 1-1393
+app/src/main/cpp/vendor/libraw/src/metadata/hasselblad_model.cpp
+  s_93dbbf524cefa4::t_ef33e740edc71f 1-567
+app/src/main/cpp/vendor/libraw/src/metadata/identify.cpp
+  s_93dbbf524cefa4::t_3f9302c1243127 1-3403
+app/src/main/cpp/vendor/libraw/src/metadata/identify_tools.cpp
+  s_93dbbf524cefa4::t_befcad48f66fec 1-153
+app/src/main/cpp/vendor/libraw/src/metadata/kodak.cpp
+  s_93dbbf524cefa4::t_f354fd68bf10de 1-365
+app/src/main/cpp/vendor/libraw/src/metadata/leica.cpp
+  s_93dbbf524cefa4::t_cbde209a3408b9 1-390
+app/src/main/cpp/vendor/libraw/src/metadata/makernotes.cpp
+  s_93dbbf524cefa4::t_24de78b28982b1 1-817
+app/src/main/cpp/vendor/libraw/src/metadata/mediumformat.cpp
+  s_93dbbf524cefa4::t_cc13f5de02b644 1-550
+app/src/main/cpp/vendor/libraw/src/metadata/minolta.cpp
+  s_93dbbf524cefa4::t_c23a54a1086fde 1-110
+app/src/main/cpp/vendor/libraw/src/metadata/misc_parsers.cpp
+  s_93dbbf524cefa4::t_cddafd0c24bb6a 1-670
+app/src/main/cpp/vendor/libraw/src/metadata/nikon.cpp
+  s_93dbbf524cefa4::t_6f209ea49eb527 1-1153
+app/src/main/cpp/vendor/libraw/src/metadata/normalize_model.cpp
+  s_93dbbf524cefa4::t_fb2ff72faef019 1-1523
+app/src/main/cpp/vendor/libraw/src/metadata/olympus.cpp
+  s_93dbbf524cefa4::t_f1edb74f2da7bd 1-777
+app/src/main/cpp/vendor/libraw/src/metadata/p1.cpp
+  s_93dbbf524cefa4::t_e9910def3094a2 1-192
+app/src/main/cpp/vendor/libraw/src/metadata/pentax.cpp
+  s_93dbbf524cefa4::t_df6955bfa41512 1-688
+app/src/main/cpp/vendor/libraw/src/metadata/samsung.cpp
+  s_93dbbf524cefa4::t_a2e98ac2bf41a7 1-182
+app/src/main/cpp/vendor/libraw/src/metadata/sony.cpp
+  s_93dbbf524cefa4::t_a1873928361f41 1-2448
+app/src/main/cpp/vendor/libraw/src/metadata/tiff.cpp
+  s_93dbbf524cefa4::t_5b05e8c1cf7df8 1-2434
+app/src/main/cpp/vendor/libraw/src/postprocessing/aspect_ratio.cpp
+  s_93dbbf524cefa4::t_57d1bb4e17812c 1-114
+app/src/main/cpp/vendor/libraw/src/postprocessing/dcraw_process.cpp
+  s_93dbbf524cefa4::t_610cd9c1b950f6 1-278
+app/src/main/cpp/vendor/libraw/src/postprocessing/mem_image.cpp
+  s_93dbbf524cefa4::t_f80be41fb6a381 1-310
+app/src/main/cpp/vendor/libraw/src/postprocessing/postprocessing_aux.cpp
+  s_93dbbf524cefa4::t_f44ca374076fcc 1-418
+app/src/main/cpp/vendor/libraw/src/postprocessing/postprocessing_utils.cpp
+  s_93dbbf524cefa4::t_346ed177f744a0 1-190
+app/src/main/cpp/vendor/libraw/src/postprocessing/postprocessing_utils_dcrdefs.cpp
+  s_93dbbf524cefa4::t_4d35fde039132f 1-312
+app/src/main/cpp/vendor/libraw/src/preprocessing/ext_preprocess.cpp
+  s_93dbbf524cefa4::t_79a7ce1695760b 1-128
+app/src/main/cpp/vendor/libraw/src/preprocessing/raw2image.cpp
+  s_93dbbf524cefa4::t_339d32d6b28f54 1-574
+app/src/main/cpp/vendor/libraw/src/preprocessing/subtract_black.cpp
+  s_93dbbf524cefa4::t_0aa8403bb618f9 1-91
+app/src/main/cpp/vendor/libraw/src/tables/colorconst.cpp
+  s_93dbbf524cefa4::t_1642cb11e06e12 1-57
+app/src/main/cpp/vendor/libraw/src/tables/colordata.cpp
+  s_93dbbf524cefa4::t_767e4c07144d7a 1-1931
+app/src/main/cpp/vendor/libraw/src/tables/wblists.cpp
+  s_93dbbf524cefa4::t_0fd184beb8d7b0 1-217
+app/src/main/cpp/vendor/libraw/src/utils/curves.cpp
+  s_93dbbf524cefa4::t_41a406fd2a7f9f 1-156
+app/src/main/cpp/vendor/libraw/src/utils/decoder_info.cpp
+  s_93dbbf524cefa4::t_8017cc17df50f5 1-416
+app/src/main/cpp/vendor/libraw/src/utils/init_close_utils.cpp
+  s_93dbbf524cefa4::t_d0598e1aadb4ba 1-335
+app/src/main/cpp/vendor/libraw/src/utils/open.cpp
+  s_93dbbf524cefa4::t_4bb1798b2237de 1-1389
+app/src/main/cpp/vendor/libraw/src/utils/phaseone_processing.cpp
+  s_93dbbf524cefa4::t_4eef8aa4709d88 1-109
+app/src/main/cpp/vendor/libraw/src/utils/read_utils.cpp
+  s_93dbbf524cefa4::t_98fe211a9fe9a4 1-188
+app/src/main/cpp/vendor/libraw/src/utils/utils_dcraw.cpp
+  s_93dbbf524cefa4::t_baefef70046364 1-330
+app/src/main/cpp/vendor/libraw/src/utils/utils_libraw.cpp
+  s_93dbbf524cefa4::t_e790aa4c73df2e 1-745
+app/src/main/cpp/vendor/libraw/src/write/file_write.cpp
+  s_93dbbf524cefa4::t_728f94c989ccc1 1-365
+app/src/main/cpp/vendor/libraw/src/x3f/x3f_parse_process.cpp
+  s_93dbbf524cefa4::t_53c8c64572599e 1-741
+app/src/main/cpp/vendor/libraw/src/x3f/x3f_utils_patched.cpp
+  s_93dbbf524cefa4::t_acb6a475617cb3 1-2206
+app/src/main/kotlin/com/boyce/guangjian/MainActivity.kt
+  s_93dbbf524cefa4::t_3d97896c545c76 16-17,20,34-37,43-45,54-55,59
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraAlbum.kt
+  s_93dbbf524cefa4::t_dc4377e419ed4d 1-117
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraGallery.kt
+  s_93dbbf524cefa4::t_fabdf4f6af0be7 1-289
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraHttp.kt
+  s_93dbbf524cefa4::t_6d50e0fa8b52f4 1-163
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraImport.kt
+  s_93dbbf524cefa4::t_81b6c487845748 1-278
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraSource.kt
+  s_93dbbf524cefa4::t_5fa714757e6c9a 1-41
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraStore.kt
+  s_93dbbf524cefa4::t_ab5c75d6b8ebb0 1-87
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraWifi.kt
+  s_93dbbf524cefa4::t_cf99d6521ea524 1-109
+app/src/main/kotlin/com/boyce/guangjian/camera/PhotoIndex.kt
+  s_93dbbf524cefa4::t_8e2283f12590e5 1-54
+app/src/main/kotlin/com/boyce/guangjian/camera/fuji/FujiPtp.kt
+  s_93dbbf524cefa4::t_f18b2c66e31372 1-132
+app/src/main/kotlin/com/boyce/guangjian/camera/fuji/FujiSource.kt
+  s_93dbbf524cefa4::t_e2c1033cd734ad 1-273
+app/src/main/kotlin/com/boyce/guangjian/camera/insta/InstaSource.kt
+  s_93dbbf524cefa4::t_c375f517d7deac 1-135
+app/src/main/kotlin/com/boyce/guangjian/camera/insta/LunaAlbum.kt
+  s_93dbbf524cefa4::t_72dde5f1cf106c 1-92
+app/src/main/kotlin/com/boyce/guangjian/camera/insta/LunaHttp.kt
+  s_93dbbf524cefa4::t_ecbe5d49444a1c 1-155
+app/src/main/kotlin/com/boyce/guangjian/camera/insta/LunaWire.kt
+  s_93dbbf524cefa4::t_939875ed4c1650 1-179
+app/src/main/kotlin/com/boyce/guangjian/camera/lunapair/LunaGatt.kt
+  s_93dbbf524cefa4::t_f072cd8a8e183b 1-205
+app/src/main/kotlin/com/boyce/guangjian/camera/lunapair/LunaPair.kt
+  s_93dbbf524cefa4::t_4789b2560513be 1-115
+app/src/main/kotlin/com/boyce/guangjian/camera/lunapair/LunaWire.kt
+  s_93dbbf524cefa4::t_542dac92116f89 1-228
+app/src/main/kotlin/com/boyce/guangjian/camera/nikon/NikonPtp.kt
+  s_93dbbf524cefa4::t_aecc44ef0c3bdb 1-176
+app/src/main/kotlin/com/boyce/guangjian/camera/nikon/NikonSource.kt
+  s_93dbbf524cefa4::t_7c0cceb5317c81 1-219
+app/src/main/kotlin/com/boyce/guangjian/camera/panasonic/LumixDirectory.kt
+  s_93dbbf524cefa4::t_1ef725e80e5acb 1-120
+app/src/main/kotlin/com/boyce/guangjian/camera/panasonic/LumixHttp.kt
+  s_93dbbf524cefa4::t_03e85dedad455a 1-52
+app/src/main/kotlin/com/boyce/guangjian/camera/panasonic/PanasonicSource.kt
+  s_93dbbf524cefa4::t_7b80d9fb9a497b 1-110
+app/src/main/kotlin/com/boyce/guangjian/camera/sony/SonyDirectory.kt
+  s_93dbbf524cefa4::t_a2a282090b9281 1-140
+app/src/main/kotlin/com/boyce/guangjian/camera/sony/SonySource.kt
+  s_93dbbf524cefa4::t_4a45c25c3d91c7 1-111
+app/src/main/kotlin/com/boyce/guangjian/grading/AlbumStore.kt
+  s_93dbbf524cefa4::t_53c607f7d26b19 78,81,85-88
+app/src/main/kotlin/com/boyce/guangjian/grading/BatchPhotoEditor.kt
+  s_93dbbf524cefa4::t_ce8347040148e7 1-243
+app/src/main/kotlin/com/boyce/guangjian/grading/LocalAlbum.kt
+  s_93dbbf524cefa4::t_e90f517997ff69 317
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoEditor.kt
+  s_93dbbf524cefa4::t_6ad8eb8622d24f 288,294-295,333-334,341-347,356,363-376,410-413,416,418,447-453,456,460-465,468-470,540,564-567
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoFiles.kt
+  s_93dbbf524cefa4::t_0291eb1e47cd88 27-33,98-101,104-108
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoHome.kt
+  s_93dbbf524cefa4::t_2dd5af5efb7030 14,35,71-80
+app/src/main/kotlin/com/boyce/guangjian/grading/RawDecoder.kt
+  s_93dbbf524cefa4::t_e8789d9a3cc2a3 1-53
+app/src/main/kotlin/com/boyce/guangjian/grading/RawInput.kt
+  s_93dbbf524cefa4::t_bba94d307d3654 1-77
+app/src/main/res/values-zh/batch.xml
+  s_93dbbf524cefa4::t_fae6b5ab2c43d7 1-18
+app/src/main/res/values-zh/camera.xml
+  s_93dbbf524cefa4::t_5f62b830d6bdb6 1-71
+app/src/main/res/values/batch.xml
+  s_93dbbf524cefa4::t_0f338b66cd1f72 1-18
+app/src/main/res/values/camera.xml
+  s_93dbbf524cefa4::t_94371583badf4f 1-71
+app/src/main/res/xml/camera_network.xml
+  s_93dbbf524cefa4::t_50add78e739a22 1-10
+app/src/test/kotlin/com/boyce/guangjian/camera/BrandFormatTest.kt
+  s_93dbbf524cefa4::t_d05bc3f07cfc13 1-54
+app/src/test/kotlin/com/boyce/guangjian/camera/CameraImportTest.kt
+  s_93dbbf524cefa4::t_f12c91394fd730 1-96
+app/src/test/kotlin/com/boyce/guangjian/camera/fuji/FujiSourceTest.kt
+  s_93dbbf524cefa4::t_a269f21de7ba1e 1-298
+app/src/test/kotlin/com/boyce/guangjian/camera/insta/LunaHttpTest.kt
+  s_93dbbf524cefa4::t_a3fe69e21cd3bb 1-81
+app/src/test/kotlin/com/boyce/guangjian/camera/insta/LunaProtocolTest.kt
+  s_93dbbf524cefa4::t_04c66813b32ad2 1-146
+app/src/test/kotlin/com/boyce/guangjian/camera/nikon/NikonSourceTest.kt
+  s_93dbbf524cefa4::t_f7dae957eedc96 1-195
+app/src/test/kotlin/com/boyce/guangjian/camera/panasonic/PanasonicSourceTest.kt
+  s_93dbbf524cefa4::t_2faad44299b155 1-228
+app/src/test/kotlin/com/boyce/guangjian/camera/sony/SonySourceTest.kt
+  s_93dbbf524cefa4::t_c71dea7b17684b 1-100
+app/src/test/kotlin/com/boyce/guangjian/grading/BatchEditorTest.kt
+  s_93dbbf524cefa4::t_8238654ea3fb6d 1-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e71badc4ac963518489b3edacde418213b39de6",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
