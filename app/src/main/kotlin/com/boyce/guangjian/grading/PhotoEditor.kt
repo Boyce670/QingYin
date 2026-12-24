@@ -285,14 +285,14 @@ private fun Parameter(tool: Adjustment, grade: Grade, enabled: Boolean, change: 
 }
 
 @Composable
-internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
+internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit) = key(uri) {
     val context = LocalContext.current.applicationContext
     val scope = rememberCoroutineScope()
     val films = remember { SpectralLooks(context.assets) }
     var original by remember { mutableStateOf<Bitmap?>(null) }
     var preview by remember { mutableStateOf<Bitmap?>(null) }
-    var edits by remember { mutableStateOf(Edits()) }
-    var presetGrade by remember { mutableStateOf<Grade?>(null) }
+    var edits by remember { mutableStateOf(batch?.style ?: Edits()) }
+    var presetGrade by remember { mutableStateOf(batch?.preset) }
     // A crop belongs to this photograph, never to a reusable preset.
     var cropped by remember { mutableStateOf<CroppedPhoto?>(null) }
     var cropping by remember { mutableStateOf(false) }
@@ -330,13 +330,21 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
     }
     var rendered by remember { mutableStateOf<Edits?>(null) }
     var saved by remember { mutableStateOf(Edits()) }
+    var rawSource by remember { mutableStateOf(false) }
+    var converted by remember { mutableStateOf(false) }
     var saving by remember { mutableStateOf(false) }
     var error by remember { mutableIntStateOf(0) }
     var confirm by remember { mutableStateOf(false) }
     var credits by remember { mutableStateOf(false) }
 
     val ready = rendered == edits && renderedBox == box
-    val dirty = edits != saved || savedBox != box
+    val recipe = batch?.let { BatchRecipe(edits.sharedStyle(), it.crops.toMap()) }
+    val pendingCount = remember(recipe, batch?.lastSave, batch?.completed) {
+        if (batch != null && recipe != null) batch.pendingCount(recipe) else 0
+    }
+    val dirty = if (batch == null) edits != saved || savedBox != box
+        else pendingCount > 0 && (edits != Edits() || batch.crops.isNotEmpty())
+    val canSave = if (batch == null) dirty || (rawSource && !converted) else pendingCount > 0
     fun dismiss() {
         if (!saving) {
             if (dirty) confirm = true else close()
@@ -345,11 +353,26 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
 
     LaunchedEffect(uri) {
         try {
+            if (batch == null) rawSource = withContext(Dispatchers.IO) { context.isRawPhoto(uri) }
             info = withContext(Dispatchers.IO) { context.photoInfo(uri) }
             val (photo, size) = withContext(Dispatchers.IO) {
                 var size = IntSize.Zero
                 val photo = context.decodePhoto(uri, preview = true) { w, h -> size = IntSize(w, h) }
                 photo to size
+            }
+            if (batch != null) {
+                val crop = batch.crops[batch.index]
+                val restored = crop?.let {
+                    val r = it.box.pixels(photo.width, photo.height)
+                    CroppedPhoto(it.box, Bitmap.createBitmap(photo, r.left, r.top, r.width(), r.height()), it.format)
+                }
+                val style = batch.style
+                if (style.portrait != null) {
+                    edits = withContext(Dispatchers.Default) {
+                        style.forPhoto(context, restored?.bitmap ?: photo, crop?.box)
+                    }
+                }
+                cropped = restored
             }
             sourceSize = size
             original = photo
@@ -384,10 +407,15 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
         saving = true
         scope.launch {
             try {
+                if (batch != null && recipe != null) {
+                    batch.save(context, recipe, settings, films)
+                    return@launch
+                }
                 val size = withContext(Dispatchers.IO) {
                     context.savePhoto(uri, settings,
-                        PhotoGrade(settings.grade, films), info, box)
+                        PhotoGrade(settings.grade, films), info, box, forceJpeg = rawSource)
                 }
+                converted = true
                 saved = settings
                 savedBox = box
                 Toast.makeText(context, context.getString(R.string.grade_saved, size), Toast.LENGTH_LONG).show()
@@ -416,15 +444,29 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
                             Icon(Icons.Default.Info, stringResource(R.string.viewer_help))
                         }
                     Spacer(Modifier.weight(1f))
-                    TextButton({ edits = Edits(); presetGrade = null; cropped = null; error = 0 }, enabled = enabled, contentPadding = PaddingValues(6.dp)) {
+                    TextButton({
+                        edits = Edits()
+                        presetGrade = null
+                        cropped = null
+                        batch?.let { it.crops.remove(it.index) }
+                        error = 0
+                    }, enabled = enabled, contentPadding = PaddingValues(6.dp)) {
                         Text(stringResource(R.string.grade_reset))
                     }
-                    Button(::save, shape = MaterialTheme.shapes.medium, enabled = !held && enabled && ready && dirty,
+                    Button(::save, shape = MaterialTheme.shapes.medium, enabled = !held && enabled && ready && canSave,
                         contentPadding = PaddingValues(horizontal = 12.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = BrandColors.accent,
                             contentColor = BrandColors.onAccent)) {
-                        Text(stringResource(if (saving) R.string.grade_saving else R.string.grade_save))
+                        Text(when {
+                            saving -> stringResource(R.string.grade_saving)
+                            batch != null -> stringResource(R.string.batch_save, pendingCount.takeIf { it > 0 } ?: batch.photos.size)
+                            rawSource -> stringResource(R.string.batch_jpg)
+                            else -> stringResource(R.string.grade_save)
+                        })
                     }
+                }
+                if (batch != null) BatchStrip(batch, !saving && !loadingLogo && !cropping && !held) {
+                    batch.switch(it, edits, presetGrade)
                 }
                 BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
                     val wide = maxWidth > maxHeight && maxWidth >= 550.dp
@@ -495,6 +537,7 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
                 }
             }
         }
+        if (batch != null) BatchDialogs(batch)
         if (logoDialog) LogoChooser(
             close = { logoDialog = false },
             custom = {
@@ -518,6 +561,10 @@ internal fun PhotoEditor(uri: Uri, close: () -> Unit) = key(uri) {
                 cancel = { cropping = false },
                 commit = { crop, output ->
                     cropped = crop
+                    if (batch != null) {
+                        if (crop == null) batch.crops.remove(batch.index)
+                        else batch.crops[batch.index] = BatchCrop(crop.box, crop.format)
+                    }
                     if (output != null) {
                         preview = output
                         rendered = edits

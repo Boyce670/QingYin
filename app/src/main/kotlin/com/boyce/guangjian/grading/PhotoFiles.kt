@@ -24,6 +24,13 @@ internal fun CropBox.pixels(width: Int, height: Int): Rect {
 /** Called on a worker. ImageDecoder applies EXIF orientation before handing out pixels. */
 internal fun Context.decodePhoto(uri: Uri, preview: Boolean, crop: CropBox? = null, previewEdge: Int = 1200,
                                  onSize: ((Int, Int) -> Unit)? = null): Bitmap {
+    if (isRawPhoto(uri)) {
+        try {
+            return withRawFile(uri) { RawDecoder.decode(it, preview, crop, previewEdge, onSize) }
+        } catch (failure: LinkageError) {
+            throw java.io.IOException("RAW decoder unavailable", failure)
+        }
+    }
     val source = if (uri.scheme == "file") ImageDecoder.createSource(File(requireNotNull(uri.path)))
                  else ImageDecoder.createSource(contentResolver, uri)
     return ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
@@ -88,10 +95,17 @@ internal suspend fun Context.renderPhoto(uri: Uri, settings: Edits, grade: Photo
     return photo
 }
 
-internal suspend fun Context.savePhoto(uri: Uri, settings: Edits, grade: PhotoGrade, info: PhotoInfo, crop: CropBox? = null): String {
+internal suspend fun Context.savePhoto(
+    uri: Uri, settings: Edits, grade: PhotoGrade, info: PhotoInfo, crop: CropBox? = null,
+    forceJpeg: Boolean = false
+): String {
     val photo = renderPhoto(uri, settings, grade, info, crop)
     try {
-        val alpha = photo.hasAlpha()
+        // Camera batches always finish as JPG; keep transparency in unrelated single-image edits.
+        if (forceJpeg && photo.hasAlpha()) {
+            android.graphics.Canvas(photo).drawColor(android.graphics.Color.WHITE, android.graphics.PorterDuff.Mode.DST_OVER)
+        }
+        val alpha = !forceJpeg && photo.hasAlpha()
         val name = "QingYin_${System.currentTimeMillis()}." + if (alpha) "png" else "jpg"
         val values = ContentValues().apply {
             put(MediaStore.Images.Media.DISPLAY_NAME, name)

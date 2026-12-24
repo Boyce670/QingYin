@@ -75,13 +75,17 @@ internal suspend fun Context.albumPhotos(): List<AlbumPhoto> = mediaRead(Dispatc
     }
 } ?: throw IOException("MediaStore image query failed")
 
+private val rawThumbnailIo = Dispatchers.IO.limitedParallelism(1)
 private val thumbnailIo = Dispatchers.IO.limitedParallelism(4)
 
-internal suspend fun Context.albumThumbnail(uri: Uri, pixels: Int): Bitmap? {
+internal suspend fun Context.albumThumbnail(uri: Uri, pixels: Int, name: String): Bitmap? {
     if (pixels <= 0) return null
     return mediaRead(thumbnailIo) { signal ->
         contentResolver.loadThumbnail(uri, Size(pixels, pixels), signal)
-    }
+    } ?: if (isCameraRaw(name, null)) withContext(rawThumbnailIo) {
+        try { decodePhoto(uri, preview = true, previewEdge = pixels) }
+        catch (_: OutOfMemoryError) { null }
+    } else null
 }
 
 // Cancel the provider call even while its worker is blocked inside ContentResolver.

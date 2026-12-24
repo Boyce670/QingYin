@@ -1,0 +1,18 @@
+<resources>
+    <string name="batch_edit">Batch edit</string>
+    <string name="batch_check">Checking RAW support</string>
+    <string name="batch_raw">Skipped %1$d RAW files this phone cannot decode. The originals are still in Download/QingYin.</string>
+    <string name="batch_continue">Edit remaining (%1$d)</string>
+    <string name="batch_position">Batch · %1$d/%2$d</string>
+    <string name="batch_scope">Shared look · Local crops</string>
+    <string name="batch_save">Save JPG (%1$d)</string>
+    <string name="batch_progress">Saving copies %1$d / %2$d</string>
+    <string name="batch_stop">Stop after this photo</string>
+    <string name="batch_stopping">Stopping…</string>
+    <string name="batch_done">Copies saved: %1$d</string>
+    <string name="batch_folder">JPG copies saved to Pictures/QingYin. Originals are unchanged.</string>
+    <string name="batch_faces">No face in %1$d photos. Beauty skipped; RAW files are still saved as JPG.</string>
+    <string name="batch_failed">Failed: %1$d (%2$s). Check files and storage, then tap Save to retry.</string>
+    <string name="batch_left">%1$d pending. Tap Save to resume.</string>
+    <string name="batch_jpg">Save JPG</string>
+</resources>

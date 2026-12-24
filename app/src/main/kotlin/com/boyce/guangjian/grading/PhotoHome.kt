@@ -11,6 +11,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -31,7 +32,7 @@ import com.boyce.guangjian.R
 
 @Composable
 internal fun PhotoHome(
-    dark: Boolean, toggleTheme: () -> Unit, choosePhoto: () -> Unit
+    dark: Boolean, toggleTheme: () -> Unit, choosePhoto: () -> Unit, importCamera: () -> Unit
 ) {
     BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding()) {
         val compact = maxHeight < 480.dp
@@ -66,6 +67,16 @@ internal fun PhotoHome(
                 Icon(Icons.Default.PhotoLibrary, null, Modifier.size(22.dp))
                 Spacer(Modifier.width(10.dp))
                 Text(stringResource(R.string.album_title), style = MaterialTheme.typography.titleMedium)
+            }
+            Spacer(Modifier.height(12.dp))
+            FilledTonalButton(
+                onClick = importCamera,
+                modifier = Modifier.widthIn(max = 320.dp).fillMaxWidth().heightIn(min = 60.dp),
+                shape = MaterialTheme.shapes.large
+            ) {
+                Icon(Icons.Default.PhotoCamera, null, Modifier.size(22.dp))
+                Spacer(Modifier.width(10.dp))
+                Text(stringResource(R.string.cam_import), style = MaterialTheme.typography.titleMedium)
             }
         }
         FilledIconButton(

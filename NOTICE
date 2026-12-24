@@ -55,3 +55,28 @@ This project is not affiliated with or endorsed by SZ DJI Technology Co., Ltd.
 used for identification only.
 No DJI SDK or proprietary DJI documentation is included in, distributed with, or required
 by this project.
+
+QingYin camera import modifications (2026)
+The read-only Wi-Fi importer adapts NikonConnect-Android (ceb7149),
+Copyright (c) 2026 Nikon Connect Android contributors, MIT.
+The license is included in app/src/main/assets/NikonConnect-LICENSE.txt.
+Not affiliated with or endorsed by Nikon Corporation.
+
+Luna Ultra discovery, pairing and file transfer adapt the Android Luna module
+from OpenCine (80247e7) as used by OpenInstaCine (ab5f946).
+OpenCine, Copyright 2026 Erik Sutton and OpenCine contributors.
+Licensed under the Apache License, Version 2.0 (see LICENSE-APACHE).
+Luna protocol reference: luna-ai-cut, Copyright 2026 diamondfsd (MIT).
+See UPSTREAM-NOTICES.md for the full MIT notice.
+
+QingYin 1.2.0 camera gallery and RAW support (2026)
+- Sony Wi-Fi media browsing: OpenAlpha, Copyright (c) 2023 Cole Roberts;
+  ImagingEdge-Next, Copyright (c) 2025 kalicyh. MIT.
+- Panasonic: G9 Remote, Copyright (c) 2026 PigHoush. MIT.
+- Fujifilm: libfuji, Copyright (c) 2026 Daniel Cook. MIT.
+- LibRaw 0.22.3, Copyright (C) 2008-2025 LibRaw LLC and other contributors.
+  LGPL 2.1 option. Includes a modified Android RGB output path in RawImage.cpp.
+  Library sources, CMake build and relinking instructions ship with the source
+  distribution under app/src/main/cpp. See LIBRAW.md there.
+License texts and copyright statements are in app/src/main/assets/notices.
+QingYin is an independent project, not a product of any camera manufacturer.

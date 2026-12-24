@@ -9,6 +9,19 @@
 
 品牌名称与标志归各自权利人所有。对外分发前请核对代码、字体、模型、品牌标志和数据的许可与署名要求。
 
+## 从相机导出
+
+- [NikonConnect-Android](https://github.com/LAMYW-code/NikonConnect-Android/tree/ceb7149) 的 PTP/IP 编解码、相机会话与媒体保存逻辑经裁剪改写，只读取相册和原片。Copyright (c) 2026 Nikon Connect Android contributors。见 [MIT 许可](app/src/main/assets/NikonConnect-LICENSE.txt)。
+- Insta360 Luna Ultra 的蓝牙配对与相册协议改编自 [OpenCine](https://github.com/erik-sutton95/OpenCine/tree/80247e7/Android/insta360-luna) 与 [OpenInstaCine](https://github.com/erik-sutton95/OpenInstaCine/tree/ab5f946)，Apache 2.0。相关署名见 [NOTICE](NOTICE)，协议参考 luna-ai-cut 的 MIT 许可见 [上游声明](UPSTREAM-NOTICES.md)。
+
+- Panasonic：从 [G9 Remote](https://github.com/PigHoush/g9-remote/tree/580dac62b4fb78969e9fda5c5bc21178bcdda788) 改编访问授权及 DLNA 相册读取，见 [MIT 许可](app/src/main/assets/notices/G9-Remote-MIT.txt)。另对照了 [libgphoto2 中 LUMIX 的 RAW/JPG 响应示例](https://github.com/gphoto/libgphoto2/blob/master/camlibs/lumix/lumix.c)，不包含其库或实现。
+- Sony：将 [OpenAlpha](https://github.com/colealanroberts/OpenAlpha/tree/9ccdc115c436eba6f421468aebe224795050edbf) 的 XPushList 流程及 [ImagingEdge-Next](https://github.com/kalicyh/ImagingEdge-Next/tree/c12cecddf4570f9c82c358d2b59f67e85be978e3) 的目录分页和资源选择移植为 Kotlin。见 [OpenAlpha MIT](app/src/main/assets/notices/OpenAlpha-MIT.txt)、[ImagingEdge-Next MIT](app/src/main/assets/notices/ImagingEdge-Next-MIT.txt)。
+- Fujifilm：从 [libfuji](https://github.com/petabyt/libfuji/tree/8b1f56bb28c822b76eb23ee168afd727be877904) 移植了 Wi-Fi 照片浏览和文件传输子集，见 [MIT 许可](app/src/main/assets/notices/libfuji-MIT.txt)。
+
+## RAW 解码
+
+使用 [LibRaw 0.22.3](https://github.com/LibRaw/LibRaw/tree/0.22.3) 的 [LGPL 2.1 许可](app/src/main/cpp/vendor/libraw/LICENSE.LGPL)。参见[版权声明](app/src/main/cpp/vendor/libraw/COPYRIGHT)及[集成说明](app/src/main/cpp/LIBRAW.md)。编译使用本仓库中的源码，无需在线拉取。可替换 `app/src/main/cpp/vendor/libraw/` 中的库源码并按 README 运行 Gradle 重新编译链接。
+
 ## 当前构建
 
 - 上游 [OpenInstaCine](https://github.com/erik-sutton95/OpenInstaCine) 的 Apache 2.0 许可与署名见 [LICENSE-APACHE](LICENSE-APACHE) 和 [NOTICE](NOTICE)。轻印将安卓照片编辑器独立成应用，并改动了界面、相册、图像处理及导出。上游声明中的相机控制及串流模块不在本应用内。

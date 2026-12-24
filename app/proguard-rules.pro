@@ -23,3 +23,6 @@
 -keepclassmembers class * implements com.google.mediapipe.framework.PacketCallback {
     public void process(com.google.mediapipe.framework.Packet);
 }
+
+# The LibRaw bridge uses standard JNI symbol lookup.
+-keep class com.boyce.guangjian.grading.RawDecoder { native <methods>; }

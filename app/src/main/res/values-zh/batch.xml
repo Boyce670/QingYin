@@ -1,0 +1,18 @@
+<resources>
+    <string name="batch_edit">批量修改</string>
+    <string name="batch_check">检查 RAW 兼容性</string>
+    <string name="batch_raw">这台手机无法解码其中 %1$d 张 RAW，已跳过。原文件仍在 Download/QingYin。</string>
+    <string name="batch_continue">编辑其余 %1$d 张</string>
+    <string name="batch_position">批量修改 · %1$d/%2$d</string>
+    <string name="batch_scope">统一调色 · 逐张裁剪</string>
+    <string name="batch_save">保存 %1$d 张 JPG</string>
+    <string name="batch_progress">正在保存副本 %1$d / %2$d</string>
+    <string name="batch_stop">保存完这张后停止</string>
+    <string name="batch_stopping">即将停止…</string>
+    <string name="batch_done">已保存 %1$d 张副本</string>
+    <string name="batch_folder">JPG 副本位于 Pictures/QingYin，原片保持不变。</string>
+    <string name="batch_faces">%1$d 张未检测到人脸，已跳过美颜。RAW 仍会保存为 JPG。</string>
+    <string name="batch_failed">%1$d 张保存失败：%2$s。检查原片和存储空间后，可再次点击保存重试。</string>
+    <string name="batch_left">剩余 %1$d 张尚未处理，可继续保存。</string>
+    <string name="batch_jpg">保存 JPG</string>
+</resources>

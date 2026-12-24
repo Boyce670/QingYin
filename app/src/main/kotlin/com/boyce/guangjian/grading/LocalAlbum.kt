@@ -314,7 +314,7 @@ private fun AlbumTile(photo: AlbumPhoto, revision: Int, select: (Uri) -> Unit) {
             var missing by remember { mutableStateOf(false) }
             val thumbnail by produceState<android.graphics.Bitmap?>(null) {
                 value = try {
-                    context.albumThumbnail(photo.uri, pixels)
+                    context.albumThumbnail(photo.uri, pixels, photo.name)
                 } catch (e: CancellationException) {
                     throw e
                 } catch (_: Exception) {
