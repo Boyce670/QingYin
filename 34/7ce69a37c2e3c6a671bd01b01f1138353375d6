@@ -1,0 +1,91 @@
+README.en.md
+  s_93dbbf524cefa4::t_71f6a0e470c219 8,12,14,21-22,41,45
+README.md
+  s_93dbbf524cefa4::t_53291d7901b943 8,12,14,21-22,45
+app/build.gradle.kts
+  s_93dbbf524cefa4::t_8e939ced6b4c24 14-15
+app/src/main/AndroidManifest.xml
+  s_93dbbf524cefa4::t_d7549af618b244 21,29
+app/src/main/kotlin/com/boyce/guangjian/MainActivity.kt
+  s_93dbbf524cefa4::t_c4697f3d9d09e1 3,5,7-9,26-27,36-45,48-62,81
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraGallery.kt
+  s_93dbbf524cefa4::t_c517e3b2b8cf4c 25,94-95,178,181,223,225
+app/src/main/kotlin/com/boyce/guangjian/camera/CameraImport.kt
+  s_93dbbf524cefa4::t_617e18c76af622 251-252,256-260
+app/src/main/kotlin/com/boyce/guangjian/grading/BatchPhotoEditor.kt
+  s_93dbbf524cefa4::t_269a55eed772d1 19,167,233,237,240
+app/src/main/kotlin/com/boyce/guangjian/grading/LetteringControls.kt
+  s_93dbbf524cefa4::t_4c5026db304fb8 66
+app/src/main/kotlin/com/boyce/guangjian/grading/LogoChooser.kt
+  s_93dbbf524cefa4::t_2a5a6aced11e96 117
+app/src/main/kotlin/com/boyce/guangjian/grading/MarkStyles.kt
+  s_93dbbf524cefa4::t_1a6a48fbf30da5 21,25,31-32,34-35,40-42,64-65
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoEditor.kt
+  s_93dbbf524cefa4::t_ff81b9d168deff 124-152
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoFrame.kt
+  s_93dbbf524cefa4::t_0cbbff053aa6f9 286
+app/src/main/kotlin/com/boyce/guangjian/grading/PhotoHome.kt
+  s_93dbbf524cefa4::t_0fda1e864728a9 17-19,25-33,41,45-46,50,53-70,72-73,79-80,83-113,117-119,134-145,148-150,153,160-170,173,179
+app/src/main/kotlin/com/boyce/guangjian/grading/WatermarkPanel.kt
+  s_93dbbf524cefa4::t_71aa45d800a91e 25,49-63,99
+app/src/main/res/values-zh/app.xml
+  s_93dbbf524cefa4::t_6b2a494f27af0c 2
+app/src/main/res/values-zh/batch.xml
+  s_93dbbf524cefa4::t_1cc74b15117759 4-6,14-16,18-20,22-24
+app/src/main/res/values-zh/camera.xml
+  s_93dbbf524cefa4::t_5c5fcfb819eb07 33-38,49-54,64-69
+app/src/main/res/values-zh/mark_styles.xml
+  s_93dbbf524cefa4::t_635b26911a7c84 36-40
+app/src/main/res/values-zh/saved_marks.xml
+  s_93dbbf524cefa4::t_a33c572501e258 2
+app/src/main/res/values-zh/watermark.xml
+  s_93dbbf524cefa4::t_dbce75c692409c 60-61
+app/src/main/res/values/album.xml
+  s_93dbbf524cefa4::t_5f848de5bd0e29 6,10-11
+app/src/main/res/values/app.xml
+  s_93dbbf524cefa4::t_ddeea18eccd03d 2-3,14,17-24
+app/src/main/res/values/batch.xml
+  s_93dbbf524cefa4::t_f2da972a4eef7b 4-7,10,12,15-18,20-28
+app/src/main/res/values/camera.xml
+  s_93dbbf524cefa4::t_210befe6ddba07 6,9,16-17,23-25,30,32-42,51-59,62,67-75,77
+app/src/main/res/values/grading.xml
+  s_93dbbf524cefa4::t_77eab384b4e045 13,16-18,46,65,69,75
+app/src/main/res/values/mark_styles.xml
+  s_93dbbf524cefa4::t_61abca9b4580a5 33-34,36-40
+app/src/main/res/values/saved_marks.xml
+  s_93dbbf524cefa4::t_2b29bc5381e32d 2
+app/src/main/res/values/viewer.xml
+  s_93dbbf524cefa4::t_15503f9aafa6ad 10
+app/src/main/res/values/watermark.xml
+  s_93dbbf524cefa4::t_53d2395f0624a9 36,49-50,54,60-61
+app/src/main/res/xml/locales_config.xml
+  s_93dbbf524cefa4::t_176585ba4940b3 1-5
+app/src/test/kotlin/com/boyce/guangjian/LocalizationTest.kt
+  s_93dbbf524cefa4::t_6a23ef4af39e88 1-47
+app/src/test/kotlin/com/boyce/guangjian/grading/HomeArrivalTest.kt
+  s_93dbbf524cefa4::t_daa8376ebb3619 1-28
+app/src/test/kotlin/com/boyce/guangjian/grading/MarkStylesTest.kt
+  s_93dbbf524cefa4::t_c6980f4331ca9a 11-19,23,27,38,50,53-54
+docs/guide.en.md
+  s_93dbbf524cefa4::t_a22080c026fc5d 5-7,62,66
+docs/guide.zh-CN.md
+  s_93dbbf524cefa4::t_d618d0e34e80bb 7-8,11
+docs/samples.md
+  s_93dbbf524cefa4::t_b373d171de6995 31-36,39,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "347ce69a37c2e3c6a671bd01b01f1138353375d6",
+  "prompts": {},
+  "sessions": {
+    "s_93dbbf524cefa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2597c-d344-79f3-ab5f-db8d7d27716d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Boyce670 <Boyce670@users.noreply.github.com>"
+    }
+  }
+}
