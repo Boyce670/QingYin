@@ -9,6 +9,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DarkMode
+import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.PhotoLibrary
 import androidx.compose.material.icons.filled.PhotoCamera
@@ -48,7 +49,8 @@ import kotlin.math.roundToInt
 @Composable
 internal fun PhotoHome(
     arrival: State<Float>,
-    dark: Boolean, toggleTheme: () -> Unit, choosePhoto: () -> Unit, importCamera: () -> Unit
+    dark: Boolean, toggleTheme: () -> Unit, choosePhoto: () -> Unit, importCamera: () -> Unit,
+    composePhotos: () -> Unit
 ) {
     val motion = rememberCoroutineScope().coroutineContext[MotionDurationScale]
     val enabled = motion?.scaleFactor != 0f
@@ -110,6 +112,20 @@ internal fun PhotoHome(
                     Icon(Icons.Default.PhotoCamera, null, Modifier.size(22.dp))
                     Spacer(Modifier.width(10.dp))
                     Text(stringResource(R.string.cam_import), style = MaterialTheme.typography.titleMedium)
+                }
+                Spacer(Modifier.height(12.dp))
+                FilledTonalButton(
+                    onClick = composePhotos, enabled = visible,
+                    modifier = Modifier.widthIn(max = 320.dp).fillMaxWidth().heightIn(min = 60.dp),
+                    colors = ButtonDefaults.filledTonalButtonColors(
+                        containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onTertiaryContainer
+                    ),
+                    shape = MaterialTheme.shapes.large
+                ) {
+                    Icon(Icons.Default.Layers, null, Modifier.size(22.dp))
+                    Spacer(Modifier.width(10.dp))
+                    Text(stringResource(R.string.stack_title), style = MaterialTheme.typography.titleMedium)
                 }
             }
         }

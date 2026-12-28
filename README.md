@@ -5,20 +5,32 @@
 <img src="docs/images/hero-zh.jpg" width="100%" alt="轻印 QingYin：从相机到手机，轻松出片。无线传图、RAW 调色、批量保存。">
 
 <p align="center">
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.2.1 Android APK"></a>
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.3.0/QingYin-1.3.0-arm64.apk"><img src="docs/images/install-zh.png" width="222" alt="下载轻印 1.3.0 Android APK"></a>
 </p>
 
 <p align="center">
-  Android 10 及以上 · ARM64 · 64.6 MiB<br>
+  Android 10 及以上 · ARM64 · 64.7 MiB<br>
   <a href="https://github.com/Boyce670/QingYin/releases/latest">最新版本与校验值</a> ·
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-source.zip">1.2.1 源码 ZIP</a> ·
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.3.0/QingYin-1.3.0-source.zip">1.3.0 源码 ZIP</a> ·
   <a href="docs/guide.zh-CN.md">使用指南</a> ·
   <a href="docs/guide.zh-CN.md#从源码构建">从源码构建</a>
 </p>
 
 **轻印 QingYin** 是一款 Android 离线修图应用。可以从相机无线传图，也可以直接打开手机里的 RAW 或 JPG。选好胶片和画框后，轻印会为每张照片读取自己的相机型号、焦距和曝光参数，再把整组照片保存为 JPG 副本。
 
-**1.2.1 新增**：界面跟随系统切换简体中文和英语，已保存的水印文字和方案名称保持原样。启动时，标题和按钮随 Logo 缩小同步淡入。 [查看启动录屏（MP4）](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-preview.mp4)
+## 1.3.0 新增 · 多帧合成
+
+把夜景连拍合成一张更干净的照片，或把日落叠进城市街景。首页点「多帧合成」，选 **2–9 张**照片，调整顺序，再点「合成并编辑」。可以直接保存 JPG，也可以继续调色、裁剪或加水印。
+
+<a href="docs/images/stack-zh.png"><img src="docs/images/stack-zh.png" width="100%" alt="多帧合成：选择双重曝光，使用滤色叠加山湖落日和城镇，再添加暖白画册水印"></a>
+
+| 想拍什么 | 可选模式 |
+| --- | --- |
+| 改善画质、减少干扰 | 多帧夜景、多帧超清、清空路人 |
+| 玩转色彩与构图 | 双重曝光、三色分离、时间切片 |
+| 记录运动 | 模拟慢门、光轨、暗部叠加 |
+
+**超清怎么拍？** 对准静物手持连拍 6–9 张，保持焦距和方向一致。程序利用细微位移重建画面；采样不足会提示重拍。大图可能先缩小，合成前可查看实际输出尺寸。[九种玩法与拍摄建议](docs/photo-stack.md)
 
 ## 同一张 RAW，三种胶片
 

@@ -2,7 +2,7 @@
 
 # QingYin user and build guide
 
-Open the [QingYin 1.2.1 APK](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk) on **Android 10 or later (ARM64)** and follow the prompts. QingYin saves edits as new copies. All editing happens offline, and QingYin never uploads photos or face data.
+Open the [QingYin 1.3.0 APK](https://github.com/Boyce670/QingYin/releases/download/v1.3.0/QingYin-1.3.0-arm64.apk) on **Android 10 or later (ARM64)** and follow the prompts. QingYin saves edits as new copies. All editing happens offline, and QingYin never uploads photos or face data.
 
 QingYin follows your Android language preferences. The interface is available in English and Simplified Chinese, with English as the fallback. Switching languages does not change your saved captions or preset names.
 
@@ -15,6 +15,15 @@ QingYin follows your Android language preferences. The interface is available in
 5. Tap **Save copy** or, for RAW, **Save JPG**. Find the result in `Pictures/QingYin`.
 
 To browse folders, tap **Allow photo access**. On Android 14 or later, you can limit access to selected photos. Use **Manage access** to change the selection. The system picker may download cloud photos.
+
+## Photo stack
+
+Choose **Photo stack** on the home screen, select a mode and add 2–9 photos via **Gallery** or **Files / RAW**. Select a thumbnail to move or remove it. Tap **Merge and edit**, then **Save JPG**.
+
+- **Night stack** and **Super resolution** align small translations in same-size bursts. Use the sharpest frame first. For super resolution, take 6–9 handheld shots of a still scene without zooming or rotating. Duplicate frames cannot supply extra detail. The output doubles the working width and height, not necessarily the original dimensions.
+- **Double exposure** offers normal, screen, multiply and soft light with adjustable opacity. **RGB split** maps three frames to the three color channels. **Time slices** uses vertical strips in selection order.
+- For **Crowd removal**, keep the camera fixed and the background visible in a majority of shots. **Long exposure** averages the frames; **Light trails** and **Dark trails** keep the brightest or darkest channels. These modes and creative blends use a center crop, not automatic alignment.
+- Check the output size before merging. Large photos are downsampled to fit the device. RAW files are developed to 8-bit sRGB before merging. The composite does not inherit source EXIF data.
 
 ## Transfer photos from a camera
 

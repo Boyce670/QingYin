@@ -34,6 +34,12 @@ QingYin v1.2.0 rendered the examples on an Android emulator using its LibRaw, Sp
 
 The [Chinese](images/workflow-zh.png) and [English](images/workflow-en.png) screenshots show QingYin 1.2.1 in light mode. The camera picker does not indicate a tested connection. The other two screens show separate previews of Gold 200 at 65% and the Paper watermark on the same sunset illustration.
 
+## 多帧合成 · Photo stack
+
+[中文](images/stack-zh.png)与[英文](images/stack-en.png)截图使用轻印 1.3.0 的「双重曝光」。以城镇样片（#1581 的缩小测试图）为底，滤色叠加山湖落日插画，强度约 60%，最后选择「暖白画册」水印。
+
+The [Chinese](images/stack-zh.png) and [English](images/stack-en.png) screenshots show Double exposure in QingYin 1.3.0. A reduced test image of the townscape (#1581) is blended with the sunset illustration using Screen at about 60% opacity, then framed with the Paper watermark.
+
 ## 封面 · Cover
 
 封面使用轻印的浅色编辑界面，栈桥照片套用 Gold 200（65%）。左右两侧是独立的装饰配图，不是同一照片的调色对比。封面保留了 Android 顶部状态栏，裁去了底部导航栏。

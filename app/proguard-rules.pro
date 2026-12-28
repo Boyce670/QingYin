@@ -26,3 +26,4 @@
 
 # The LibRaw bridge uses standard JNI symbol lookup.
 -keep class com.boyce.guangjian.grading.RawDecoder { native <methods>; }
+-keep class com.boyce.guangjian.grading.StackEngine { native <methods>; }

@@ -5,20 +5,32 @@
 <img src="docs/images/hero-en.jpg" width="100%" alt="QingYin: Camera to phone. RAW to JPG. Offline photo editor for Android, showing Gold 200 on a seaside photo.">
 
 <p align="center">
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-arm64.apk"><img src="docs/images/install-en.png" width="222" alt="Download QingYin 1.2.1 APK for Android"></a>
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.3.0/QingYin-1.3.0-arm64.apk"><img src="docs/images/install-en.png" width="222" alt="Download QingYin 1.3.0 APK for Android"></a>
 </p>
 
 <p align="center">
-  Android 10+ · ARM64 · 64.6 MiB<br>
+  Android 10+ · ARM64 · 64.7 MiB<br>
   <a href="https://github.com/Boyce670/QingYin/releases/latest">Latest release and checksums</a> ·
-  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-source.zip">1.2.1 source ZIP</a> ·
+  <a href="https://github.com/Boyce670/QingYin/releases/download/v1.3.0/QingYin-1.3.0-source.zip">1.3.0 source ZIP</a> ·
   <a href="docs/guide.en.md">User guide</a> ·
   <a href="docs/guide.en.md#build-from-source">Build from source</a>
 </p>
 
 **QingYin (轻印)** is an offline Android photo editor. Transfer photos over Wi-Fi from a supported camera or open a RAW or JPEG on your phone. Apply a film look and a frame to a whole shoot, then save JPEG copies with each photo’s own camera model, focal length and exposure settings.
 
-**New in 1.2.1:** QingYin follows your Android language preferences for English and Simplified Chinese. Saved captions and preset names stay unchanged. On launch, the controls fade in as the logo settles into place. [Watch the launch animation (MP4)](https://github.com/Boyce670/QingYin/releases/download/v1.2.1/QingYin-1.2.1-preview.mp4)
+## New in 1.3.0 · Photo stack
+
+Reduce noise in a night scene or blend a sunset into a cityscape. Choose **Photo stack** on the home screen, select **2–9 photos**, arrange the frames and tap **Merge and edit**. Save a JPEG right away or keep editing the composite.
+
+<a href="docs/images/stack-en.png"><img src="docs/images/stack-en.png" width="100%" alt="Photo stack: select Double exposure, blend a sunset with a townscape using Screen, then apply the Paper watermark"></a>
+
+| What to try | Modes |
+| --- | --- |
+| Clean up a scene | Night stack, Super resolution, Crowd removal |
+| Mix colors and compositions | Double exposure, RGB split, Time slices |
+| Capture motion | Long exposure, Light trails, Dark trails |
+
+**For super resolution**, take 6–9 handheld shots of a still subject without rotating or zooming. QingYin uses tiny shifts between frames to reconstruct detail and warns you if there is too little variation. Large files may be downsampled. Check the output size before merging. [How to shoot for each mode](docs/guide.en.md#photo-stack)
 
 ## One RAW file, three film stocks
 

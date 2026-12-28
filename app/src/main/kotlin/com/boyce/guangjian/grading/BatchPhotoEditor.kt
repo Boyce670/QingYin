@@ -176,7 +176,7 @@ internal fun BatchPhotoEditor(input: List<BatchPhoto>, close: () -> Unit) {
         PhotoEditor(photos.single().uri, close = close)
     } else {
         val batch = remember(photos) { EditorBatch(photos) }
-        PhotoEditor(photos[batch.index].uri, batch, close)
+        PhotoEditor(photos[batch.index].uri, batch, close = close)
     }
 }
 

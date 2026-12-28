@@ -292,7 +292,7 @@ private fun Parameter(tool: Adjustment, grade: Grade, enabled: Boolean, change: 
 }
 
 @Composable
-internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit) = key(uri) {
+internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, composite: Boolean = false, close: () -> Unit) = key(uri) {
     val context = LocalContext.current.applicationContext
     val scope = rememberCoroutineScope()
     val films = remember { SpectralLooks(context.assets) }
@@ -349,7 +349,7 @@ internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit
     val pendingCount = remember(recipe, batch?.lastSave, batch?.completed) {
         if (batch != null && recipe != null) batch.pendingCount(recipe) else 0
     }
-    val dirty = if (batch == null) edits != saved || savedBox != box
+    val dirty = if (batch == null) edits != saved || savedBox != box || (composite && original != null && !converted)
         else pendingCount > 0 && (edits != Edits() || batch.crops.isNotEmpty())
     val canSave = if (batch == null) dirty || (rawSource && !converted) else pendingCount > 0
     fun dismiss() {
@@ -360,8 +360,8 @@ internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit
 
     LaunchedEffect(uri) {
         try {
-            if (batch == null) rawSource = withContext(Dispatchers.IO) { context.isRawPhoto(uri) }
-            info = withContext(Dispatchers.IO) { context.photoInfo(uri) }
+            if (batch == null && !composite) rawSource = withContext(Dispatchers.IO) { context.isRawPhoto(uri) }
+            if (!composite) info = withContext(Dispatchers.IO) { context.photoInfo(uri) }
             val (photo, size) = withContext(Dispatchers.IO) {
                 var size = IntSize.Zero
                 val photo = context.decodePhoto(uri, preview = true) { w, h -> size = IntSize(w, h) }
@@ -420,7 +420,7 @@ internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit
                 }
                 val size = withContext(Dispatchers.IO) {
                     context.savePhoto(uri, settings,
-                        PhotoGrade(settings.grade, films), info, box, forceJpeg = rawSource)
+                        PhotoGrade(settings.grade, films), info, box, forceJpeg = rawSource || composite)
                 }
                 converted = true
                 saved = settings
@@ -467,7 +467,7 @@ internal fun PhotoEditor(uri: Uri, batch: EditorBatch? = null, close: () -> Unit
                         Text(when {
                             saving -> stringResource(R.string.grade_saving)
                             batch != null -> stringResource(R.string.batch_save, pendingCount.takeIf { it > 0 } ?: batch.photos.size)
-                            rawSource -> stringResource(R.string.batch_jpg)
+                            rawSource || composite -> stringResource(R.string.batch_jpg)
                             else -> stringResource(R.string.grade_save)
                         })
                     }
